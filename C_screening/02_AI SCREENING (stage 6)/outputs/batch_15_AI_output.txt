@@ -1,0 +1,101 @@
+ID;Q1;Q2;Q3;DECISION;CODE;TAG;REASON
+R1401;N;N;N;E;T1;none;Book commentary on "the torrential flood of anti-Israeli, anti-Jewish, and anti-Zionist propaganda", not quantitative and "flood" is metaphorical.
+R1402;N;N;N;E;T1;none;Aims "to describe health and social interventions in the Eldoret Area", descriptive, droughts and floods only mentioned as displacement causes.
+R1403;?;?;?;U;;none;No abstract, title mentions "natural disasters" and "Georgia 2012 parliamentary election", outcome "political attitudes" unclear, needs full text.
+R1404;Y;N;N;E;T2;none;Engineering study of "cryogenic Ge pre-amorphization implantation (PAI) ... in sub-20 nm FinFETs", no natural hazard or election.
+R1405;N;N;N;E;T1;none;Editorial introduction on "the role of critical qualitative research", Hurricane Katrina mentioned only rhetorically.
+R1406;?;Y;N;E;T3;none;Compares "policy responses to the 2004 and 2005 hurricane seasons", outcome is homeowner insurance policy, not incumbent vote.
+R1407;N;N;N;E;T1;none;Legal commentary on Supreme Court decisions that "unleashed a flood of new money", flood is metaphorical.
+R1408;?;N;?;E;T2;none;Explains "Labour's performance" in the 2017 election, "an electoral disaster" is metaphorical, no natural hazard studied.
+R1409;N;?;N;E;T1;none;Literary analysis of "The Great East Japan Earthquake and Ōe Kenzaburō's In Late Style", not a quantitative electoral study.
+R1410;N;N;N;E;T1;none;Data "collected through qualitative content analysis of newspaper articles, interviews", about journalism education on climate change.
+R1411;N;N;N;E;T1;none;Historical narrative where Douglas "stirred a political earthquake", earthquake is metaphorical.
+R1412;N;?;N;E;T1;none;Descriptive account of "development of libraries in Myanmar", "Cyclone Nargis" treated as a framing event for library reforms.
+R1413;N;N;N;E;T1;none;Commentary on "National Security Challenges", "wildfires burning in the Middle East" is metaphorical.
+R1414;N;N;N;E;T1;none;"The NAB Engineering Handbook is the definitive resource for broadcast engineers", not an empirical electoral study.
+R1415;N;?;N;E;T1;none;Rhetorical analysis, "Using Kenneth Burke's dramatism, we examine four model speeches by members of Congress".
+R1416;Y;Y;N;E;T3;none;"Pakistanis in highly flood-affected areas turned out to vote at substantially higher rates", outcome is turnout and political engagement only.
+R1417;N;N;N;E;T1;none;Edited book on women after the Arab Spring, "In the eye of the storm" is metaphorical.
+R1418;N;N;N;E;T1;none;Conceptual paper on "outcome-based contract design", "incumbent" and "disaster" used in non-electoral senses.
+R1419;N;N;N;E;T1;none;Descriptive paper on "Palliative care in Pakistan", "end-of-life care disaster" is metaphorical.
+R1420;N;N;N;E;T1;none;Simulation of VANET clustering, "We use the GrooveNet simulator", "election" refers to cluster head election.
+R1421;N;N;N;E;T1;none;Concluding chapter summarizing "descriptive-analytical essays by experts", "the earthquake elections of 2000" is metaphorical.
+R1422;N;N;N;E;T1;none;Normative political theory essay on compromise, "political disaster or defeat" is metaphorical.
+R1423;N;?;N;E;T1;none;Historical study of preachers after "the disastrous earthquake of 1667", "election" refers to choosing cathedral preachers.
+R1424;N;N;N;E;T1;none;Conference proceedings listing, "The proceedings contain 76 papers", no disaster-election study.
+R1425;Y;Y;N;E;T3;none;Outcome is "evaluations of President Obama's response to Hurricane Sandy" and FEMA, approval-type evaluations, not vote.
+R1426;N;N;N;E;T1;none;"This article offers a comprehensive review of the literature on blame avoidance", not quantitative and not on disasters.
+R1427;N;N;N;E;T1;none;"detailed finite element analyses" of blast loading from terrorist attacks, a simulation of a man-made hazard.
+R1428;N;N;N;E;T1;none;"We model the revenue streams associated with a hypothetical loan" for drought relief, a modelling exercise.
+R1429;N;?;N;E;T1;none;Uses "the history and current state of publicly subsidized coastal flood insurance policy" descriptively, no electoral outcome.
+R1430;N;?;N;E;T1;none;Qualitative policy analysis of security sector reform, "the 2010 earthquake and the election of Michel Martelly" only context.
+R1431;Y;?;N;E;T3;none;Event study of "stock price reaction to major national news events that include natural disasters, parliamentary elections", outcome is stock prices.
+R1432;N;N;N;E;T1;none;Descriptive account, "The December 2015 parliamentary elections were an electoral 'earthquake'", metaphorical.
+R1433;?;?;?;U;;none;No abstract, title mentions "a chaotic election result", rule requires U when title mentions an election.
+R1434;Y;N;N;E;T2;none;"Survey of American College of Surgeons Committee on Trauma members on firearm injury", no natural hazard or election.
+R1435;N;N;N;E;T1;none;Legal article on "emergency response procedures" for oil and gas industry disasters, man-made and not quantitative.
+R1436;?;N;?;E;T2;none;Book on the 2016 election as "a Political Earthquake", earthquake is metaphorical, no natural hazard.
+R1437;?;N;?;E;T2;none;Analyzes "electoral volatility" in the 2016 Seimas election, "earthquake elections" is metaphorical, no natural hazard.
+R1438;N;N;N;E;T1;none;Qualitative account of "the pattern of political crises in Northern Ireland", no natural hazard.
+R1439;?;?;?;U;;none;No abstract, title "The Gambia's electoral earthquake" mentions an election, rule requires U though earthquake likely metaphorical.
+R1440;?;N;?;E;T2;none;Title calls the 2016 Slovak elections "A political earthquake", metaphorical, no natural hazard studied.
+R1441;N;N;N;E;T1;none;"we employed discourse analysis", "Weathering the Political Storm" is metaphorical.
+R1442;Y;Y;N;E;T3;none;Survey shows 3/11 disasters "affected how local-elected officials perceived the level of political support", perceptions, not vote outcomes.
+R1443;Y;Y;N;E;T3;none;Outcome is "political transitions" into or out of democracy after "earthquake shocks", not incumbent vote share or re-election.
+R1444;N;N;N;E;T1;none;Essay on post-election America, Trump's election "amounted to a political earthquake", metaphorical.
+R1445;N;N;N;E;T1;none;Commentary on Russia-U.S. relations, "anthropogenic catastrophes like a Fukushima-1 disaster", not quantitative.
+R1446;N;N;N;E;T1;none;"This editorial briefly reviews the Cold War", "a perfect storm" is metaphorical.
+R1447;N;N;N;E;T1;none;Book "grounded in the firsthand testimony of citizens", "flood of political memes" is metaphorical.
+R1448;N;N;N;E;T1;none;"an ethnographic approach" to a Kenyan campaign, "flooding the local political arena" is metaphorical.
+R1449;Y;?;N;E;T3;none;Outcome is "preparedness to reduce energy use" after "flood experience", political affiliation only a moderator.
+R1450;?;Y;?;U;;none;No abstract, title "The politics of disaster: Tracking the impact of Hurricane Andrew" mentions a disaster, rule requires U.
+R1451;N;?;N;E;T1;none;Historical book on "political controversies over the meaning and use of water", including "flood defence", not quantitative.
+R1452;N;N;N;E;T1;none;Chapter "to explore and discuss the role and use of social media" in medical tourism, not electoral.
+R1453;N;N;N;E;T1;none;"political history of Northern communities in the Civil War era", "stormy waters of modernity" is metaphorical.
+R1454;Y;N;N;E;T2;none;Studies "the political allocation of agricultural disaster subsidies", government response only, outcomes are aid allocation and legislative votes.
+R1455;N;N;N;E;T1;none;Proposes "a new flooding protocol" for wireless sensor networks, a network simulation, not natural flooding.
+R1456;N;N;N;E;T1;none;Theoretical "quasi-person model of organisations", the "Exxon Valdez disaster" is man-made.
+R1457;?;?;?;U;;none;No abstract, title mentions "the 2016 US Presidential Election", rule requires U though topic is "Aggressive Communication".
+R1458;Y;Y;N;E;T3;none;Asks whether those affected by "Hurricane Sandy were more or less likely to vote", outcome is turnout only.
+R1459;Y;?;N;E;T3;none;Outcome is "educational outcomes of incumbent students" after Haitian earthquake refugees, not electoral support.
+R1460;N;N;N;E;T1;none;Descriptive chapter on Venezuela, "In the eye of the storm" is metaphorical.
+R1461;N;?;N;E;T1;none;Descriptive annual review, "The Vietnamese economy grew steadily despite drought", no electoral analysis.
+R1462;N;N;N;E;T1;none;Qualitative "Case studies" of volunteer movements by "Lapindo mudflow disaster" survivors supporting Jokowi.
+R1463;Y;N;Y;E;T2;none;Treatment is "a development intervention: constructing residential water cisterns in drought-prone areas", not a natural-hazard event.
+R1464;Y;N;Y;E;T2;version;Same as R1463, effect of "constructing residential water cisterns in drought-prone areas", not a natural-hazard event.
+R1465;?;?;?;U;;version;No abstract, title "Vulnerability and clientelism" gives no clear basis to exclude, same title as R1463.
+R1466;N;N;N;E;T1;none;"Using a historical method to analyze extensive archival records" on the Freedom Farms Cooperative.
+R1467;?;?;?;U;;none;No abstract, title mentions "The 2016 Double Dissolution Election", rule requires U though "A Perfect Storm" seems metaphorical.
+R1468;N;N;N;E;T1;none;Proposes "a cluster head election algorithm using Type-2 Fuzzy Logic" for sensor networks, not electoral.
+R1469;N;?;N;E;T1;none;"outlines the design and development of a prototype" tsunami decision support system, no electoral outcome.
+R1470;N;N;N;E;T1;none;Chapter on Dutch politics, "flooded by the third wave of right-wing extremism" is metaphorical.
+R1471;N;N;N;E;T1;none;"This Essay examines the political economics of legislating Sandy's disaster recovery", response funding, not incumbent vote.
+R1472;N;N;N;E;T1;none;"A Cartoon History of the George W. Bush Administration", commentary not quantitative.
+R1473;N;N;N;E;T1;none;Aims at "collecting, classifying and archiving maps' contents of 12 newspapers", descriptive.
+R1474;N;N;N;E;T1;none;Management briefing "prepared by an independent writer", "impending disaster" is metaphorical.
+R1475;N;?;N;E;T1;none;Book critique of "neoliberal imperial politics" mentioning "hurricane Katrina", not quantitative.
+R1476;?;?;?;U;;none;No abstract, title "Austria's presidential election: Disaster averted" mentions an election and disaster, rule requires U.
+R1477;?;N;N;E;T2;none;"content analysis of available media articles on political bots", bots "flood news streams", metaphorical.
+R1478;?;N;?;E;T2;none;Book on the Five Star Movement's "electoral earthquake", metaphorical, no natural hazard.
+R1479;N;N;N;E;T1;none;"This short editorial" on the Brexit referendum, "a major earthquake" is metaphorical.
+R1480;Y;Y;Y;I;;none;Calgary flood before municipal election, "support for the incumbent mayor increased city-wide ... but at a lower rate in areas that experienced residential flooding".
+R1481;N;N;N;E;T1;none;Clinical review of double hit lymphoma, "the perfect storm of oncogenesis" is metaphorical.
+R1482;?;Y;?;U;;none;Book includes "blind retrospection--electoral responses to droughts, floods, and shark attacks", empirical design and incumbent outcome unclear.
+R1483;Y;N;N;E;T2;none;Twitter network analysis of "#NigeriaDecides", disasters mentioned only as tweet topics, no natural hazard studied.
+R1484;?;Y;?;U;;none;No abstract, title "Disasters and Elections: Estimating the Net Effect of Damage and Relief" mentions disasters and elections.
+R1485;?;N;N;E;T2;none;"disaster and opportunistic foraminifers" refers to post-extinction taxa in Early Triassic strata, no natural hazard before an election.
+R1486;Y;?;N;E;T3;none;Outcome is "the amount of lights visible from outer space" after natural disasters, economic development not electoral support.
+R1487;?;?;N;E;T3;none;Examines Twitter "strategies used by each kind of actor" around "#ArdeValencia (forest fires in Valencia)", not incumbent vote.
+R1488;?;Y;?;U;;none;No abstract, title "Essays on the political aftermath of natural disasters" mentions disasters, rule requires U.
+R1489;?;N;N;E;T2;none;Landscape study of "ecological connectivity in Ahvaz city", flooding only as an ecosystem service, no hazard-election link.
+R1490;Y;?;N;E;T3;none;Outcome is "concern about climate change" after "extreme weather events", from opinion data, not vote.
+R1491;N;N;N;E;T1;none;"The paper provides an overview of fear", semiotic essay, not quantitative.
+R1492;N;N;N;E;T1;none;"The introductory article to this volume" on the Afghan 2014 election, "Flooding the lake" is metaphorical.
+R1493;?;?;N;E;T3;none;Examines "flood-disaster management in Jakarta" and coping strategies, governance outcome, not incumbent electoral support.
+R1494;N;N;N;E;T1;none;Legal article on campaign finance, "stem the flood of money" is metaphorical.
+R1495;Y;?;N;E;T3;none;Outcome is "humanitarian aid allocations" over donor election cycles, aid allocation not incumbent vote share.
+R1496;?;N;?;E;T2;none;"The 2011 election in Ireland was characterised as an earthquake", metaphorical, no natural hazard.
+R1497;?;N;N;E;T2;none;Bibliometric analysis of "influence factors of seismic soil liquefaction", "election of factors" means selection, no election studied.
+R1498;Y;N;N;E;T2;none;Topic detection on tweets from "the four US election debates in 2012", disaster management only an application.
+R1499;?;N;N;E;T2;none;Software reliability for "nuclear emergency management", a man-made hazard, "voting scheme" is algorithmic.
+R1500;Y;?;?;U;;none;Uses "incumbents' performance in natural disaster relief", unclear whether disaster effects and reelection are estimated beyond "ideological positions".

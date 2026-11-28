@@ -1,0 +1,101 @@
+ID;Q1;Q2;Q3;DECISION;CODE;TAG;REASON
+R0201;N;N;N;E;T1;none;Historical study that 'examines the conditions for successful civil society protest' against Danube expansion, no natural hazard or incumbent vote analysis.
+R0202;N;N;N;E;T1;none;Network protocol paper where 'Simulations were conducted in MATLAB', the election is cluster-head selection, not a political election.
+R0203;Y;N;N;E;T2;none;Lab study on 'low-temperature demulsification' of crude oil, 'incumbent' refers to a demulsifier, no natural hazard or election.
+R0204;N;?;?;E;T1;none;Erratum notice: 'the dataverse links are missing. This correction will have no influence on the original experiments'.
+R0205;Y;N;N;E;T2;none;Flood chapter studies 'a 2021 reform to the rate calculation methodology of the National Flood Insurance Program', not a flood event.
+R0206;?;?;?;U;;none;No abstract, title mentions 'Natural Disaster, and Voting Behavior in Nepal'.
+R0207;Y;Y;N;E;T3;none;Outcome is contention: 'assess the effect of tropical storms on electoral contention over seven elections held in the Philippines'.
+R0208;N;N;N;E;T1;none;Qualitative work: 'The study analyzes two song lyrics as primary sources' using 'Content Analysis (CA) method'.
+R0209;?;N;N;E;T2;none;Multimodal AI verification system for misinformation 'during crises such as wars, natural disasters, and elections', no real hazard effect studied.
+R0210;Y;Y;Y;I;;none;'We examine whether this catastrophic event influenced incumbent-party support', finding 'no significant effect on... the incumbent party's vote share'.
+R0211;Y;N;N;E;T2;none;Exposure is the pandemic: 'Whether the COVID-19 pandemic diverted public attention away from the issue of climate change', disasters are only controls.
+R0212;N;?;N;E;T1;none;Historical 'essay... describes and analyzes the shingle industry's refusal' and disinformation campaign after the 1923 Berkeley fire.
+R0213;Y;Y;N;E;T3;none;Outcome is non-incumbent party support: 'flood exposure increased the likelihood of voting for the Green Party'.
+R0214;Y;Y;Y;I;;none;'floods reduce the likelihood of incumbent candidates' chances of winning in affected polling stations' using a Regression Discontinuity Design.
+R0215;Y;Y;Y;I;;none;'observational data from national legislative and presidential elections after 423 major floods' examining how 'incumbent governments perform'.
+R0216;?;N;N;E;T2;none;Forest fire monitoring sensor system, 'Cluster Head (CH) election mechanism' is technical, no real wildfire before a political election.
+R0217;?;?;?;U;;none;No abstract, title mentions 'Disasters as Arenas for the Reproduction of Power Ahead of Elections'.
+R0218;?;N;N;E;T2;none;Case study of 'The Guardian and La Vanguardia' leaving X, natural disasters mentioned only as Twitter use context.
+R0219;N;N;N;E;T1;none;Book that 'takes readers on a guided tour of basic climate science' with a gender lens, not an empirical study.
+R0220;N;?;?;E;T1;none;Book 'General Introduction' noting 'the Great Flood of 2005' and narrowing election margins, not an empirical study.
+R0221;?;N;N;E;T2;none;Evaluates 'how these models perform in global geolocalization', disasters and elections are only application examples.
+R0222;Y;N;N;E;T2;none;'event study of corporate donations to Wenchuan earthquake relief campaign' measuring market reactions, no election studied.
+R0223;N;N;N;E;T1;none;'A Systematic Literature Review of Information on Drought Tolerance' of urban shrubs, unrelated to elections.
+R0224;N;N;N;E;T1;none;'Performance evaluation through MATLAB simulations' of 'cluster head (CH) election' in underwater sensor networks.
+R0225;N;N;N;E;T1;none;'a hashtag recommendation system is proposed', natural disasters and elections are only examples of hashtag use.
+R0226;N;N;N;E;T1;none;Critical essay where 'earthquake' is metaphorical and 'this article examines the past 50 years through a lens that focuses on power'.
+R0227;N;N;N;E;T1;none;Book providing 'the definitive account of the roles that courts and elections played in holding Trump accountable'.
+R0228;N;N;N;E;T1;none;Protocols 'implemented and tested in MATLAB using 100 sensor nodes', 'leader election' is technical.
+R0229;?;N;N;E;T2;none;Develops 'an extensive deepfake dataset for the Indian population', 'flooded' is metaphorical.
+R0230;N;N;N;E;T1;none;'Introduction to Special Issue' on the American Revolution anniversary, 'protestors flooded the streets' is metaphorical.
+R0231;Y;N;N;E;T2;none;Studies 'contributions of local public libraries to community resilience' during general 'extreme weather events', no hazard-election effect.
+R0232;Y;?;N;E;T3;none;Outcome is approval: 'employing high-frequency (daily) survey data on presidential approval' with wildfire and FEMA aid data.
+R0233;?;?;?;U;;none;No abstract, title mentions 'When Disaster Relief Fails to Sway Voters'.
+R0234;Y;N;N;E;T2;none;Misinformation classification of '1,529 tweets', 'misinformation flooding social media' is metaphorical.
+R0235;Y;Y;Y;I;;none;'severe disasters significantly reduce the incumbent party's vote share' in U.S. presidential elections from 1996 to 2020.
+R0236;?;Y;?;U;;none;No abstract, title mentions 'Electoral Behavior: Evidence from the 2023 Turkish Earthquake'.
+R0237;?;?;?;U;;version;No abstract, title 'Natural disasters and electoral consequences' duplicates R0235 and mentions 'choice in us presidential elections'.
+R0238;Y;Y;?;U;;none;'1979–1983 drought' affects 'protest voting against the military regime', unclear whether this measures incumbent vote share.
+R0239;Y;N;N;E;T2;none;Studies broadcast news 'information density' from 1969 to 2024, no natural hazard event.
+R0240;N;N;N;E;T1;none;Historical chapter on how the FBI 'retained but then lost its bipartisan position', not a quantitative study.
+R0241;Y;N;N;E;T2;none;Survey on 'serious concerns about natural disasters' and 'Propensity for Green Voting', no real hazard event.
+R0242;N;N;N;E;T1;none;Public choice analysis that 'rejects romantic calls for institutional reform and instead proposes pragmatic solutions' for pandemics.
+R0243;Y;N;Y;E;T2;none;Hazard is a pandemic: 'estimating the net effects of the COVID-19 pandemic on the 2020 U.S. presidential and Senate elections'.
+R0244;Y;?;N;E;T3;none;Outcome is legislative behaviour: House members 'become significantly more likely to adopt special interest donors' positions'.
+R0245;Y;Y;N;E;T3;none;Outcome is attitudes: damage 'associated with greater concerns about climate change and support for climate mitigation policies'.
+R0246;N;N;N;E;T1;none;'Using a qualitative approach, data was collected through in-depth interviews' on forest fire management policy.
+R0247;N;N;N;E;T1;none;Chapter 'analyses political violence in American politics around three claims', 'storming of Congress' is not a natural hazard.
+R0248;Y;Y;N;E;T3;none;Outcome is V-Dem institutions: 'freedom of expression, civil society participation, and some aspects of political competition'.
+R0249;Y;N;N;E;T2;none;Survey of 'the relationship between political affiliation and preferred fuel management method', no real wildfire event studied.
+R0250;?;N;?;E;T2;none;'the 2017 earthquake' is metaphorical, chapter 'examines the recent evolution of the French party system'.
+R0251;N;Y;N;E;T1;none;'It follows a qualitative approach' with focus group discussions on cyclone Fani evacuation.
+R0252;N;N;N;E;T1;none;'Employing a socio-legal and law and development approach' to post-disaster insurance aid.
+R0253;N;N;N;E;T1;none;'This study employed normative legal research methods' on postponing elections in emergencies.
+R0254;Y;N;N;E;T2;none;'Preempting the storm' is metaphorical, study examines early warning in 'Nigeria's political violence economy'.
+R0255;?;?;?;U;;none;No abstract, title mentions 'Pro-climate Voting in Response to Local Flooding'.
+R0256;N;N;N;E;T1;none;Forum on 'reimagining communication theory', not an empirical study.
+R0257;N;N;N;E;T1;none;Archival study 'based on the 67-page defence text', the 'Asia Minor Disaster' is a military defeat.
+R0258;N;N;N;E;T1;version;Same record as R0257, 'based on the 67-page defence text', the 'Asia Minor Disaster' is a war defeat.
+R0259;Y;N;N;E;T2;none;Survey of emergency professionals on 'the response of the US federal government to the COVID-19 pandemic'.
+R0260;N;N;N;E;T1;none;Editorial: 'This Special Issue reports findings from the Rethinking Clusters conference', Valencia floods only mentioned.
+R0261;Y;N;Y;E;T2;none;Hazard is a pandemic: 'whether there was retrospective voting in times of COVID-19 in New Zealand and in the USA'.
+R0262;Y;?;Y;U;;none;Combines 'local-level electoral returns in Chile and Peru' with 'how mayors perform in responding', unclear whether disaster effect itself is studied.
+R0263;?;N;N;E;T2;none;Vehicular network framework for 'cluster head election', 'broadcast storm problem' is technical.
+R0264;Y;?;N;E;T3;none;Outcome is 'community cohesion' after wildfires and rainstorms, elections are only background.
+R0265;Y;N;N;E;T2;none;Assesses 'projected SLR-related flooding of hazardous sites', not a real hazard event before an election.
+R0266;?;N;N;E;T2;none;Sensor network routing protocol, 'flooding' is a network attack and 'CH Election' is technical.
+R0267;Y;N;N;E;T2;none;Survey on 'policy preferences' and 'geographic proximity to the potential event', no real flood event.
+R0268;N;N;N;E;T1;none;Discourse study using 'Goodnight's sphere theory as a heuristic' on Mission Ready Venues.
+R0269;?;N;N;E;T2;none;Cognitive dissonance chapter, the 'catastrophic flood' was a cult prophecy, not a real hazard.
+R0270;N;N;N;E;T1;none;Commentary arguing 'We need more cogent arguments for conserving large areas of land'.
+R0271;?;N;?;E;T2;none;Hazard is man-made: 'THE DAM BREAK OF VALE'S TAILINGS DAM IN BRUMADINHO'.
+R0272;?;N;N;E;T2;none;Analyses irrigation water governance 'in a context of drought', not the drought's effect on elections.
+R0273;N;Y;N;E;T1;none;'content analysis method, a widely employed technique in qualitative research' applied to parliamentary debates after the earthquakes.
+R0274;N;N;N;E;T1;none;Descriptive annual review: 'The year 2024 was pivotal for Taiwan, marked by significant natural disasters, political upheavals'.
+R0275;N;N;N;E;T1;none;'A simulation scenario involving twenty heterogeneous UAVs', 'temporary leader election' is technical.
+R0276;?;Y;N;E;T3;none;Case study of 'the response to the storm of January 16, 2024' and paradiplomacy, no electoral outcome analysed.
+R0277;?;N;Y;E;T2;none;'political earthquake' is metaphorical, describing the 2024 Japanese general election results.
+R0278;Y;Y;Y;I;;none;'A disaster that strikes in the same quarter as an election provides a significant electoral boost to incumbents, increasing their vote share'.
+R0279;?;?;?;U;;version;No abstract, title 'The Electoral Consequences of Natural Disasters' duplicates R0278.
+R0280;Y;Y;Y;I;;version;Same as R0278: disasters provide 'a significant electoral boost to incumbents, increasing their vote share by over 6 percentage points'.
+R0281;?;?;?;U;;none;No abstract, title mentions 'Electoral Consequences of Sudden Exogenous Shocks' and 'Voting Behavior'.
+R0282;Y;N;Y;E;T2;none;Shock is a pandemic recession: 'Estimating the Impact of the COVID-19 Recession on the 2020 US Presidential Election'.
+R0283;Y;Y;?;U;;none;No abstract, title mentions 'Quantitative Analysis of Wildfire Exposure and Vote Shares'.
+R0284;N;N;N;E;T1;none;'The research follows a documentary approach', 'leaders are disasters' is metaphorical.
+R0285;?;?;?;U;;version;No abstract, title 'The Loma Prieta earthquake and the cost of voting' duplicates R0204.
+R0286;N;N;N;E;T1;none;'This paper provides an overview of the NAE's organizational structure', Deepwater Horizon is man-made.
+R0287;?;Y;?;U;;none;'1988–1989 drought' precipitated a crisis 'paving the way for the election of Carlos Menem', unclear if quantitative.
+R0288;Y;N;N;E;T2;none;Tests a bargaining model of 'rainy day fund (RDF) investment', no real natural hazard event.
+R0289;?;?;?;U;;none;No abstract, title mentions 'How Public Goods Policies Influence Incumbent Voting'.
+R0290;?;N;N;E;T2;none;'theory-driven algorithm based on Bayesian probabilistic decision trees that models social change', no specific hazard event studied.
+R0291;Y;?;N;E;T3;none;Outcome is turnout: 'moving to a new polling station decreases in-person turnout by 5.65 percentage points'.
+R0292;Y;N;?;E;T2;none;Man-made event: 'we test whether mass shootings increase electoral participation'.
+R0293;?;?;?;U;;none;No abstract, title mentions 'The electoral consequences of the political divide on climate change'.
+R0294;Y;N;N;E;T2;none;'The perfect storm' is metaphorical, study 'analyzes the unexpected success of populist radical-right (PRR) parties'.
+R0295;Y;?;Y;U;;none;Funding 'to support incumbent majority parties in electoral jurisdictions facing water-stress', unclear whether water-stress is a drought event.
+R0296;N;Y;N;E;T1;none;Based on 'documentation..., semi-structured interviews with key actors... and the analysis of the local media' on post-eruption planning.
+R0297;Y;?;Y;U;;none;'Ending drought relief led to reduced support for the incumbent president in 2019' using 'district-level drought damage', possibly response only.
+R0298;?;?;?;U;;none;No abstract, title mentions 'Shifting voters' agenda during 2023 Turkish elections'.
+R0299;N;N;N;E;T1;none;Literary study: 'This article discusses two climate fiction novels'.
+R0300;Y;N;N;E;T2;none;Studies 'how United States governors used Twitter in non-political contexts during the pandemic'.

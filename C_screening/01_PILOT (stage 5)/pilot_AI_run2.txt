@@ -1,0 +1,101 @@
+ID;Q1;Q2;Q3;DECISION;CODE;TAG;REASON
+R0043;?;Y;?;U;;none;Abstract missing, title 'Electoral Consequences of the 2010 Maule Earthquake' mentions a disaster and elections.
+R0051;?;N;N;E;T2;none;Hashtag recommendation method tested on 'the COVID-19 pandemic and the 2020 US presidential election', no natural hazard.
+R0121;Y;Y;Y;I;;none;'L'Aquila earthquake' with 'European election results', intensity 'positively influenced support for the incumbent national government'.
+R0129;Y;Y;?;U;;none;'difference-in-differences estimates of hurricane nearly hit areas', outcome 'Democrats' vote share', unclear if this is incumbent support.
+R0162;?;N;N;E;T2;none;'perfect storm' is metaphorical, study of 'the ascendance of Jair Bolsonaro' with no natural hazard.
+R0167;N;N;N;E;T1;none;Conceptual piece, 'This paper argues that algorithmic stewardship is a transformative framework'.
+R0184;N;N;Y;E;T1;none;Concluding chapter that will 'synthesize the key analytical takeaways from the chapters', 'disaster' used metaphorically.
+R0237;?;?;?;U;;none;Abstract missing, title 'Natural disasters and electoral consequences' with 'voter participation and choice in us presidential elections'.
+R0271;?;N;?;E;T2;none;'Brumadinho dam disaster' is a tailings 'dam collapse', a man-made disaster.
+R0302;Y;N;N;E;T2;none;'experimental survey data' on accepting 'foreign assistance', response only, outcome 'evaluations of government performance'.
+R0371;Y;N;N;E;T2;none;Studies 'National Hockey League (NHL) results' and 'short-term fertility spikes', no natural hazard or election.
+R0379;N;N;N;E;T1;none;Paper 'will present the outcomes of discussions and ongoing interactions with several stakeholders in the insurance sector'.
+R0435;N;N;N;E;T1;none;Descriptive commentary on Salinas being 'unveiled' as PRI candidate, 'disaster' used metaphorically.
+R0463;N;N;N;E;T1;none;Book that traces 'how ungoverning... has become a malignant part of politics', not an empirical study.
+R0467;Y;N;Y;E;T2;none;Uses 'fracking-related earthquakes', induced by human activity, not an eligible natural hazard.
+R0472;N;N;N;E;T1;none;'we outline three criminogenic antecedents' and propose 'policy ideas', a conceptual paper.
+R0481;N;N;N;E;T1;none;'A distributed hydrological model is proposed' for pesticide runoff, a modelling framework.
+R0518;?;N;?;E;T2;none;Comment stating 'We focus our discussion on the purported effect of college football games on elections'.
+R0548;Y;?;?;U;;none;Event study of 'shocks such as natural and technological disasters' on 'vote choice formation', incumbent outcome unclear.
+R0604;N;N;N;E;T1;none;Qualitative study of 'incumbent-enabled experimentation' in a water utility, 'incumbent' not electoral.
+R0607;Y;?;Y;U;;none;Drought 'transfers' with 'a remotely sensed measure of drought', tests 'vote of ruling party candidates', unclear if beyond response.
+R0647;Y;?;Y;U;;none;'drought declarations' with 'rainfall shocks', incumbents 'more likely to win re-election', unclear if beyond response.
+R0674;N;?;?;E;T1;none;Commentary that 'Public concern over the long lack of action on climate change was a clear factor', no data analysis.
+R0681;?;N;N;E;T2;none;'results catastrophe' is metaphorical, Iowa Democratic caucus reporting failure.
+R0685;Y;N;N;E;T2;none;Studies 'drought aid-relief' allocation, response only, outcome 'chances of receiving aid-relief'.
+R0686;?;?;?;U;;version;Abstract missing, title 'Drought-reliefs and Partisanship' mentions a disaster, same title as R0685.
+R0769;N;N;N;E;T1;none;Theoretical essay on 'post-human fascism', 'disaster' used figuratively.
+R0779;Y;Y;N;E;T3;none;Outcome is 'voter support for open space referenda', referendums not incumbent support.
+R0853;Y;N;Y;E;T2;none;Shock studied is 'the Covid-19 pandemic', a pandemic, not an eligible natural hazard.
+R0859;Y;?;N;E;T3;none;Outcomes are 'awareness of climate change as a political problem' and 'climate policy preferences', not votes.
+R0904;N;N;N;E;T1;none;'with the method of literature review', 'Riders on the storm' is metaphorical.
+R0943;Y;Y;Y;I;;none;'a flood in 2013', 'increase in the vote share for the incumbent party in the flooded municipalities'.
+R0964;?;N;N;E;T2;none;SNTV system 'proved to be a disaster', metaphorical, study of fraud in Afghan elections.
+R1052;?;N;N;E;T2;none;'polymer flooding waters' for oilfield heat exchangers, no natural hazard or election.
+R1065;?;N;N;E;T2;none;'a political earthquake' is metaphorical for Trump's election.
+R1080;?;N;N;E;T2;none;European elections 'did not turn out to be an earthquake', metaphorical use.
+R1087;Y;N;N;E;T2;none;Exposure is 'the experience of man-made earthquakes', induced by human activity.
+R1135;Y;Y;N;E;T3;none;Outcome is 'building permits issued in Italian provinces', a policy outcome.
+R1165;?;?;?;U;;none;Abstract missing, title 'Natural disasters that cause no damage: Retrospective voting' mentions disasters and voting.
+R1181;N;N;N;E;T1;none;Chapter on 'Spirituality in management development', 'environmental disasters' mentioned only in passing.
+R1185;N;N;N;E;T1;none;Theoretical argument that politicians 'prefer distributing disaster aid as doing so garners election support'.
+R1190;?;?;?;U;;none;Abstract missing, title 'The Impact of Flood Control Works on Electoral Results' mentions elections.
+R1208;Y;Y;Y;I;;version;'a disastrous flood in Germany in 2013', 'two percentage points increase for the incumbent party', same title as R0943.
+R1251;N;N;N;E;T1;none;'inductive analysis of the Free Aceh Movement', qualitative, no natural hazard.
+R1335;N;N;N;E;T1;none;Chapter 'considers the extent to which non-violent alternatives' succeeded, qualitative historical argument.
+R1366;N;N;N;E;T1;none;'explains and critically evaluates China's DRR reforms', a policy commentary.
+R1396;Y;?;N;E;T3;none;Outcome is 'humanitarian aid allocations' by donors, not incumbent vote.
+R1397;Y;Y;N;E;T3;none;Outcomes are 'political trust and satisfaction with the government', not votes.
+R1412;N;?;N;E;T1;none;'assesses the recent development of libraries in Myanmar', descriptive, no electoral outcome.
+R1438;N;N;N;E;T1;none;Qualitative account that 'begins by outlining the pattern of political crises in Northern Ireland'.
+R1463;Y;N;Y;E;T2;none;Treatment is 'constructing residential water cisterns in drought-prone areas', a development intervention, not a hazard event.
+R1464;Y;N;Y;E;T2;version;Treatment is 'constructing residential water cisterns in drought-prone areas', not a hazard event, same as R1463.
+R1471;N;N;N;E;T1;none;'This Essay examines the political economics of legislating Sandy's disaster recovery', response only.
+R1472;N;N;N;E;T1;none;'A Cartoon History of the George W. Bush Administration', a commentary book.
+R1480;Y;Y;Y;I;;none;'the Bow and Elbow rivers flooded', 'support for the incumbent mayor' compared in flooded areas.
+R1482;?;Y;?;U;;none;Book including 'blind retrospection--electoral responses to droughts, floods, and shark attacks', design unclear.
+R1553;?;N;N;E;T2;none;'an electoral earthquake' is metaphorical, study of electoral reform referendums.
+R1576;N;N;N;E;T1;none;Encyclopedia entry on Gerald Ford, 'the political storm' is metaphorical.
+R1582;Y;N;?;E;T2;none;'Hurricane season' is metaphorical for party system instability in Central and Eastern Europe.
+R1625;N;N;N;E;T1;none;Qualitative analysis of 'Tony Blair's style of leadership and decision-making in foreign policy'.
+R1630;N;?;N;E;T1;none;Qualitative study of 'campaign material' and references to 'Christchurch the city', no vote analysis.
+R1632;N;N;N;E;T1;none;Conference proceedings, 'The proceedings contain 1292 papers' on materials science and information technology.
+R1652;N;N;N;E;T1;none;Describes 'a plan for large-scale burn disaster response', no election.
+R1751;?;?;N;E;T3;none;Outcomes are web pages and 'attention levels and the content of the tweets', not votes.
+R1770;N;N;N;E;T1;none;'utilises Tuckman's theory of group development', 'storming' is metaphorical.
+R1807;?;?;?;U;;none;Abstract missing, title 'Catastrophic Politics: How Extraordinary Events Redefine Perceptions of Government' mentions catastrophe.
+R1821;N;N;N;E;T1;none;'A new paradigm for emergency networking is proposed', a technical framework.
+R1848;N;?;N;E;T1;none;Descriptive report 'Mexico: Issues for Congress', mentions 'a severe drought' and polls only.
+R1854;N;N;N;E;T1;none;Descriptive background report on Qatar, 'Operation Desert Storm' is a military operation.
+R1856;Y;?;N;E;T3;none;Outcomes are Twitter 'communicative metrics' across 'elections, natural disasters', not votes.
+R1895;?;N;N;E;T2;none;'water flow algorithm for multi-skewed handwritten text line segmentation', 'flooding' metaphorical.
+R1901;N;?;N;E;T1;none;News digest, 'Queensland was inundated', no analysis.
+R1905;N;N;N;E;T1;none;Essay arguing 'disaster relief is a bad public good', response only.
+R1910;Y;Y;N;E;T3;none;Outcome is 'mayoral turnout', turnout only.
+R1926;?;N;N;E;T2;none;'leader election in the presence of selfish nodes for intrusion detection', not a political election or natural hazard.
+R1966;N;?;?;E;T1;none;News digest, 'Pakistan was hit by the worst natural disaster in its history', no analysis.
+R2037;?;Y;?;U;;none;Abstract missing, title 'Elections and voting in post-Katrina New Orleans' mentions a disaster and elections.
+R2058;?;N;N;E;T2;none;Miocene 'ichnofauna', 'seasonal flooding events' unrelated to elections.
+R2071;Y;N;N;E;T2;none;Survey of legislators on 'term limits', 'like wildfire' is metaphorical.
+R2074;N;N;N;E;T1;none;Book that 'proposes a radically new and simple solution', 'election disaster' is metaphorical.
+R2129;N;N;N;E;T1;none;'combining a great degree of political theory with empirical material' on Moroccan democratization, qualitative.
+R2135;N;N;N;E;T1;none;'A microcontroller based insect pest detection and management system has been described'.
+R2163;N;N;N;E;T1;none;Descriptive chapter on Florida's 'Service First' civil service reform, 'hurricanes' only listed as news.
+R2170;N;N;?;E;T1;none;Descriptive chapter on 'New York's governorship', no natural hazard.
+R2186;N;Y;?;E;T1;none;Commentary that 'there may well be casualties among the politicians when voters go to the polls', no data.
+R2190;Y;Y;?;U;;none;'election in a large city followed a devastating flood', voters 'willing to punish the incumbent mayor', vote measure unclear.
+R2194;N;N;N;E;T1;none;Policy report on Afghanistan 'State building, sustaining growth, and reducing poverty'.
+R2245;N;?;?;E;T1;none;News digest, 'Drought and violence worsened in Zimbabwe', no analysis.
+R2260;N;N;N;E;T1;none;Descriptive overview of 'Terrorism in South Africa' and disaster management law.
+R2266;N;N;N;E;T1;none;Case analysis of 'Enron's self-described external business environment', 'a recipe for disaster' is metaphorical.
+R2284;?;N;?;E;T2;none;2002 French elections 'Interpreted at the time as a real earthquake', metaphorical.
+R2301;?;N;N;E;T2;none;'a flood of new regulations' is metaphorical, study of midnight regulations.
+R2362;?;?;?;U;;none;Abstract missing, title 'Small Earthquake in Austria: The National Election of 9 October 1994' mentions an election.
+R2368;N;N;N;E;T1;none;Short commentary that Republican majorities 'do not necessarily presage disaster', no data.
+R2369;?;?;?;U;;none;Abstract missing, title 'TORIES FACE DISASTER IN EUROPEAN ELECTION' mentions a disaster and an election.
+R2370;Y;N;N;E;T2;none;Comparison of Czech and Slovak survey data, 'stormy atmosphere' is metaphorical, no natural hazard.
+R2382;N;N;N;E;T1;none;Descriptive country profile of 'Honduras', 'fighting forest fires' mentioned only in passing.
+R2391;Y;N;?;E;T2;none;'the Chernobyl disaster' is a 'reactor accident', a technological disaster.
+R2421;N;N;?;E;T1;none;Practical lesson in which 'a technical flood prevention study within a small town is described'.
+R2437;?;?;?;U;;none;Abstract missing, title 'Electoral Consequences of Disaster Response to Hurricane María' mentions a disaster and elections.

@@ -1,0 +1,8 @@
+.DS_Store
+~$*
+*.aux
+*.log.bak
+*.out
+*.toc
+*.synctex.gz
+report/latex/main.pdf

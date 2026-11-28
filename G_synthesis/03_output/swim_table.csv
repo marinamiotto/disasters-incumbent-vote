@@ -1,0 +1,31 @@
+study,estno,studylab,country,gov_level,hazard_family,hazard_type,exposure,method,months_raw,direction,significance,tab_no,tab_col,page,rob_overall,overlap_group,drop_overlap
+R0121,1,Gualtieri et al. 2026 [R0121],Italy,national,geophysical,earthquake,continuous,change-on-change regression,2,incumbent gains,p<0.01,2,"Panel A, 3",11,some concerns,,0
+R0123,1,Spáč et al. 2026 [R0123],Türkiye,national,geophysical,earthquake,continuous,change-on-change regression,3,incumbent gains,p<0.05,2,Model 1,10,some concerns,I,0
+R0130,1,Garcia-Gibson 2026 [R0130],Argentina,local,climatological,drought,continuous,panel fixed effects,3-8,incumbent gains,not significant,4,main model,16,some concerns,,0
+R0236,1,Saglamdemir 2025 [R0236],Türkiye,national,geophysical,earthquake,binary,difference-in-differences or event study,3,incumbent gains,p<0.05,Figure 3; abstract and Section 4,"Collapsed-building exposure, May 2023 event-time point","1, 10, 22, 36",some concerns,I,1
+R0238,1,Baerlocher et al. 2025 [R0238],Brazil,national,climatological,drought,continuous,panel fixed effects,,incumbent gains,p<0.05,Table 2,3,10,some concerns,,0
+R0571,1,Birch et al. 2023 [R0571],Honduras,national,hydrological,flood,continuous,difference-in-differences or event study,1,incumbent loses,not significant,Table 2,Model 1 (National Party),8,some concerns,,0
+R0571,2,Birch et al. 2023 [R0571],Honduras,national,meteorological,tropical cyclone,continuous,difference-in-differences or event study,12,incumbent loses,not significant,Table 3,Model 1 (National Party),9,some concerns,,0
+R0730,1,Heersink et al. 2022 [R0730],United States,national,meteorological,tropical cyclone,continuous,change-on-change regression,0,incumbent loses,p<0.05,Table 1,"4 (Damage, contra-partisan)",11,some concerns,,0
+R0820,1,Blankenship et al. 2021 [R0820],India,regional,climatological,several,continuous,panel fixed effects,,no effect reported,not significant,Figure 2,Panel f,15,some concerns,H,0
+R1818,1,Cole et al. 2012 [R1818],India,regional,climatological,drought,continuous,panel fixed effects,5-9,incumbent loses,p<0.01,3,6,8,some concerns,H,1
+R2001,1,Healy et al. 2010 [R2001],United States,national,meteorological,tornado,continuous,panel fixed effects,,incumbent loses,p<0.10,Table 1b,2,7,some concerns,E,0
+R2094,1,Healy 2008 [R2094],United States,national,climatological,several,continuous,panel fixed effects,,incumbent loses,p<0.05,2,1,24,some concerns,F,0
+R0117,1,Avila 2026 [R0117],Chile,local,climatological,wildfire,continuous,panel fixed effects,0-12,incumbent gains,p<0.05,Table 3,12m (principal),19,high,,0
+R0139,1,Taheri Hosseinkhani 2026 [R0139],United States,local,several,several,binary,panel fixed effects,0-12,incumbent gains,not significant,4,1 (All Types): treated + treated x incumbent,11,high,K,0
+R0148,1,Eriksson 2026 [R0148],Sweden,national,geophysical,tsunami,continuous,difference-in-differences or event study,21,incumbent loses,p<0.01,Table 1,Model 4,10,high,,0
+R0215,1,Lago et al. 2025 [R0215],Multiple countries (96-country flood dataset; pooled),national,hydrological,flood,continuous,change-on-change regression,26,incumbent gains,p<0.01,Table 2,Left panel,8,high,J,0
+R0306,1,Gelvez 2025 [R0306],Colombia,national,several,several,continuous,panel fixed effects,0-48,incumbent loses,p<0.01,Table 1,1,18,high,,0
+R0357,1,Bonomo 2024 [R0357],Brazil,local,climatological,wildfire,continuous,panel fixed effects,1 to 3,incumbent loses,p<0.01,Table 3.3,6,63,high,,0
+R0556,1,Graham et al. 2023 [R0556],United States,national,several,several,continuous,panel fixed effects,,incumbent loses,not significant,Figure 1,Index; full; respecified,3,high,F,1
+R0556,2,Graham et al. 2023 [R0556],United States,national,meteorological,tornado,continuous,panel fixed effects,,incumbent loses,not significant,Figure 3,Damage used; full; respecified,6,high,E,1
+R0570,1,Martinez-Alvarez et al. 2023 [R0570],Mexico (Mexico City),regional,geophysical,earthquake,continuous,change-on-change regression,9,incumbent gains,p<0.01,Figure 6; Table 5 (sensitivity-analysis coefficient),"Distance to damage, any damaged housing",16;22,high,,0
+R0596,1,Gallagher 2023 [R0596],United States,national,several,several,continuous,panel fixed effects,1-6,incumbent loses,p<0.05,6,4 (IV imputation),37,high,E,1
+R1239,1,Rissmann 2018 [R1239],Multiple countries (111 in the source national dataset; selected model subset not enumerated),national,several,several,continuous,change-on-change regression,0-12,incumbent loses,not significant,5.1,"(1), Rapid Onset Disaster",145,high,J,1
+R1549,1,Eriksson 2016 [R1549],Sweden,national,meteorological,other severe storm,continuous,change-on-change regression,20,incumbent loses,p<0.01,1,Model 1,7,high,,0
+R1924,2,Gasper et al. 2011 [R1924],United States,regional,several,several,continuous,panel fixed effects,0-6,incumbent loses,p<0.01,1,Model 1,11,high,G,0
+R1938,1,Leeson et al. 2011 [R1938],United States (New Orleans),local,meteorological,tropical cyclone,continuous,change-on-change regression,,incumbent gains,p<0.05,2,1,16,high,K,1
+R1959,1,Szakonyi 2011 [R1959],Russia,national,climatological,wildfire,continuous,change-on-change regression,,incumbent loses,p<0.05,3,"Model 1, Fireshock",32,high,,0
+R2056,1,Healy et al. 2009 [R2056],United States,national,several,several,continuous,panel fixed effects,0-36,incumbent loses,not significant,5,1,13,high,E,1
+R2428,1,Abney et al. 1966 [R2428],United States,local,meteorological,tropical cyclone,binary,difference-in-differences or event study,2,incumbent loses,not significant,1,"flooded minus dry precincts, change 1962-1965",4,high,,0
+R1340,1,Stout 2018 [R1340],United States,regional,several,several,continuous,panel fixed effects,0-6,incumbent loses,p<0.01,Table 1,Extended model,4,very high,G,1

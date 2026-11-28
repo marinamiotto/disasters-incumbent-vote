@@ -1,0 +1,10 @@
+Records in input: 3691
+  Scopus: 1997
+  WoS: 1203
+  EconLit: 206
+  Scholar: 262
+  WP: 23
+Duplicates removed: 1251  (by rule: {'R1': 956, 'R3a': 128, 'R3b': 110, 'M': 21, 'R6': 11, 'R2': 9, 'R4': 8, 'R7': 5, 'R5': 3})
+Unique records after deduplication: 2440
+  of which without abstract: 202
+Pairs flagged for manual check: 153 (decided: {'DIFFERENT VERSION': 81, 'DIFFERENT STUDIES': 52, 'DUPLICATE': 20})

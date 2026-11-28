@@ -1,0 +1,81 @@
+\small
+\begin{longtable}{@{}L{5.0cm} L{3.2cm} L{8.0cm}@{}}
+\caption{Reliability statistics by stage (\texttt{REPORT\_NUMBERS}, tab Reliability). Each value is computed in the file named in the project log.}\label{tab:reliability}\\
+\toprule
+Statistic & Value & Detail \\
+\endfirsthead
+\toprule
+Statistic & Value & Detail \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+Statistic & Value & Detail \\
+\midrule
+\multicolumn{3}{@{}l}{\textit{STAGE 4: DEDUPLICATION}} \\
+Hand check of AI duplicate decisions & 20 / 21 confirmed & the one wrong decision (Gallagher 2019 article vs its Data Appendix) reversed, script re-run \\
+Random check of rule-based removals & 30 / 30 true duplicates & 0/30 errors, exact 95\% CI 0-11.6\% \\
+\midrule
+\multicolumn{3}{@{}l}{\textit{STAGE 5: PILOT (100 records, five authors + AI)}} \\
+All five authors same decision (I/U/E) & 75 / 100 & 21 forward-vs-exclude splits, 4 include-vs-unsure splits; consensus reached on all 25 \\
+Fleiss' kappa, five authors, forward vs exclude & 0.664 & I/U/E: 0.614 \\
+Pairwise Cohen's kappa, forward vs exclude & mean 0.665 (range 0.564-0.788) & the protocol reports mean and range \\
+AI vs human consensus: recall & 16 / 16 = 100\% & both runs forwarded every record the consensus forwarded (go/no-go criterion met) \\
+AI vs human consensus: specificity & 80 / 84 = 95.2\% & both runs \\
+AI vs consensus: agreement and Cohen's kappa (forward vs exclude) & 96\%; kappa 0.865 & I/U/E: 94\%; kappa 0.806 \\
+AI stability run 1 vs run 2 & 100\% agreement; kappa 1 &  \\
+\midrule
+\multicolumn{3}{@{}l}{\textit{STAGE 6: AI SCREENING (all 2,440 records)}} \\
+AI decisions & I 65; U 251; E 2,124 & 25 batches, Claude Opus 5.5, 23 Nov 2026, outside any Project, memory and web off \\
+\midrule
+\multicolumn{3}{@{}l}{\textit{STAGE 7: AUDIT (random 10\%, blind to the AI)}} \\
+Records audited & 244 & human screener vs AI, before adjudication \\
+Agreement forward vs exclude & 235 / 244 = 96.3\% & Cohen's kappa 0.832 \\
+Records sent to adjudication & 9 & 7 screener excludes / AI forwards; 2 screener forwards / AI excludes; adjudicator = an author other than the screener \\
+AI false negatives after adjudication & 0 / 211 & false-negative rate 0, exact 95\% CI 0-1.7\%; contingency (full human screening) not triggered \\
+Audited records going to full text & 29 & AI-forwarded records excluded at adjudication: 4 \\
+\midrule
+\multicolumn{3}{@{}l}{\textit{STAGE 8: FULL TEXT (two independent readers)}} \\
+Reports with a decision from both readers & 275 & of 283 retrieved; 8 with one reader missing went to the third author \\
+Observed agreement, include vs exclude & 93.5\% & both include 76; both exclude 181; disagreements 18 \\
+Cohen's kappa, include vs exclude & 0.847 & expected agreement 0.573 \\
+Records decided by the third author & 85 & 18 disagreements + 8 missing decisions + 59 agreed-but-unsure or different codes (17 per author) \\
+\midrule
+\multicolumn{3}{@{}l}{\textit{STAGE 9: EXTRACTION (author + AI, second-author resolution)}} \\
+Studies extracted by an author and by the AI & 58 & rows matched 93; only human 2; only AI 16 \\
+Pooled Cohen's kappa, categorical fields & 0.945 & pooled agreement 94.6\%; lowest fields: Author contact needed 0.287, Post-event controls 0.682, Significance 0.682 \\
+Exact matches, numerical fields & 725 / 837 = 86.6\% & Estimate as reported 66.7\%, SE reported 67.7\%, Observations 66.7\%, Units 81.7\% \\
+Discrepancies resolved by a second author & 413 & human value kept 317; AI value 68; neither 10; rows kept 3 (2 human-only, 1 AI-only); rows dropped 15 (AI-only) \\
+Final values that came from the AI extraction & 68 fields + 1 row of 96 & per-field shares in FINAL\_DATASET\_variable\_table.xlsx (largest: months from event to election 36\%, units 8\%) \\
+Human-reviewed & 96 / 96 rows = 100\% & MAER-Net dummy = 1 on every row \\
+\midrule
+\multicolumn{3}{@{}l}{\textit{STAGE 10: RISK OF BIAS (ROBINS-E)}} \\
+Calibration pilot (3 studies x 5 raters) & Fleiss' kappa 0.40 overall; 0.51 on 21 domain judgements & R0621, R0357, R1337 rated independently with the draft prompts; agreement 73\%; consensus meeting produced 6 clarifications (Clarification 3) built into the prompts \\
+Studies rated (ROBINS-E, 7 domains) & 58 & each author rates the studies they extracted \\
+Re-rated independently (20\%) & 12 & seed 20261126, drawn from the 46 studies not extracted by the re-rater \\
+Cohen's kappa on the overall judgement & 0.35 (95\% CI -0.17 to 0.87) & n = 12; agreement 8 / 12 = 66.7\%; expected 48.6\%; 4 disagreements, all one step (some concerns vs high: R0124, R0570, R1924 rated higher by the re-rater, R0730 lower), resolved by discussion \\
+Cohen's kappa by domain (same 12 studies) & D1 0.67; D2 0.81; D3 0.38; D4 1.00; D5 0.18; D6 0.64; D7 0.17 & agreement 83 / 92 / 67 / 100 / 58 / 83 / 67\%; all 84 domain judgements pooled: agreement 78.6\%, kappa 0.63 \\
+Studies by overall risk of bias & 1 / 28 / 28 / 1 & low / some concerns / high / very high (agreed ratings for the 4 disagreements) \\
+   meta-analysis studies (29) & 1 / 17 / 11 / 0 & low / some concerns / high / very high, before the overlap rule \\
+   SWiM studies (28) and R2438 & 0 / 11 / 16 / 1; R2438 high & low / some concerns / high / very high \\
+Domains most often high or very high & D1 confounding 12; D3 selection 8 & D2 exposure 5; D4 post-exposure 6 (5 high + 1 very high); D7 reported result 3; D5 missing data 2; D6 outcome 0 \\
+\midrule
+\multicolumn{3}{@{}l}{\textit{STAGE 11: SYNTHESIS (results\_table.csv, run of 27/11/2026, Stata 18)}} \\
+Independent samples pooled & 30 samples from 28 studies (40 estimate rows) & overlap rule: R1916 over R1338 (2002), R0943 over R1338 (2013), R0888 over R0124 (both high; more municipalities), R0533 over the R0067 tornado rows (both some concerns; more counties); R0124 leaves the meta-analysis; pooled studies: 1 low, 17 some concerns, 10 high \\
+Pooled effect (random effects, REML, HKSJ) & +0.28 pp (95\% CI -1.31 to 1.88) & t(29) = 0.36, p = 0.72 \\
+Heterogeneity & I2 98.2\%; tau2 14.9; Q(29) = 553.9, p < 0.001 & 95\% prediction interval -7.8 to 8.3 pp \\
+Common-effect model (comparison only) & +0.37 pp (0.19 to 0.55) & dominated by the three most precise samples (R1916, R0943 West, R0533) \\
+Timing: meta-regression on months & slope -0.12 pp per month (95\% CI -0.30 to 0.06) & n = 27 samples with a timing value; ranges at the midpoint \\
+Timing: within vs beyond 12 months & +1.20 (n = 19) vs -2.80 (n = 3) & beyond 12 months: 95\% CI -21.9 to 16.3 \\
+Office level (no test) & local -0.04 (7); regional +0.70 (8); national +0.20 (15) & hypothesis-generating \\
+Leave-one-study-out & range -0.01 to +0.68 & minimum without R0530 (Cerqua 2023, +9.2); maximum without R1378 (Heersink 2017, -10.8) \\
+Excluding high / very high risk of bias & +0.42 (95\% CI -1.86 to 2.69) & n = 20 samples \\
+Peer-reviewed studies only & +0.73 (95\% CI -1.37 to 2.83) & n = 20 samples \\
+Dependence checks & three-level -0.26 (-1.99 to 1.48); all 40 estimates independent -0.65 (-2.39 to 1.08) & neither used for inference \\
+Small-study effects & Egger z = -1.63, p = 0.10; trim-and-fill: 0 studies imputed & contour-enhanced funnel plot fig3; trim-and-fill fig4 \\
+SWiM: overlap rule & 28 studies, 30 estimates -> 20 independent samples (21 estimates) & same rule as the meta-analysis, applied within the SWiM synthesis: R2001 kept over R0556 (tornado row), R0596 and R2056 (US presidential, severe weather); R2094 over R0556 (index row); R1924 over R1340 (US governors 1970-2006); R0820 over R1818 (India monsoons); R0123 over R0236 (Turkiye 2023); R0215 over R1239 (cross-country floods); R0139 over R1938 (Katrina, New Orleans among the 2,400 cities). 8 studies leave; the two R0571 estimates (same municipalities) form one sample \\
+SWiM: direction of effects & 20 samples: 11 losses, 8 gains, 1 with no direction reported (R0820) & share of gains among the 19 samples with a direction 0.42 (95\% CI 0.20 to 0.67); exact sign test p = 0.65; each sample counted once; R0820 shows its results only as graphs, with no relationship, so it has no sign \\
+Overlaps between the two syntheses (kept in both, listed in the report) & 4 pairs & L'Aquila 2009: R0121 (SWiM, gain) and R0530 (meta, gain); Hurricane Sandy 2012: R0730 (SWiM, loss) and R1766 (meta, gain); Turkiye 2023: R0123 (SWiM, gain) and R0210 (meta, loss); US governors 1970-2006: R1924 (SWiM, loss) and R0533 (meta, gain) \\
+GRADE certainty of the pooled estimate & LOW (high minus 2) & rated down for inconsistency (-1: I2 98.2\%, prediction interval -7.8 to 8.3 spans gains and losses; 16 of 30 samples positive, so not -2) and imprecision (-1: 95\% CI -1.31 to 1.88 includes election-deciding gains and losses); not rated down for risk of bias (10 of 28 pooled studies high, 33.2\% of the weight, conclusion unchanged without them), indirectness (15 countries, 5 hazard families, 3 office levels, no category above half of the samples) or publication bias (Egger p = 0.10, trim-and-fill 0, peer-reviewed-only +0.73) \\
+Second-author re-run: all outputs match & all outputs agree & StataNow 19.5 vs Stata 18: the three analysis files and four of five output files identical; results\_table differs only below 1e-9 (Appendix G) \\
+\end{longtable}

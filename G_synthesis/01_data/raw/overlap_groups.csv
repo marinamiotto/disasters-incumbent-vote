@@ -1,0 +1,30 @@
+overlap_group,study,estno,units_study,units_note,disaster_and_election
+A,R1916,1,299,electoral districts (all Germany),August 2002 Elbe flood; German federal election Sept 2002
+A,R1338,1,402,districts (all Germany),August 2002 Elbe flood; German federal election Sept 2002
+B,R0943,1,2168,municipalities in districts with a flooded municipality (939 West + 1229 East),June 2013 Elbe/Danube floods; German federal election Sept 2013
+B,R0943,2,2168,municipalities in districts with a flooded municipality (939 West + 1229 East),June 2013 Elbe/Danube floods; German federal election Sept 2013
+B,R1338,3,402,districts (all Germany),June 2013 Elbe/Danube floods; German federal election Sept 2013
+B,R1338,4,402,districts (all Germany),June 2013 Elbe/Danube floods; German federal election Sept 2013
+C,R0888,1,5549,"at least 5,549 municipalities: the paper's full sample includes the 5,549 municipalities (10,073 observations) that matching would drop (fn. 14, PDF p. 6); 12,893 vote-share observations 1993-2015 (PDF p. 4); total municipality count not stated",Italian earthquakes; municipal elections 1993-2015
+C,R0124,1,1816,municipalities,Italian earthquakes; municipal elections 1993-2019
+D,R0533,1,3108,"counties: total number of counties in the dataset is 3,108 (PDF p. 117); 35,672 / 35,309 county-election observations in Table D.4",US deadly tornadoes; gubernatorial elections 1960-2020
+D,R0533,2,3108,"counties: total number of counties in the dataset is 3,108 (PDF p. 117); 35,672 / 35,309 county-election observations in Table D.4",US deadly tornadoes; gubernatorial elections 1960-2020
+D,R0067,9,2724,"at most 2,724 counties: county count of the gubernatorial models not stated; elections are Nov 2016-2022 only, so the units are counties of the 45 states with even-year governor elections, i.e. the 3,144 counties of the county layer (PDF p. 113) minus the 420 counties and county equivalents of KY, LA, MS, NJ and VA",US tornadoes 2016; gubernatorial elections Nov 2016
+D,R0067,10,2724,"at most 2,724 counties: county count of the gubernatorial models not stated; elections are Nov 2016-2022 only, so the units are counties of the 45 states with even-year governor elections, i.e. the 3,144 counties of the county layer (PDF p. 113) minus the 420 counties and county equivalents of KY, LA, MS, NJ and VA",US tornadoes 2018; gubernatorial elections Nov 2018
+D,R0067,11,2724,"at most 2,724 counties: county count of the gubernatorial models not stated; elections are Nov 2016-2022 only, so the units are counties of the 45 states with even-year governor elections, i.e. the 3,144 counties of the county layer (PDF p. 113) minus the 420 counties and county equivalents of KY, LA, MS, NJ and VA",US tornadoes 2020; gubernatorial elections Nov 2020
+E,R2001,1,,"counties: 42,272 county-election observations; county count not stated",US tornado and severe-weather damage; presidential elections 1952-2004
+E,R0556,2,,"counties: count only in the online appendix, not available",US tornado damage (reanalysis of R2001); presidential elections 1952-2016
+E,R0596,1,,"counties: 167,124 county-month observations; county count not stated",US weather damage (SHELDUS); presidential elections 1972-2004
+E,R2056,1,,"counties: 15,561 observations; county count not stated",US disaster damage (SHELDUS); presidential elections 1988-2004
+F,R2094,1,,"states: Alaska, Hawaii and DC excluded; count not stated",US drought/wet index (PDSI); presidential elections 1896-2004
+F,R0556,1,,"states: count only in the online appendix, not available",US drought/wet index (reanalysis of Achen and Bartels); presidential elections 1900-2016
+G,R1924,2,,"counties: 'over 3,100', exact count not stated",US severe-weather damage (SHELDUS); gubernatorial elections 1970-2006
+G,R1340,1,,"counties: 15,580 observations; county count not stated",US weather damage (SHELDUS, same database and window); gubernatorial elections 1970-2006
+H,R0820,1,4313,constituencies in Indian states,Indian monsoon rainfall (SPEI); state assembly elections 1977-2007
+H,R1818,1,,"districts: 2,091 observations; district count not stated",Indian monsoon rainfall deviation; state assembly elections 1977-1999
+I,R0123,1,973,districts,February 2023 earthquakes; Turkish presidential election May 2023
+I,R0236,1,,"districts: count not stated",February 2023 earthquakes; Turkish elections May 2023
+J,R0215,1,96,countries,Floods 1985-2021; national elections in 96 countries
+J,R1239,1,,"countries: 640 observations in the model; the 111 countries of the source dataset are not all in the estimation sample",Rapid-onset disasters 1961-2014; national lower-house elections 1962-2015
+K,R0139,1,,"cities: 2,400 unique cities, not listed; the sample almost certainly includes New Orleans",FEMA-declared disasters incl. Hurricane Katrina; US mayoral elections 1989-2021
+K,R1938,1,434,precincts of New Orleans,Hurricane Katrina 2005; New Orleans mayoral election 2006

@@ -1,0 +1,101 @@
+ID;Q1;Q2;Q3;DECISION;CODE;TAG;REASON
+R2301;N;N;N;E;T1;none;Commentary that 'regulations have increased on the average of 17%' after elections, no natural hazard and no vote outcome.
+R2302;?;?;?;U;;none;No abstract, title mentions 'Election 2000' and 'how to avoid such disasters in the future'.
+R2303;N;N;N;E;T1;none;Argumentative essay, 'It argues that political fronts are subordinate to their terrorist groups', 'flood of concessions' is metaphorical.
+R2304;N;N;?;E;T1;none;Essay where the Balkans is an earthquake zone 'Literally and figuratively', the election being 'a massive political tremor'.
+R2305;N;N;N;E;T1;none;Conference proceedings on 'Distributed Computing', 'leader election protocol' and 'flooding' are technical terms.
+R2306;N;N;N;E;T1;none;Theoretical 'model is proposed' for electrons 'during geomagnetic storms', not an eligible hazard or an election.
+R2307;?;Y;Y;U;;none;'Defeat of the Congress in the assembly election was penalty for its awful handling of the cyclone', method unclear.
+R2308;?;N;?;E;T2;none;'before the storm' refers to 'the May 19, 2000, coup in Fiji', not a natural hazard.
+R2309;N;N;N;E;T1;none;Technical description of 'an IP multicast implementation', 'flooding process' and 'election of the designated router' are networking terms.
+R2310;?;N;N;E;T2;none;'aftermath of the storm' is a metaphor for 'Proposition 227', outcome is 'achievement scores of California's English learners'.
+R2311;N;N;N;E;T1;none;Theoretical 'randomized initialization protocols for ad hoc networks', 'electing a leader' is a computing task.
+R2312;N;N;N;E;T1;none;'The author reviewed evidence' that sociopolitical events affect delusions of psychotic patients, no electoral outcome.
+R2313;N;N;N;E;T1;none;Qualitative 'Case studies from East Asia and Latin America' on state-community synergies, 'drought relief' only mentioned.
+R2314;N;N;?;E;T1;none;Commentary calling the election 'a political earthquake of even greater magnitude than the quake', a metaphorical use.
+R2315;N;?;N;E;T1;none;Descriptive trade report, 'Data on import/export, prices, employment etc are given in tabular format', outcome is exports.
+R2316;Y;N;N;E;T2;none;Geochemistry of 'Ultramafic xenoliths', 'flood basalt' volcanism at '65-68 Ma', 'election microprobe' is a typo.
+R2317;Y;N;Y;E;T2;none;Studies 'the 1992 congressional check-kiting scandal' and incumbents, 'scandal storm' is metaphorical.
+R2318;?;N;N;E;T2;none;Content analysis of TV coverage where 'the drought in the Northeast' was 'virtually ignored', outcome is media bias.
+R2319;?;N;N;E;T2;none;'earthquake elections' is metaphorical, the study concerns 'party system change in Scandinavia since 1970'.
+R2320;?;N;N;E;T2;none;Women's policies 'often compared to an earthquake', outcome is women's 'political participation patterns'.
+R2321;N;N;N;E;T1;none;Descriptive project history, 'The Countywide Initiative failed at the ballot box', no disaster effect studied.
+R2322;N;N;N;E;T1;none;Engineering paper on 'seismic resistance experience in application to equipment', 'election of strengthening approaches' means selection.
+R2323;N;N;N;E;T1;none;Qualitative 'evaluation of its performance' of a select committee, 'Small earthquake in Chile' is metaphorical.
+R2324;?;N;N;E;T2;none;Devises 'a prospective ionospheric index', 'storm-time responses' are geomagnetic, 'Election content' is a typo.
+R2325;N;N;N;E;T1;none;Models 'created to simulate existing conditions' for a flood control plan 'on the November 1997 ballot'.
+R2326;Y;N;N;E;T2;none;Particle measurements on orbital station Mir, 'the storm of March 24 1991' is geomagnetic, 'elections' is a typo.
+R2327;Y;N;N;E;T2;none;'ESR isochron dating of the Nojima Fault gouge', 'election spin resonance' is a typo, no electoral analysis.
+R2328;?;?;?;U;;none;'it was the coverage of disaster' that 'determined the voting patterns' in the 1996 Israeli elections, disaster type unclear.
+R2329;N;N;N;E;T1;none;'A broad overview is provided' of post-apartheid South Africa, 'problems and disasters' is general.
+R2330;N;N;N;E;T1;none;Book review, 'In this review, Professor Calabresi argues', 'flood of recent conservative and libertarian proposals' is metaphorical.
+R2331;N;N;?;E;T1;none;Descriptive annual review, 'Pollution from fires in nearby Indonesia' came after 'a general election and a resounding win'.
+R2332;N;N;?;E;T1;none;Descriptive annual review, 'Taiwan's diplomatic earthquake' and 'financial storm' are metaphors.
+R2333;N;N;N;E;T1;none;Argues 'the reform movement is, by its very nature, incremental', 'crisis management after the Kobe earthquake' only listed.
+R2334;Y;Y;N;E;T3;none;Psychosocial effects of 'the 1989 Newcastle earthquake', 'electoral rolls' only the sampling frame, outcome 'Psychological morbidity'.
+R2335;N;?;N;E;T1;none;Commentary on wetlands after 'Recent droughts', listing policy challenges for 'The new Labour Government'.
+R2336;N;N;N;E;T1;none;'This article discusses the work conducted by opinion poll companies since the 1992 polls disaster'.
+R2337;Y;N;?;E;T2;none;'regression model' of the 1994 vote, 'Republican earthquake' is metaphorical, no natural hazard.
+R2338;N;N;N;E;T1;none;Descriptive country review, 'an election and is now beset by a severe drought', the drought follows the election.
+R2339;?;N;N;E;T2;none;Solar physics, 'noise storms' and 'interplanetary election beams' are not natural hazards or elections.
+R2340;N;N;N;E;T1;none;Theoretical 'middle range theory' of workplace structures, 'case studies of specific disasters' are not analysed.
+R2341;N;N;N;E;T1;none;Historical description of 'four programs that were of particular interest to nursing' under the New Deal.
+R2342;N;N;N;E;T1;none;'A detailed review of the more important palaeoflood methods', no election.
+R2343;N;N;N;E;T1;none;Descriptive account of 'Proposition 204' funding, a referendum, areas allowed 'to flood periodically', no incumbent support.
+R2344;N;N;N;E;T1;none;Theoretical 'Markov process' of growth, 'forest fires, and to voter models' are only applications.
+R2345;N;?;N;E;T1;none;Descriptive status report, 'drought conditions developed' in Europe, 'Congressional elections of 1994' only mentioned.
+R2346;N;N;N;E;T1;none;Essay in which trade unionists 'stormed the Australian Parliament', no natural hazard.
+R2347;N;N;N;E;T1;none;'This paper discusses the various issues involved', 'A flood of bids and counterbids' is metaphorical.
+R2348;Y;N;N;E;T2;none;Uses 'monthly public opinion polls', 'stormy weather' is metaphorical, outcome is support in polls.
+R2349;?;N;Y;E;T2;none;Report on the Belgian 1995 election, 'deliverance from electoral disaster' is metaphorical.
+R2350;N;N;N;E;T1;version;Same abstract as R2340, 'middle range theory' of workplace structures, 'case studies of specific disasters' not analysed.
+R2351;?;N;?;E;T2;none;Israel's 1996 elections as 'A second political earthquake', metaphorical, no natural hazard.
+R2352;N;Y;N;E;T1;none;Discourse study of 'a six year drought' and 'voter approval for importing water supplies', not incumbent support.
+R2353;N;N;N;E;T1;none;'This article provides a critique of the information superhighway', 'destined to disaster' is figurative.
+R2354;Y;N;N;E;T2;none;Polls 'were a statistical disaster', a 'components-of-variance model' of poll errors.
+R2355;Y;N;N;E;T2;none;Valuation of 'flood risk reduction' and 'Voting behavior in a referendum', no flood event or incumbent outcome.
+R2356;N;?;N;E;T1;none;'First thoughts' critique of 'Amartya Sen's observation' on famine and elections, a conceptual argument.
+R2357;Y;N;N;E;T2;none;Erosion mapping in 'the Mfolozi drainage basin', 'flood plain' deposition, no election.
+R2358;N;N;N;E;T1;none;Descriptive account of 'The Drought Network' and HIV/AIDS advocacy before Malawi's election.
+R2359;?;?;?;U;;none;No abstract, title mentions 'Election' and 'a conservative tsunami floods the nation'.
+R2360;?;N;N;E;T2;none;'environmental disasters' only listed as critical events, the case is 'a tax-increase referendum' in Nashville.
+R2361;N;N;?;E;T1;none;'Guy Thornton reports on the general election upset', 'political earthquake' is metaphorical.
+R2362;?;?;?;U;;none;No abstract, title mentions 'Small Earthquake' and 'The National Election of 9 October 1994'.
+R2363;?;?;?;U;;none;No abstract, title 'The March 1995 Finnish Election' mentions an election.
+R2364;?;?;?;U;;none;No abstract, title 'CANADA ELECTORAL EARTHQUAKE' mentions an election.
+R2365;Y;N;Y;E;T2;none;Effects of 'Bank overdrafts' on House incumbents, 'did not automatically spell disaster' is figurative.
+R2366;Y;N;N;E;T2;version;Same Roanoke 'flood risk reduction' valuation as R2355, 'voting behavior in a bond referendum'.
+R2367;N;N;N;E;T1;none;Essay in which Salinas 'managed to get the ship out of the storm', no natural hazard.
+R2368;N;N;N;E;T1;none;Commentary that Republican majorities 'do not necessarily presage disaster'.
+R2369;?;?;?;U;;none;No abstract, title 'TORIES FACE DISASTER IN EUROPEAN ELECTION' mentions disaster and election.
+R2370;Y;N;N;E;T2;none;Czech and Slovak 'sociological surveys' of attitudes, 'stormy atmosphere of radical social changes' is metaphorical.
+R2371;N;N;N;E;T1;none;'Drawing from observations and interviews', candidates 'flooded the airwaves', no natural hazard.
+R2372;?;N;Y;E;T2;none;LDP unseated but 'not accomplished by some kind of electoral earthquake', a 'normal scandal election'.
+R2373;?;N;N;E;T2;none;'questionnaire' on F-16 ejections during 'Operation Desert Storm', a war.
+R2374;N;N;N;E;T1;none;'An elliptical mesocyclone model is developed' providing 'simulations', no election.
+R2375;N;N;N;E;T1;none;'A simulation of the OSPF Election Protocol', flooding is a routing term.
+R2376;?;N;?;E;T2;none;The disaster is 'a poisoning caused by illicit liquor', a man-made disaster.
+R2377;N;N;N;E;T1;none;Commentary that 'incumbent leaders thwart elections', 'To avoid neglect that leads to disaster'.
+R2378;N;N;N;E;T1;none;Commentary on health care, 'Congress is flooded with health-care financing legislation'.
+R2379;N;?;N;E;T1;none;Qualitative account of caudillo urban policy, 'a devastating hurricane hit the island' as Trujillo 'came into power'.
+R2380;?;Y;N;E;T3;none;'Hurricane Gilbert' and 'pre-election year climate' discussed for their effects 'on the Jamaican economy', no vote outcome.
+R2381;N;N;N;E;T1;none;Commentary on 'Drought-proofing' by desalting after 'the voters of Santa Barbara' took actions.
+R2382;N;N;N;E;T1;none;Descriptive country profile, armed forces 'fighting forest fires', no electoral analysis.
+R2383;N;N;N;E;T1;none;'A leader election algorithm is presented' using 'timestamped multiple-sourced flooding', theoretical.
+R2384;?;?;?;U;;none;No abstract, title 'THE 1992 ELECTORAL EARTHQUAKE' mentions an election.
+R2385;Y;N;N;E;T2;none;'Voting behavior in a flood control referendum', no flood event and no incumbent outcome.
+R2386;N;N;N;E;T1;none;'presents a procedure for identifying the risks associated with miscible EOR projects', oil-field flooding.
+R2387;N;N;N;E;T1;none;Book review of 'six authors' on Hong Kong, 'the floodgates' is figurative.
+R2388;Y;N;N;E;T2;none;Survey 'before and after desert storm', the 'Gulf War', outcome is attitudes.
+R2389;N;N;N;E;T1;none;'It is argued' for engineering ethics, the 'Space Shuttle Challenger disaster' is technological.
+R2390;N;N;N;E;T1;none;'Reviews and Short Notices' listing books, no empirical analysis.
+R2391;Y;N;?;E;T2;none;Surveys on 'the Chernobyl disaster', a 'reactor accident', not a natural hazard.
+R2392;N;N;N;E;T1;none;Policy commentary 'Space debris: Can policy avoid disaster', no data analysis.
+R2393;N;N;N;E;T1;none;Commentary on 'advanced weather products' for aviation including 'tornadoes' warnings, no election.
+R2394;?;N;Y;E;T2;none;Liberal party 'stumbled from disaster to disaster', metaphorical, narrative of the 1988 election.
+R2395;?;?;?;U;;none;No abstract, title 'British general election, 1987: Small earthquake' mentions an election.
+R2396;N;N;N;E;T1;none;'In this essay we examine' industrial crises, man-made 'industrial hazards'.
+R2397;?;?;?;U;;none;No abstract, title 'ELECTION DAY FLOOD, 1985' mentions a disaster and an election.
+R2398;Y;N;N;E;T2;none;Barley germplasm from 'highly drought-prone areas', 'election' is a typo for selection.
+R2399;N;?;N;E;T1;none;Descriptive country profile, 'the drought of 1987 took their toll on the Zimbabwean economy'.
+R2400;?;?;?;U;;none;No abstract, title 'A stormy assembly: Electoral paradoxes' mentions elections.

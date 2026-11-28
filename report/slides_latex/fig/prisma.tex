@@ -1,0 +1,29 @@
+\documentclass[tikz,border=4pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{lmodern}\usepackage{xcolor}\usepackage[none]{hyphenat}
+\usetikzlibrary{positioning,arrows.meta,calc}
+\definecolor{madrid}{rgb}{0.2,0.2,0.7}\definecolor{madridlight}{rgb}{0.86,0.86,0.94}\definecolor{madridpale}{rgb}{0.95,0.95,0.98}\definecolor{madridgray}{gray}{0.35}
+\begin{document}
+\begin{tikzpicture}[font=\footnotesize\sffamily,
+  box/.style={draw=madrid, rounded corners=1pt, fill=madridpale, align=left, text width=5.0cm, inner sep=4pt},
+  side/.style={draw=madrid, rounded corners=1pt, fill=white, align=left, text width=5.0cm, inner sep=4pt},
+  lab/.style={fill=madrid, text=white, rotate=90, anchor=south, align=center, inner sep=3pt, font=\footnotesize\sffamily\bfseries},
+  arr/.style={-{Latex[length=2mm]}, madrid, thick}]
+\node[box, anchor=north west] (ident) at (0,0) {Records identified from databases (n = 3,406): Scopus 1,997; Web of Science 1,203; EconLit 206\\ Other sources (n = 285): Google Scholar 262; IDEAS/RePEc 16; SSRN 7\\ Total n = 3,691};
+\node[side, anchor=north west] (dup) at ($(ident.north east)+(8mm,0)$) {Records removed before screening:\\ duplicates n = 1,251 (1,230 rule-based; 21 AI-assisted, checked by hand)\\ marked ineligible by automation tools n = 0};
+\node[box, anchor=north west] (screen) at ($(ident.south west)+(0,-9mm)$) {Records screened\\ n = 2,440 (202 without abstract)};
+\node[side, anchor=north west] (excl) at ($(screen.north east)+(8mm,0)$) {Records excluded n = 2,132\\ by the automation tool (AI first screener) 2,124; by humans 8\\ (344 records also screened by humans: pilot 100, audit 244; 0 AI false negatives)};
+\node[box, anchor=north west] (sought) at ($(screen.south west)+(0,-19mm)$) {Reports sought for retrieval\\ n = 308};
+\node[side, anchor=north west] (notret) at ($(sought.north east)+(8mm,0)$) {Reports not retrieved n = 30\\ (25 not accessible; 5 corrupted or preview-only)};
+\node[box, anchor=north west] (assess) at ($(sought.south west)+(0,-9mm)$) {Reports assessed for eligibility\\ n = 278 (two independent readers)};
+\node[side, anchor=north west] (ftexcl) at ($(assess.north east)+(8mm,0)$) {Reports excluded n = 193\\ F1 no quantitative estimate 108\\ F2 exposure not eligible 33\\ F3 outcome not eligible 50\\ F4 no eligible comparison 2\\ F5 retracted 0};
+\node[box, anchor=north west, fill=madridlight] (incl) at ($(assess.south west)+(0,-19mm)$) {Studies included in the review n = 58\\ Reports of included studies n = 86\\ (85 via databases and registers; 1 via other methods)\\ Meta-analysis 29 studies (30 samples); SWiM 28; neither 1};
+\node[box, anchor=north west] (other) at ($(dup.north east)+(8mm,0)$) {Identification via other methods\\ Reports identified from the authors' repository n = 1 (later version of an included working paper)\\ sought 1, retrieved 1, assessed 1, included 1\\ Citation searching: not performed (Amendment 1)};
+\draw[arr] (ident) -- (screen); \draw[arr] (screen) -- (sought); \draw[arr] (sought) -- (assess); \draw[arr] (assess) -- (incl);
+\draw[arr] (ident.east) -- (dup.west |- ident.east); \draw[arr] (screen.east) -- (excl.west |- screen.east); \draw[arr] (sought.east) -- (notret.west |- sought.east); \draw[arr] (assess.east) -- (ftexcl.west |- assess.east);
+\draw[arr] (other.south) -- (other.south |- incl.east) -- (incl.east);
+\coordinate (lx) at ($(ident.west)+(-4mm,0)$);
+\node[lab, minimum width=1.6cm] at (lx |- ident.center) {Identification};
+\coordinate (smid) at ($(screen.north)!0.5!(assess.south)$); \node[lab, minimum width=3.6cm] at (lx |- smid) {Screening};
+\node[lab, minimum width=1.6cm] at (lx |- incl.center) {Included};
+\end{tikzpicture}
+\end{document}

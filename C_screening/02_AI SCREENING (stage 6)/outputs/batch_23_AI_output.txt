@@ -1,0 +1,101 @@
+ID;Q1;Q2;Q3;DECISION;CODE;TAG;REASON
+R2201;?;?;?;U;;none;No abstract, title mentions 'political disaster' and 'election triumph', so the missing-abstract rule requires U.
+R2202;?;N;N;E;T2;none;Higher-education finance study, 'Bildungskatastrophe (education disaster)' is metaphorical, no natural hazard or incumbent vote outcome.
+R2203;N;N;N;E;T1;none;News item on defense cuts as 'the government scrambles to reduce overall expenditure', not an empirical study.
+R2204;N;N;N;E;T1;none;Simulation of future risk under 'four future scenarios' via 'modelling that was undertaken', no real pre-election event.
+R2205;N;N;N;E;T1;none;Commentary, 'We were flooded with all sorts of measures' is metaphorical, no data analysis.
+R2206;N;N;N;E;T1;none;'institutional economic analysis' of the music industry, 'globalization storm' is metaphorical.
+R2207;N;N;N;E;T1;none;Commentary on 'Catastrophe insurance' and climate change, no data analysis or election outcome.
+R2208;N;N;N;E;T1;none;Wireless protocol design, 'local leader election' and 'Signal Strength Aware Flooding' are technical terms.
+R2209;Y;N;N;E;T2;none;Plant genotype study, 'resistant to drought' and 'election of strategies' are incidental, no hazard event or election.
+R2210;N;N;N;E;T1;none;Network algorithm with 'simulation results', 'election criteria' and 'flooding capacity' are technical terms.
+R2211;N;N;N;E;T1;none;Practitioner reflection 'written as my observations of the lessons learned' on convention security, no natural hazard.
+R2212;Y;N;N;E;T2;none;'flooded society with official propaganda' is metaphorical, outcome is 'approval rating of the president'.
+R2213;N;N;N;E;T1;none;Maintenance guidance that 'identifies eight common maintenance problem areas', not an empirical study.
+R2214;N;N;N;E;T1;none;Descriptive 'Survey of recent developments', the 'earthquake and a catastrophic tsunami' came after the 'president's clear election victory'.
+R2215;N;N;N;E;T1;none;'illustrates the role of preconceived ideas' with 'two significant examples', 'economic disasters' are deflationary periods.
+R2216;N;N;N;E;T1;none;Commentary on 'The November 2004 presidential election', 'doomed to disaster' is metaphorical.
+R2217;Y;?;N;E;T3;none;Outcome is 'hotel stock returns', with 'the 921 earthquake' and 'presidential elections' as predictors, no incumbent vote outcome.
+R2218;N;N;N;E;T1;version;Same text as R2215, 'illustrates the role of preconceived ideas', 'economic disasters' are deflationary periods.
+R2219;N;N;N;E;T1;none;Telecom commentary, 'storm the bastions of national incumbents' is metaphorical.
+R2220;N;N;N;E;T1;none;Descriptive account of 'The removal from power' of a Russian general, 'disasters' are military.
+R2221;N;N;N;E;T1;none;Commentary, 'created a perfect storm for the reauthorization of TEA-21' is metaphorical.
+R2222;N;N;N;E;T1;none;'drawing upon insights from public choice theory', 'recipe for long-term disaster' is metaphorical.
+R2223;N;N;N;E;T1;none;Qualitative urban study, 'no longer one of misery and drought' describes an image, not a pre-election hazard.
+R2224;?;?;?;U;;none;No abstract, title mentions 'Election year', so the missing-abstract rule requires U.
+R2225;Y;N;N;E;T2;none;Solar physics, 'coronal mass elections' and 'two great storms' are geomagnetic, not eligible hazards or elections.
+R2226;Y;N;?;E;T2;none;Canadian vote choice model, 'electoral disaster' is metaphorical, no natural hazard.
+R2227;?;N;?;E;T2;none;No abstract, title 'Instituto Juan March' names an institute and mentions no disaster or election.
+R2228;N;?;N;E;T1;none;Conceptual essay on legitimacy listing 'response to natural disasters' among variables, no data analysis.
+R2229;N;N;N;E;T1;none;Discussion of risk where 'earthquake trends' and 'election results' are examples of self-organized criticality.
+R2230;N;N;N;E;T1;none;Discourse essay on a 'symbolic language of nationalism', 'political disaster' is metaphorical.
+R2231;Y;N;N;E;T2;none;'World Trade Center disaster' is man-made, outcomes are 'symptoms and pulmonary function changes'.
+R2232;Y;?;N;E;T3;none;Studies 'flash flood in the Elbe region shortly before the last federal election' but outcomes are 'popularity' and 'evaluation of parties'.
+R2233;N;N;N;E;T1;none;Advice piece, 'time to revisit your major incident response plan', no data analysis.
+R2234;N;N;N;E;T1;none;Essay on political marketing, 'political earthquake' is metaphorical.
+R2235;N;N;N;E;T1;none;'The jeremiad' essay on technology, 'amelioration and disaster' is metaphorical.
+R2236;N;N;N;E;T1;none;Media discourse analysis, 'a flood of refugees' is metaphorical.
+R2237;N;N;N;E;T1;none;Historical account of library development, 'times of flood' is incidental, no election analysis.
+R2238;N;N;N;E;T1;none;Historical essay, 'barring a political or economic earthquake' is metaphorical.
+R2239;N;N;N;E;T1;none;News commentary, 'deal drought in Venezuela's oil sector' is metaphorical.
+R2240;N;N;N;E;T1;none;Commentary, 'stormy relationship with Europe' is metaphorical.
+R2241;?;N;?;E;T2;none;'generational earthquake' is metaphorical, article stresses 'regional voting pattern' in the 2002 election.
+R2242;?;?;?;U;;none;No abstract, title mentions 'flood' and 'German general election 2002', so the missing-abstract rule requires U.
+R2243;N;N;N;E;T1;none;Management advice, 'Succession planning is necessary to avoid future disaster' is metaphorical.
+R2244;N;N;N;E;T1;none;Political essay on 'Russia's war in Chechnya', no natural hazard or data analysis.
+R2245;N;?;N;E;T1;none;News digest noting 'Drought and violence worsened in Zimbabwe' and a Pakistan election, no analysis.
+R2246;N;N;N;E;T1;none;Theory, 'We study a model of competition among polling stations', 'election disaster' is metaphorical.
+R2247;N;N;N;E;T1;none;Essay on 'Drug trafficking and transnational security', 'ongoing disaster' is metaphorical.
+R2248;N;N;N;E;T1;none;Computing paper on 'distributed algorithms' and 'leader election', not real elections or hazards.
+R2249;Y;N;?;E;T2;none;'quiet earthquake' is metaphorical, data from the 'Welsh National Assembly Election Study'.
+R2250;?;?;?;U;;none;No abstract, title mentions 'storm' and 'Elections', so the missing-abstract rule requires U.
+R2251;N;N;N;E;T1;none;Historiographical essay, 'crumbling floodgates of colonial structures' is metaphorical.
+R2252;N;N;N;E;T1;none;Essay on the end of 'the Mitterrand Strategy', 'far from being a disaster' is metaphorical.
+R2253;N;N;N;E;T1;none;Book introduction that 'provides an overview', 'earthquake elections' is metaphorical.
+R2254;?;N;?;E;T2;none;'an electoral disaster for Labor' is metaphorical, no natural hazard in the 2003 Knesset election analysis.
+R2255;N;?;N;E;T1;none;Market commentary, 'Hurricane Isabel will pull down gas demand', outcome is gas prices, not votes.
+R2256;N;N;N;E;T1;none;Descriptive policy account of the 'foot and mouth disease (FMD) epidemic', an epidemic, not an eligible hazard.
+R2257;N;N;N;E;T1;none;Legal-historical essay on 'owl protection', 'catastrophic forest fires' appear only as a policy aim.
+R2258;?;N;?;E;T2;none;Book on 'The New Hampshire Primary', 'Stormy Weather' is metaphorical.
+R2259;Y;N;N;E;T2;none;Chemical synthesis, 'a pair of elections' and 'water flooding test' are technical terms.
+R2260;N;N;N;E;T1;none;Descriptive overview of terrorism and 'Disaster management in South Africa', no data analysis.
+R2261;Y;N;N;E;T2;none;Survey on the Court's 'legitimacy', 'weather the storm' is metaphorical.
+R2262;?;N;N;E;T2;none;Campaign finance argument, 'flooding the states with campaign donations' is metaphorical.
+R2263;Y;N;N;E;T2;none;Political influences on 'rate of disaster declaration' and 'FEMA disaster expenditures', response alone, outcome is aid allocation.
+R2264;?;N;N;E;T2;none;The Millennium Dome 'cultural disaster' is metaphorical, not a natural hazard.
+R2265;N;N;N;E;T1;none;Routing protocol with a 'simulation study', 'leader election' and 'flooding operations' are technical terms.
+R2266;N;N;N;E;T1;none;Qualitative strategy analysis of Enron, 'recipe for disaster' is metaphorical.
+R2267;N;Y;?;E;T1;none;Drought before 'local elections of 1994', but article 'summarises newspaper articles' and 'interviews', descriptive not quantitative.
+R2268;?;N;N;E;T2;none;Wildfires are the outcome, 'political stability and national elections' predict 'the number of forest fires'.
+R2269;N;N;N;E;T1;none;Legal-administrative description of 'Chapter 20 of the Michigan Drain Code', no data analysis.
+R2270;N;N;N;E;T1;none;News digest, 'terrorists stormed the Indian parliament' is not a natural hazard.
+R2271;N;?;N;E;T1;none;News digest of 'strife, drought and AIDS' and 'New Zealand elections', no analysis.
+R2272;Y;N;N;E;T2;none;Ionospheric 'geomagnetic storms' are not eligible hazards, no election.
+R2273;?;?;?;U;;version;No abstract, same title as R2250, 'storm' and 'Elections' in the title require U.
+R2274;N;?;?;E;T1;none;Descriptive annual review 'Mongolia in 2001' mentions 'drought' and 'Incumbent President N. Bagabandi was easily reelected' without analysis.
+R2275;?;N;?;E;T2;none;'political earthquake' is metaphorical, the election reflects 'a backlash against the political establishment'.
+R2276;?;N;?;E;T2;none;'Political earthquake and aftershocks' is metaphorical for party alternation in Taiwan.
+R2277;Y;N;N;E;T2;none;Oilfield chemistry, 'incumbent corrosion inhibitor' and 'core flood tests' are technical terms.
+R2278;N;N;N;E;T1;none;Description of a 'Missing Persons Genetic Identification Program', no natural hazard or election.
+R2279;Y;N;N;E;T2;none;'quantitative content analysis' of a 'news disaster' about election-night reporting errors, metaphorical.
+R2280;Y;N;N;E;T2;none;Outcome is 'suicide rates', 'drought' is only a control, no hazard effect on an election.
+R2281;?;N;?;E;T2;none;'After the earthquake, the deluge' is metaphorical for the 2002 French election shock.
+R2282;Y;N;N;E;T2;none;Outcome is 'discretionary outlays', 'natural disasters' and 'disaster declarations' are controls, aid allocation only.
+R2283;N;N;N;E;T1;none;Policy commentary on 'DSL regulation', 'incumbent exchange carriers' are firms.
+R2284;?;N;?;E;T2;none;'Interpreted at the time as a real earthquake' is metaphorical for the 2002 French elections.
+R2285;Y;N;N;E;T2;version;Report version of R2263, 'rate of disaster declaration' and 'FEMA disaster expenditures' as outcomes, aid allocation only.
+R2286;Y;?;N;E;T3;none;Outcomes are 'public food distribution and calamity relief expenditure' after 'crop flood damage', no incumbent vote outcome.
+R2287;?;N;?;E;T2;none;'not an objective disaster for the Socialists' is metaphorical, no natural hazard.
+R2288;N;N;N;E;T1;none;Engineering cost study of a 'flood control' tunnel, the 'bond election' is a funding vote.
+R2289;N;N;N;E;T1;none;Commentary, '70-day political earthquake that shook Peru' is metaphorical.
+R2290;?;?;?;U;;none;No abstract, title mentions 'earthquake' and '2 July 2000 elections', so the missing-abstract rule requires U.
+R2291;N;?;?;E;T1;none;News digest noting 'India's worst earthquake' and an election 'keeping the young President Jagdeo in power', no analysis.
+R2292;N;N;N;E;T1;none;Evaluation theory essay, 'Disaster awaits a democratic society' is metaphorical.
+R2293;Y;?;N;E;T3;none;Analyzes 'flood-related presidential disaster declarations' against 'flood damage', outcome is declarations, not incumbent vote.
+R2294;?;?;?;U;;version;No abstract, same title as R2250, 'storm' and 'Elections' in the title require U.
+R2295;?;?;?;U;;version;No abstract, same title as R2250, 'storm' and 'Elections' in the title require U.
+R2296;N;N;N;E;T1;none;Historical essay, voters 'flooded their Senators and Representatives' with petitions is metaphorical.
+R2297;N;N;N;E;T1;none;Essay 'Using a political and historical approach', 'unmitigated disaster' is metaphorical.
+R2298;N;N;N;E;T1;none;Qualitative account of Fiji's labor government, 'armed men stormed the Parliament' is not a hazard.
+R2299;N;N;N;E;T1;none;Performance of a 'typhoon simulation model', no election, 'incumbent operational version' refers to the model.
+R2300;N;N;N;E;T1;none;Proposes 'a new theory of political behaviour', theory, not an empirical study.

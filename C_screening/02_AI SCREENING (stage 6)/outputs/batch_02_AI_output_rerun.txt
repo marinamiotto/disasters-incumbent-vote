@@ -1,0 +1,63 @@
+ID;Q1;Q2;Q3;DECISION;CODE;TAG;REASON
+R0139;Y;Y;Y;I;;none;Mayoral elections 'matched to county-level FEMA declarations', reports effect 'on incumbent vote share' and incumbents 'more likely to win close races'.
+R0140;N;N;N;E;T1;none;Argumentative essay, 'I argue that the polarization around climate change poses a dual challenge to liberal democracy', no data analysed.
+R0141;Y;?;N;E;T3;none;'Traumatic events' unspecified, outcomes are 'trust in local, state, and federal governments' and 'likelihood of voting', not incumbent vote.
+R0142;N;N;N;E;T1;none;'Offering a theoretical model supported by historical case studies', disaster used figuratively ('presumed to invite disaster').
+R0143;N;N;N;E;T1;none;Book on 'the attack on the administrative state', commentary without data analysis or a natural hazard.
+R0144;Y;Y;Y;I;;none;'Impact of an unprecedentedly strong tornado on the electoral results of coalition government parties in the 2021 Czech general election'.
+R0145;?;N;N;E;T2;none;Study of 'Russia's U.S. election interference' using AI, no natural hazard and no incumbent electoral outcome.
+R0146;Y;N;?;E;T2;none;Treatment is 'Laschet's inappropriate laughter during a 2021 visit to a flood-stricken area', not the flood itself.
+R0147;?;Y;?;U;;none;Abstract missing, title mentions 'Drought' and 'Partisan Electoral Responses... in US Presidential Elections'.
+R0148;?;?;?;U;;none;'Swedish government's poor international crisis response to the 2004 Indian Ocean Boxing Day Tsunami' in '2006 Swedish Parliamentary Election', unclear if response only.
+R0149;Y;N;N;E;T2;none;'COVID-19 onset' studied with 'a large-scale survey experiment', a pandemic and not a real election outcome.
+R0150;Y;Y;Y;I;;none;'Wildfires are associated with municipal electoral outcomes in Chile', 'probability that incumbent mayors are re-elected'.
+R0151;Y;N;N;E;T2;none;'UK-based survey experiment' on trust across 'health, security, and economic crises', no natural hazard.
+R0152;Y;?;N;E;T3;none;'Employing pre-election survey data' on 'party preferences', vote intention rather than real election results, earthquakes only mentioned.
+R0153;Y;N;N;E;T2;none;'Grounded article generation' benchmark for 'WikiVideo', not an electoral study of a natural hazard.
+R0154;N;N;?;E;T1;none;'Drawing on interviews conducted with civil society actors', 'political earthquake' is metaphorical.
+R0155;?;Y;N;E;T3;none;Studies 'framing competition in the Bundestag' after '2021 floods', outcome is parliamentary debate not vote share.
+R0156;?;Y;?;U;;none;Chapter covers 'the Parnitha earthquake in September 1999' and 'how all these events ultimately influenced the election outcome', method unclear.
+R0157;?;N;?;E;T2;none;'Storm of the memoranda' is metaphorical, no natural hazard in this chapter on 'the 2007 elections'.
+R0158;N;N;?;E;T1;none;'Professor Vasiliki Georgiadou... discusses the critical double elections', 'real political earthquake' is metaphorical.
+R0159;Y;N;N;E;T2;none;Survey on 'media hostility' and 'news credibility' about the Capitol insurrection, no natural hazard.
+R0160;N;?;?;E;T1;none;Historical account of 'Minister Of The Interior Hilmi Uran And His Political Activities', not quantitative.
+R0161;Y;?;N;E;T3;none;'Structural Topic Modeling of 12,268 articles' on 'government disaster responses', outcome is media sentiment not votes.
+R0162;?;N;?;E;T2;none;Rise of Bolsonaro, 'perfect storm' used metaphorically, no natural hazard studied.
+R0163;?;N;N;E;T2;none;Electricity market dysfunction 'despite the absence of natural disasters', no election outcome.
+R0164;?;N;N;E;T2;none;Analysis of 'hate speech' in Trump and Biden messages after 'the assault on the Capitol', no natural hazard.
+R0165;Y;N;N;E;T2;none;'Sentiment and trend analysis of Twitter data' with 'CNN+LSTM', not effects of hazards on incumbent votes.
+R0166;N;?;?;E;T1;none;'This review synthesizes findings' on 'aggregate shocks' and preferences.
+R0167;N;N;N;E;T1;none;'This paper argues that algorithmic stewardship is a transformative framework', conceptual with no election outcome.
+R0168;N;N;N;E;T1;none;Commentary on 'a truck accident spilled concentrated sulfonic acid', a man-made disaster.
+R0169;Y;N;N;E;T2;none;'Survey experiment' on 'migrants fleeing anthropogenic environmental crises', no real hazard before an election.
+R0170;N;N;N;E;T1;none;Book on 'backlash presidents', 'perfect political storm' is metaphorical.
+R0171;?;N;N;E;T2;none;P2P system with 'Disaster Mode' for networks, no real natural hazard or election.
+R0172;N;N;N;E;T1;none;'Through a literature review and comparative fact-based scenario analysis' on politicized 'disaster declarations'.
+R0173;N;N;N;E;T1;none;'Policy response to COVID-19' using 'policy documents', 'media articles' and 'in-depth interviews'.
+R0174;Y;N;N;E;T2;none;Survey on 'perceptions of voter fraud and support for the January 6 insurrection', no natural hazard.
+R0175;N;N;?;E;T1;none;Special issue introduction on 'electoral integrity', 'COVID-19 pandemic' is not an eligible hazard.
+R0176;N;N;N;E;T1;none;'Weather the Storm' is metaphorical, commentary on 'U.S.-Georgian partnership'.
+R0177;N;N;N;E;T1;none;Descriptive chapter on 'Community-Based Disaster Risk Reduction' in Africa, no electoral analysis.
+R0178;N;N;N;E;T1;none;Ideological analysis of 'class tensions', 'market flooded with cheap Ukrainian imports' is metaphorical.
+R0179;Y;N;N;E;T2;none;Classification of 'Flooding' network attacks with 'Chimpanzee Leader Election Optimization', not natural hazards or real elections.
+R0180;Y;Y;N;E;T3;none;'California wildfire activity' affects 'support... for ballot initiatives', referendum votes not incumbent support.
+R0181;?;?;?;U;;none;Abstract missing, title mentions 'Climate shocks' and 'incumbency punishment'.
+R0182;Y;N;N;E;T2;none;Survey on 'perspectives on polarization', 'Hurricane Katrina' only a historical milestone.
+R0183;Y;Y;N;E;T3;none;Compares 'extreme precipitation' to 'climate-focused planning', no incumbent electoral outcome.
+R0184;N;N;?;E;T1;none;Concluding chapter that will 'synthesize the key analytical takeaways', 'disaster for the Liberal Democratic Party' is metaphorical.
+R0185;N;N;N;E;T1;none;'Simulations are conducted' on satellite 'Disaster recovery' and 'leader election', not natural hazards or real elections.
+R0186;Y;N;N;E;T2;none;Analysis of 'political bias in Twitter's Community Notes', 'flood of online content' is metaphorical.
+R0187;?;N;N;E;T2;none;'Content analysis of Portuguese party manifestos', no natural hazard or incumbent vote.
+R0188;Y;N;N;E;T2;none;'Temperature' and 'precipitation' effects on 'international migration', no hazard event or election.
+R0189;Y;N;N;E;T2;none;'Detects AI-generated essays', unrelated to natural hazards or elections.
+R0190;N;N;N;E;T1;none;Chapter reviewing work and offering 'a proposal for a Digital Twin Framework for Rail infrastructure'.
+R0191;?;?;?;U;;none;Abstract missing, title mentions 'natural disasters' and 'partisanship shapes policymaker responses'.
+R0192;Y;Y;N;E;T3;none;Outcome is 'the allocation of presidential disaster declarations' after hurricanes, aid allocation not votes.
+R0193;?;Y;?;U;;none;Abstract missing, title mentions 'Drought Declarations and Voting Outcomes'.
+R0194;Y;Y;Y;I;;version;'Damage caused by droughts after the policy change' lowered 'vote share for the incumbent candidate in the second round of the 2019 presidential elections'.
+R0195;N;N;N;E;T1;none;'Simulation results demonstrate' routing protocol for 'disaster prevention' networks, 'Stable Election Protocol' is not an election.
+R0196;Y;N;N;E;T2;none;'Economic hardship' and 'political violence justification' in surveys, no natural hazard.
+R0197;N;?;?;U;;none;Abstract missing, title mentions 'disaster risk management' and 'election money politics', so U by rule although an 'Editorial'.
+R0198;Y;Y;N;E;T3;none;Outcome is 'per capita calamity relief spending' given 'disaster mortality', not incumbent vote.
+R0199;N;N;N;E;T1;none;'Implemented for validation using MATLAB R2008a simulation tool', 'cluster head election' is not an election.
+R0200;Y;N;N;E;T2;none;Elections affect 'environmental outcomes' like 'forest fires', the reverse of hazard effects on incumbent votes.

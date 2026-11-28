@@ -1,0 +1,101 @@
+ID;Q1;Q2;Q3;DECISION;CODE;TAG;REASON
+R1501;?;?;?;U;;none;No abstract, title 'Incumbents' Performance and Political Polarization' gives no information to rule out a disaster or electoral outcome.
+R1502;N;N;Y;E;T1;none;Descriptive 'election report' where 'Earthquake election of 2011' is metaphorical, 'the election returned a defeat for the government'.
+R1503;?;N;N;E;T2;none;Content analysis of hashtags 'about forest fires in Valencia and the Parliament election in Catalonia' studies Twitter gatekeeping, not disaster effects on votes.
+R1504;?;N;?;E;T2;none;Metaphorical use: 'electoral earthquake or landslide election to refer to particularly dramatic electoral upheavals'.
+R1505;Y;Y;N;E;T3;none;Outcome is politicians' outreach after 'the March 11, 2011, compounded disasters', not incumbent vote share or re-election.
+R1506;Y;?;N;E;T3;none;Outcome is 'government action taken before and after a natural disaster', with 'major cholera epidemics', not electoral support.
+R1507;N;N;N;E;T1;none;Theoretical 'queuing model of binary access to spectrum' with 'catastrophes' in a 5G network, no empirical electoral data.
+R1508;Y;N;N;E;T2;none;Experiments on 'mortality salience' primes affecting 'candidate ratings or voting intentions', no natural hazard.
+R1509;N;?;?;E;T1;none;Descriptive annual review 'Myanmar in 2015: An election year' mentioning 'Major flooding caused havoc'.
+R1510;N;N;N;E;T1;none;Theoretical essay on 'neoliberalism, as a global ideology of economic governance' and its metaphorical 'disasters'.
+R1511;N;N;N;E;T1;none;Argumentative piece: 'This article argues for new frameworks' for displaced persons.
+R1512;?;?;?;U;;none;No abstract, title mentions 'state supreme court Elections', so uncertain by rule.
+R1513;N;N;N;E;T1;none;Argument from existing studies, 'This article uses the logic of these studies to argue', with metaphorical 'flood of early money'.
+R1514;N;?;?;E;T1;none;Qualitative 'ethnographic fieldwork in disaster-affected communities where Duterte enjoyed decisive victories'.
+R1515;N;N;N;E;T1;none;Conference proceedings listing, 'The proceedings contain 69 papers' on embedded sensor systems.
+R1516;N;N;N;E;T1;none;Conference proceedings listing, 'The proceedings contain 25 papers', including 'twitter use in flood management'.
+R1517;N;N;N;E;T1;none;Historical policy analysis of 'the influenza epidemic in 1918', an epidemic not an eligible hazard.
+R1518;N;N;N;E;T1;none;Descriptive background report 'Qatar: Background and U.S. relations' with no natural hazard.
+R1519;N;N;N;E;T1;version;Argumentative paper, 'This paper argues for new legal, institutional and operational frameworks', near-identical text to R1511.
+R1520;N;N;N;E;T1;none;Qualitative 'historical review and interview study' of urban water systems, 'incumbent water utilities' are not electoral incumbents.
+R1521;N;N;N;E;T1;none;Qualitative most-similar case comparison of vaccination policy for the '2009 H1N1' pandemic, not an eligible hazard.
+R1522;?;N;N;E;T2;none;Sentiment analysis of tweets on 'the massive killer disease Ebola', an epidemic.
+R1523;N;N;Y;E;T1;none;Descriptive annual review, 'The incumbent People's Action Party won a landslide victory', no natural hazard.
+R1524;N;N;N;E;T1;none;Historical account of zemstvo 'measures to prevent and fight forest fires', not electoral effects.
+R1525;N;N;N;E;T1;none;Historical study of a confraternity, 'the Great Earthquake and its demographic consequences' affected membership, not elections.
+R1526;Y;Y;N;E;T3;none;Outcome is 'moves toward democracy' after 'drought-induced changes in the intensity of riots', not incumbent vote.
+R1527;?;N;N;E;T2;none;Metaphorical 'Earthquakes and erosions have remade the U.S. political terrain', a study of the Koch network.
+R1528;?;?;Y;U;;none;'recent floods that had devastated 12 out of Myanmar's 14 states' before elections where ruling 'USDP' lost to NLD 'landslide victory'.
+R1529;N;N;N;E;T1;none;Descriptive annual review with metaphorical title 'the calm before the political storm'.
+R1530;N;N;N;E;T1;none;Historical study of transport riots, 'spread through the city like wildfire' is metaphorical.
+R1531;N;N;N;E;T1;none;Biography, 'the first volume of a major biography' of George McGovern.
+R1532;N;N;N;E;T1;none;Qualitative 'two case studies of the humanitarian cluster system' including 'the Kenyan Post-election crisis'.
+R1533;N;?;Y;E;T1;none;Qualitative book 'based on their interviews with key DPJ politicians', despite 'triple disasters of March 2011' and 'crushing defeat'.
+R1534;?;?;?;U;;none;No abstract, title mentions 'evidence from a natural disaster in Peru' and 'political support'.
+R1535;N;N;N;E;T1;none;Qualitative comparison, 'Drawing from a qualitative methodology', with metaphorical 'political earthquake'.
+R1536;?;N;Y;E;T2;none;Metaphorical 'earthquake election' and 'aftershocks', chapter 'analyses vote shifts and seat gains and losses'.
+R1537;?;N;N;E;T2;none;Twitter framework for 'the case study of Apple, Inc. vs. FBI', no natural hazard effect on elections.
+R1538;N;N;N;E;T1;none;Chapter aims 'to explore and discuss the role and use of social media' in medical tourism.
+R1539;?;?;?;U;;none;No abstract, title mentions 'the 2015 Danish parliamentary election', so uncertain by rule.
+R1540;?;?;N;E;T3;none;Outcome is Twitter activity, 'content analysis of 4,537 tweets' about elections, mentioning 'sentiments of people during floods'.
+R1541;N;N;N;E;T1;none;Commentary chapter on Twitter at 'breaking news events such as natural disasters'.
+R1542;N;N;N;E;T1;none;'analytical model' with 'NS-2-based simulations' of VANET protocols, 'broadcasting storm' is technical.
+R1543;?;N;N;E;T2;none;Event detection system for tweets on 'natural disaster like earthquakes tsunami and American presidential election', not disaster effects on votes.
+R1544;?;N;N;E;T2;version;Same 'event detection approach combining linguistic features and Twitter features' as R1543, no disaster effect on votes.
+R1545;Y;Y;Y;I;;none;'Vote equations are estimated' after 'two major earthquakes' in 1999, parties 'ruling at the time of the earthquakes' held accountable.
+R1546;?;N;N;E;T2;none;'two festival disasters in Germany and the Netherlands' are man-made, not natural hazards.
+R1547;?;N;N;E;T2;none;Metaphorical 'Weathering the storm?' on Canadian sentencing policy, no natural hazard.
+R1548;Y;N;N;E;T2;none;Tweets on cultural heritage, 'earthquakes, political elections' appear only as comparison topics.
+R1549;Y;Y;Y;I;;none;'Storm Gudrun' crisis response and 'long lasting punishment effects' on party support 'over three parliamentary elections'.
+R1550;N;N;N;E;T1;none;Essay on politics in Europe, 'this major earthquake' refers to the economic crisis.
+R1551;N;N;N;E;T1;none;Algorithm 'DALB' for SDN controller load balancing built 'on floodlight'.
+R1552;N;N;N;E;T1;none;Optimization model for 'evacuation planning with buses', 'incumbent subproblem' is technical.
+R1553;?;N;N;E;T2;none;Metaphorical 'an electoral earthquake' describing New Zealand's 'electoral referendum'.
+R1554;Y;?;N;E;T3;none;Evaluates 'NDVI-based insurance' against 'losses suffered by droughts', no electoral outcome.
+R1555;N;Y;?;E;T1;none;Qualitative 'discourse analysis' of '2007 summer wildfires' rhetoric that helped the government 'get re-elected'.
+R1556;?;?;N;E;T3;none;Agent-based models of 'urgent diffusion' on Twitter during 'Hurricane Irene' and 'Election Night 2012', not vote outcomes.
+R1557;N;N;N;E;T1;none;Methods chapter introducing Twitter 'APIs and discuss how they can be used'.
+R1558;Y;N;N;E;T2;none;Outside expenditures study, 'applications flooded the IRS' is metaphorical.
+R1559;?;N;N;E;T2;none;Five Star Movement 'represents an electoral earthquake', a metaphorical use.
+R1560;?;N;?;E;T2;none;Metaphorical 'paralleling the earthquake of the 2013 general elections' in Italian regional elections.
+R1561;N;?;Y;E;T1;none;Concluding chapter, 'government's mismanagement of Hurricane Katrina' contributed to the 'president's party losing control'.
+R1562;Y;Y;N;E;T3;none;Outcome is 'Kenyan horticultural exports' after 'the 2010 Icelandic volcanic eruption', not electoral support.
+R1563;Y;N;N;E;T2;none;Wildfires are the outcome, 'intensity of the elections' explains 'the start of forest fires'.
+R1564;?;?;?;U;;none;No abstract, title mentions 'disasters' and 'Sovereign Disaster Risk Financing Program'.
+R1565;N;N;N;E;T1;none;Professional statements on 'pandemic scenario' and 'economic disaster of healthcare systems'.
+R1566;Y;?;N;E;T3;none;Outcome is 'adoption of reforms', with uncertainty instrumented 'with natural disasters'.
+R1567;?;Y;N;E;T3;none;'Hurricane Sandy' study of election administration and 'voter participation', not incumbent vote.
+R1568;?;N;?;E;T2;none;Metaphorical 'Election storm in Turkey' analysing the 2015 general elections.
+R1569;N;N;N;E;T1;none;Historical analysis of 'electoral practices' using 'epistolary, newspapers', 'stormed' is metaphorical.
+R1570;N;N;N;E;T1;none;Historical chapter on Dante's Florence, 'a ship without a pilot in a great storm' is metaphorical.
+R1571;N;N;N;E;T1;none;Routing protocol evaluated on 'NS-3 simulation platform' for WSNs, 'flooding' is technical.
+R1572;Y;Y;N;E;T3;none;'Hurricane Mitch' study whose outcome is aid, the government 'provided aid along political lines'.
+R1573;Y;N;N;E;T2;none;Studies 'the political determinants of presidential disaster declarations', the government response alone.
+R1574;N;N;N;E;T1;none;Engineering 'fault-tolerance techniques' against 'geomagnetic storm', not an eligible hazard.
+R1575;N;N;N;E;T1;none;Narrative analysis of 'immigration threat narratives', 'Floods' is metaphorical.
+R1576;N;N;N;E;T1;none;Encyclopedia entry on Gerald Ford, 'the political storm' is metaphorical.
+R1577;N;N;N;E;T1;none;Commentary on FEMA, 'Preparedness or politics?', agency response only.
+R1578;Y;Y;N;E;T3;none;Outcome is 'the disaster mortality rate' in panel data on natural disasters.
+R1579;Y;?;N;E;T3;none;Outcome is 'natural disaster losses' under 'right-wing governments', not electoral support.
+R1580;?;N;Y;E;T2;none;Metaphorical 'double-earthquake elections of 2012' and 'post-earthquake party system'.
+R1581;?;N;N;E;T2;none;Metaphorical 'no political earthquake' about Eurosceptic parties.
+R1582;Y;N;N;E;T2;none;Metaphorical 'Hurricane season' for party system volatility, 'electoral evidence and computer simulations'.
+R1583;N;N;N;E;T1;none;WSN 'time synchronization algorithm' for coal mines, 'flooding' is technical.
+R1584;Y;N;N;E;T2;none;Content analysis of television news, UKIP 'Earthquake' is metaphorical.
+R1585;N;N;N;E;T1;none;Literary introduction on California literature mentioning 'earthquakes' in fiction.
+R1586;N;N;N;E;T1;none;Demonstration system 'for tracking invariant events over social networks'.
+R1587;Y;Y;N;E;T3;none;Outcome is governors' 'performance' responding to 'disastrous forest fires in 2010', not electoral support.
+R1588;N;N;N;E;T1;none;Industry commentary on nuclear exports after 'the Fukushima-Daiichi disaster', a technological disaster.
+R1589;N;?;?;E;T1;none;Short descriptive commentary on 'Japan's Post-Fukushima Energy Politics' and the 'Tokyo gubernatorial election'.
+R1590;N;N;N;E;T1;none;Visualization system for live election broadcasts, 'information floods in' is metaphorical.
+R1591;N;Y;N;E;T1;none;Qualitative comparison of 'the Haiti Earthquake and Pakistan Floods' leadership and governance.
+R1592;?;N;N;E;T2;none;Machine learning for 'detecting event-related queries', no disaster effect on elections.
+R1593;N;N;N;E;T1;none;Geotechnical methods paper on 'transient seepage analyses' during 'flood loading'.
+R1594;Y;Y;Y;I;;none;'difference-in-differences' on 'floods and landslides', 'in the local election incumbent parties benefited from the disaster'.
+R1595;N;?;?;E;T1;none;Descriptive annual review, 'Nepal faced three natural disasters', 'new governments'.
+R1596;N;N;N;E;T1;none;Historical book chronicling 'the history of Nigeria from its creation in 1914'.
+R1597;Y;N;N;E;T2;none;Survey of 'domestic election observers', 'aid to victims of fires and floods' only as context.
+R1598;?;N;?;E;T2;none;Predicts separate extreme events, 'strong earthquakes' and 'electoral changes of governing party', not earthquake effects on elections.
+R1599;Y;?;N;E;T3;none;Outcome is 'the daily number of geo-referenced Tweets', not electoral support.
+R1600;N;N;?;E;T1;none;Descriptive local election report, 'Union flag crisis' as context, no natural hazard.

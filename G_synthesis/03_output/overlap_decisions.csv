@@ -1,0 +1,30 @@
+overlap_group,synthesis,study,estno,studylab,rob,units_study,peer,elec_span,year,overlap_winner,drop_overlap
+A,meta-analysis,R1338,1,Rudolph 2018 [R1338],High,402,0,0,2018,R1916,1
+A,meta-analysis,R1916,1,Bechtel et al. 2011 [R1916],Some concerns,299,1,0,2011,R1916,0
+B,meta-analysis,R0943,1,Neugart et al. 2021 [R0943],Low,2168,1,0,2021,R0943,0
+B,meta-analysis,R0943,2,Neugart et al. 2021 [R0943],Low,2168,1,0,2021,R0943,0
+B,meta-analysis,R1338,3,Rudolph 2018 [R1338],High,402,0,0,2018,R0943,1
+B,meta-analysis,R1338,4,Rudolph 2018 [R1338],High,402,0,0,2018,R0943,1
+C,meta-analysis,R0124,1,Baraldi et al. 2026 [R0124],High,1816,1,26,2026,R0888,1
+C,meta-analysis,R0888,1,Masiero et al. 2021 [R0888],High,5549,1,22,2021,R0888,0
+D,meta-analysis,R0067,9,Shaw 2026 [R0067],Some concerns,2724,0,0,2026,R0533,1
+D,meta-analysis,R0067,10,Shaw 2026 [R0067],Some concerns,2724,0,0,2026,R0533,1
+D,meta-analysis,R0067,11,Shaw 2026 [R0067],Some concerns,2724,0,0,2026,R0533,1
+D,meta-analysis,R0533,1,Ruthardt 2023 [R0533],Some concerns,3108,0,60,2023,R0533,0
+D,meta-analysis,R0533,2,Ruthardt 2023 [R0533],Some concerns,3108,0,60,2023,R0533,0
+E,SWiM,R0556,2,Graham et al. 2023 [R0556],High,,1,64,2023,R2001,1
+E,SWiM,R0596,1,Gallagher 2023 [R0596],High,,0,0,2023,R2001,1
+E,SWiM,R2001,1,Healy et al. 2010 [R2001],Some concerns,,1,52,2010,R2001,0
+E,SWiM,R2056,1,Healy et al. 2009 [R2056],High,,1,16,2009,R2001,1
+F,SWiM,R0556,1,Graham et al. 2023 [R0556],High,,1,116,2023,R2094,1
+F,SWiM,R2094,1,Healy 2008 [R2094],Some concerns,,0,108,2008,R2094,0
+G,SWiM,R1340,1,Stout 2018 [R1340],Very high,,1,36,2018,R1924,1
+G,SWiM,R1924,2,Gasper et al. 2011 [R1924],High,,1,36,2011,R1924,0
+H,SWiM,R0820,1,Blankenship et al. 2021 [R0820],Some concerns,4313,1,30,2021,R0820,0
+H,SWiM,R1818,1,Cole et al. 2012 [R1818],Some concerns,,1,22,2012,R0820,1
+I,SWiM,R0123,1,Spáč et al. 2026 [R0123],Some concerns,973,1,0,2026,R0123,0
+I,SWiM,R0236,1,Saglamdemir 2025 [R0236],Some concerns,,0,0,2025,R0123,1
+J,SWiM,R0215,1,Lago et al. 2025 [R0215],High,96,1,36,2025,R0215,0
+J,SWiM,R1239,1,Rissmann 2018 [R1239],High,,0,53,2018,R0215,1
+K,SWiM,R0139,1,Taheri Hosseinkhani 2026 [R0139],High,,1,32,2026,R0139,0
+K,SWiM,R1938,1,Leeson et al. 2011 [R1938],High,434,1,0,2011,R0139,1

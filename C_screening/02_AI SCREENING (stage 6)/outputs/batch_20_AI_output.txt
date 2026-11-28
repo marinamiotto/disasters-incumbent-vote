@@ -1,0 +1,101 @@
+ID;Q1;Q2;Q3;DECISION;CODE;TAG;REASON
+R1901;N;N;N;E;T1;none;News roundup 'Commonwealth News Update' merely notes Queensland 'was inundated in Australia's worst floods', no data analysis of elections.
+R1902;N;N;N;E;T1;none;Commentary on 'The role of civil society' in Northern Ireland after the Good Friday Agreement, no disaster and no quantitative analysis.
+R1903;N;N;N;E;T1;none;Descriptive policy report 'Coup in Kyrgyzstan' recounting the 2005 election and protests, without data analysis or any natural hazard.
+R1904;N;N;N;E;T1;none;Congressional policy report on Cuba, mentions 'storms in 2008' only as economic context, no electoral analysis.
+R1905;N;N;N;E;T1;none;Argumentative essay on Katrina relief based on 'public-choice reasoning', no data analysis and no electoral outcome.
+R1906;N;N;N;E;T1;none;Historical biography of 'Dr. Ivan Šusteršič' where 'a disaster' is metaphorical, no data analysis.
+R1907;?;N;?;E;T2;none;Maps new Czech parties to explain the 'political earthquake' of 2010, a metaphorical use of disaster language.
+R1908;Y;N;N;E;T2;none;Twitter 'Event detection' algorithm where 'high flood of meaningless babbles' is metaphorical, no natural hazard or vote outcome.
+R1909;Y;N;N;E;T2;none;Hydraulic model test of the 'mooring stable condition' below a dam, 'election' here is not a political election.
+R1910;Y;Y;N;E;T3;none;Katrina flooding studied for effects on 'mayoral turnout', the outcome is 'voter participation' only, not incumbent support.
+R1911;N;N;N;E;T1;none;Panel description 'This SIG will investigate technology mediated social participation', no data analysis and no natural hazard.
+R1912;N;?;N;E;T1;none;Descriptive report 'Haiti earthquake: Crisis and response' on relief, noting 'no timetable for new parliamentary elections'.
+R1913;N;N;N;E;T1;none;Descriptive report on Honduran-U.S. relations, mentions 'Hurricane Mitch in 1998' only as background for protected status.
+R1914;?;?;?;U;;none;Abstract missing and title 'How Ireland Voted 2012 ... Earthquake Election Preface' mentions an election, so uncertain by rule.
+R1915;?;N;Y;E;T2;version;'electoral earthquake' is metaphorical, the shock was 'a banking disaster', though the incumbent party lost 'more than half of its vote'.
+R1916;Y;Y;Y;I;;none;Uses '2002 Elbe flooding', finding 'the flood response increased vote shares for the incumbent party by 7 percentage points in affected areas'.
+R1917;N;N;?;E;T1;none;Qualitative chapter on Icelandic parliamentary government after the 'collapse of the economy', an economic not natural disaster.
+R1918;N;N;N;E;T1;none;Curriculum essay on 'Promoting regional integration and peace', drought mentioned only as background, no electoral data.
+R1919;?;?;?;U;;none;Abstract missing and title 'Ireland's earthquake election: Analysis of the results' mentions an election, so uncertain by rule.
+R1920;N;N;N;E;T1;none;Cultural analysis of 'Islamic fantasy serials in Turkey' with no data analysis, natural hazard or incumbent vote.
+R1921;N;N;N;E;T1;none;Descriptive account of Japanese environmental politics, dams 'built ostensibly for flood control', no hazard event or vote analysis.
+R1922;Y;N;Y;E;T2;none;Survey of Quebec 2008 vote choice where 'economic storm' is metaphorical, the shock being a 'financial crisis'.
+R1923;?;N;?;E;T2;none;Abstract missing, title 'Lyndon B. Johnson and the World' mentions neither a disaster nor an election.
+R1924;Y;Y;Y;I;;none;County-level analysis of gubernatorial and presidential elections finds 'electorates punish presidents and governors for severe weather damage'.
+R1925;N;N;N;E;T1;none;Commentary on marine spatial planning and 'The Deepwater Horizon disaster', a man-made disaster, with no data analysis.
+R1926;N;N;N;E;T1;none;Theoretical 'mechanism design' model of 'leader election' in MANETs where 'flooding the network' is technical jargon.
+R1927;N;N;N;E;T1;none;Program review, 'We reviewed Miami-Dade County's Environmentally Endangered Lands', flood control only as ecosystem service.
+R1928;?;N;?;E;T2;none;'an earthquake in New Mexico politics' refers metaphorically to a senator's retirement, not a natural hazard.
+R1929;N;N;N;E;T1;none;Qualitative account drawing on 'informed observers whom I interviewed', 'spread like a raging wildfire' is metaphorical.
+R1930;N;N;N;E;T1;none;Legal essay on Citizens United where 'the floodgates will be opened' is metaphorical, no data or natural hazard.
+R1931;Y;N;N;E;T2;none;Measures 'virality of socio-political tweet content' in Singapore GE2011, the 'Japan earthquake' is mentioned only as context.
+R1932;Y;N;Y;E;T2;none;Studies government response alone, 'voters react and reward presidents for presidential disaster declarations', not the disaster itself.
+R1933;N;N;N;E;T1;none;Commentary on hazards planning, 'the perfect storm between optimal policy and optimum politics' is metaphorical, no data.
+R1934;N;N;N;E;T1;none;Essay on crowd-sourced 'Popular election monitoring', the 'Haiti earthquake' noted only as a crisis-reporting example.
+R1935;N;N;N;E;T1;none;Historical study of presidential tenure, the 'perfect storm' allowing Roosevelt's third term is metaphorical.
+R1936;N;N;N;E;T1;none;Cryptographic e-voting scheme to prevent 'board flooding attacks', no empirical data or natural hazard.
+R1937;Y;N;N;E;T2;none;Survey analysis of 'preferences for assigning policy responsibility for environmental problems', no hazard event or vote outcome.
+R1938;Y;?;Y;U;;none;Tests whether 'voters can successfully punish ineffective political agents' in 'New Orleans' 2006 mayoral election', hazard not stated.
+R1939;N;N;N;E;T1;none;Legal report on Atomic Energy Act litigation, mentions 'earthquake and the tsunami of March 11, 2011' without electoral analysis.
+R1940;N;N;N;E;T1;none;Historical reassessment of Edwardian Conservatism, 'drifting towards potential disaster' is metaphorical, no data analysis.
+R1941;N;N;N;E;T1;none;Proposes 'a simple spin wheel model' for working-class coalitions, Katrina listed only as a grievance, no data analysis.
+R1942;?;N;?;E;T2;none;'what type of natural disaster had befallen them' metaphorically describes Republicans' 2006 defeat in New Hampshire.
+R1943;N;N;N;E;T1;none;Policy lessons, 'What we can learn from wetland management in Louisiana', no quantitative electoral analysis.
+R1944;N;N;N;E;T1;none;Descriptive report on 'the crisis in Darfur', a 'humanitarian disaster' caused by conflict, not a natural hazard.
+R1945;N;N;N;E;T1;none;Essay on debt 'beneath the storm-waves of capital', metaphorical language with no data analysis.
+R1946;N;N;N;E;T1;none;Position paper on 'Teaching conflict management skills in schools' in Kenya, no data analysis or natural hazard.
+R1947;N;N;N;E;T1;none;Narrative chapter that 'charts the return to war' in Sri Lanka, war is not an eligible hazard.
+R1948;?;N;N;E;T2;none;Analyses the farm 'SURE program', 'Average Crop Revenue Election' is a farm program choice, not a natural hazard.
+R1949;N;N;N;E;T1;none;Historical chapter on the 1928 southern election, 'A perfect storm' is metaphorical, no natural hazard.
+R1950;N;N;N;E;T1;none;Speculative essay on presidential futures stating 'no one can reasonably make such predictions', disaster refers to the Iraq War.
+R1951;?;N;?;E;T2;none;'Earthquake elections' refers metaphorically to dramatic electoral shifts like the Danish 'Jordskredsvalget', not natural hazards.
+R1952;N;N;N;E;T1;none;Conceptual article on 'color-blind racism' reviewing research on reactions to Hurricane Katrina, no incumbent vote outcome.
+R1953;N;N;N;E;T1;none;Musicology chapter on a symphony dedicated to victims of 'hurricane Katrina', no data analysis or election outcome.
+R1954;N;N;N;E;T1;none;Historical book on 1790s radicalism where 'a flood of information' is metaphorical, no natural hazard.
+R1955;N;N;N;E;T1;none;Annual descriptive review of Australian unions, the 'Westgate Bridge disaster' is man-made.
+R1956;Y;?;N;E;T3;none;Measures phone-call ties between nations with spikes after 'natural disasters, elections, and soccer matches', no incumbent vote outcome.
+R1957;Y;N;Y;E;T2;none;Canada 2008 vote analysis where 'political storm' and 'flood of bad economic news' are metaphors for a 'financial crisis'.
+R1958;Y;Y;?;U;;none;Abstract missing, title 'Measuring the Effect of the 2010 Russian Wildfires on Support for United Russia' mentions a disaster.
+R1959;?;?;?;U;;none;Abstract missing, title 'Identifying electoral accountability in a competitive authoritarian regime' concerns elections, so uncertain by rule.
+R1960;N;N;N;E;T1;none;Simulation of a sensor-network routing protocol, 'cluster head election' and 'Hello flood attacks' are technical terms.
+R1961;N;N;N;E;T1;none;Simulated sensor-network clustering algorithm, 'earth quake, flood' are sensing events and 'head election' is technical.
+R1962;N;N;N;E;T1;none;Proposes 'an incentive model' for P2P rating votes where ratings 'are flooded' is metaphorical.
+R1963;N;N;N;E;T1;none;Annual descriptive review 'Bangladesh in 2009' covering elections, a mutiny and environmental degradation, no hazard analysis.
+R1964;Y;N;N;E;T2;none;Studies whether 'campaign contributions' affect 'post-hurricane contract' awards, a response outcome rather than incumbent electoral support.
+R1965;N;N;N;E;T1;none;Hydraulic 'simulation model' of the Metro Vancouver water system, winter storms affect turbidity, no election.
+R1966;N;N;N;E;T1;none;News 'Commonwealth update' noting Pakistan floods and that Kagame 'was re-elected with 93%', no analysis linking them.
+R1967;N;N;N;E;T1;none;'discursive analysis of climate change rhetoric' where the IPCC report 'prompted a flood of responses', qualitative.
+R1968;N;?;?;E;T1;none;Descriptive annual review of Costa Rica mentioning 'the earthquake of 8 January' and the PLN win without analysing their link.
+R1969;N;N;N;E;T1;none;Sensor-network 'landmark election and routing' protocol evaluated by simulation, 'flooding' is technical jargon.
+R1970;?;?;?;U;;none;Abstract missing, title 'winning votes and weathering storms: The 2009 European and parliamentary elections in Greece' mentions elections.
+R1971;N;N;N;E;T1;none;Descriptive paper on Nigerian e-democracy where 'the storm is not far away' is metaphorical.
+R1972;N;N;N;E;T1;none;'To describe the design and delivery' of mental health support after 'Post-Election Violence', violence is not a hazard.
+R1973;N;N;N;E;T1;none;Network cost modelling with 'Tornado and Monte Carlo analysis', 'incumbent telcos' are firms, not politicians.
+R1974;N;N;N;E;T1;none;Qualitative critique of 'the transitologist approach' in Myanmar, the cyclone mentioned only as mishandled by the junta.
+R1975;N;N;N;E;T1;none;Proposal for 'forecasting tools' in storm water management, no empirical electoral analysis or hazard event.
+R1976;Y;Y;N;E;T3;none;Uses the '1994 Northridge earthquake' as instrument, outcome is crime as 'gentrification increases assaults, robberies', not elections.
+R1977;N;N;N;E;T1;none;Introductory essay 'Hurricane Katrina: Five years after' reflecting on poverty, no data analysis or incumbent vote outcome.
+R1978;?;Y;?;U;;none;Abstract missing, title 'Impact of floods on local political representation' mentions a disaster, so uncertain by rule.
+R1979;N;?;N;E;T1;none;Qualitative study 'based on interviews, group discussions and a literature review' of water policy after floods preceding elections.
+R1980;N;N;N;E;T1;none;Literary analysis of Remarque's novels, 'stormy affairs' is metaphorical and Hitler's 'election as chancellor' only dates the period.
+R1981;N;N;N;E;T1;none;Experience report on integrating 'WebGIS' into a rural information grid, disasters and elections are uses, not analysed.
+R1982;N;N;N;E;T1;none;Medical commentary where 'incumbent on interventional radiologists' is non-political, no election or data analysis.
+R1983;N;N;N;E;T1;none;Volume 'Introduction' on distributive politics, Katrina mentioned as illustration of poverty, no electoral analysis of a disaster.
+R1984;?;?;?;U;;none;Abstract missing, title mentions 'the march elections', so uncertain by rule though 'sectarian storm' looks metaphorical.
+R1985;N;N;N;E;T1;none;'In this interview' on Islamist militancy in Pakistan, the 'floods of 2010' only illustrate a damaged social pact.
+R1986;?;N;N;E;T2;none;Reports farm enrolment in 'Average Crop Revenue Election' and disaster assistance programs, no natural hazard before a political election.
+R1987;Y;N;N;E;T2;none;Ionosphere 'TEC storms' are space-weather events and 'election content' is a typo for electron, no election.
+R1988;N;N;N;E;T1;none;Historical essay 'Malcolm X in global perspective' citing Katrina as evidence of racism, no data analysis.
+R1989;?;?;?;U;;none;Abstract missing, title 'Not a disaster' mentions a disaster, so uncertain by rule.
+R1990;N;N;N;E;T1;none;Feature on a supersonic car that 'will replace the current incumbent, a glass-fibre mock-up', non-political.
+R1991;N;N;N;E;T1;none;Constitutional history of 1901 parliamentarism where 'stormy course and instability' is metaphorical.
+R1992;N;N;N;E;T1;none;Economic history book where 'from virtuous circle to perfect storm--oil crisis' is metaphorical.
+R1993;Y;N;N;E;T2;none;'ordered logit analysis' of Eurobarometer attitudes toward 'Genetically Modified Foods', no natural hazard or election.
+R1994;?;N;N;E;T2;none;Workshop papers on media roles including 'media coverage of natural disasters', not effects of hazards on incumbent votes.
+R1995;N;N;N;E;T1;none;Local history of the Chicano movement, barrios 'experienced seasonal flooding' only as background to Cisneros's election.
+R1996;?;?;?;U;;none;Abstract missing, title 'Random events, economic losses, and retrospective voting' concerns voting, so uncertain by rule.
+R1997;N;N;N;E;T1;none;Trade history chapter where 'Calls for increased protection flooded in' is metaphorical, no natural hazard.
+R1998;?;?;?;U;;none;Abstract missing, title 'Rehearsing disaster's rehearsal: The election and its aftermath' mentions disaster and election.
+R1999;N;N;N;E;T1;none;Critical essay where 'capitalism has spewed its floodwaters' is metaphorical, no data analysis.
+R2000;N;N;N;E;T1;none;Musicology chapter on Harold Arlen where 'Stormy Weather' is a song title and voters ranked songs.

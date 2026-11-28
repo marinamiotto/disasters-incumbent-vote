@@ -1,0 +1,567 @@
+% Do natural disasters change the vote for the incumbent? -- presentation (10 min + 5 min Q&A)
+% Madrid theme, default colours, three-part footer. Compile with pdfLaTeX (two runs).
+\documentclass[aspectratio=169,10pt]{beamer}
+\usetheme{Madrid}
+\usecolortheme{default}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage[none]{hyphenat}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,calc}
+\usepackage{xcolor}
+
+\definecolor{madrid}{rgb}{0.2,0.2,0.7}
+\definecolor{madridpale}{rgb}{0.95,0.95,0.98}
+\definecolor{madridlight}{rgb}{0.86,0.86,0.94}
+\definecolor{gain}{rgb}{0.13,0.55,0.13}
+\definecolor{loss}{rgb}{0.80,0.20,0.15}
+
+\setbeamertemplate{navigation symbols}{}
+\usepackage{appendixnumberbeamer}
+\setbeamertemplate{section in toc}{\vspace{7pt}{\color{madrid}\usebeamerfont{section in toc}\inserttocsectionnumber.\hspace{0.5em}\inserttocsection}\par\vspace{2pt}}
+\newcommand{\appitem}[1]{{\usebeamerfont{subsection in toc}\leavevmode\leftskip=2.1em{\color{madrid}\rule[0.3ex]{3pt}{3pt}}\hspace{0.6em}#1\par}}
+\newif\ifbackup
+\setbeamertemplate{frametitle}{%
+  \nointerlineskip
+  \begin{beamercolorbox}[wd=\paperwidth,ht=2.75ex,dp=1.25ex,leftskip=0.3cm,rightskip=0.3cm]{frametitle}%
+    \usebeamerfont{frametitle}\insertframetitle\hfill
+    {\normalfont\footnotesize\color{white!70!madrid}\ifbackup Appendix\else\ifnum\thesection>0 \thesection\enspace\textperiodcentered\enspace\insertsectionhead\fi\fi}%
+  \end{beamercolorbox}%
+  \vspace{2pt}}
+\setbeamertemplate{subsection in toc}{\leavevmode\leftskip=2.1em{\color{madrid}\rule[0.3ex]{3pt}{3pt}}\hspace{0.6em}\inserttocsubsection\par}
+\setbeamerfont{section in toc}{series=\bfseries,size=\large}
+\setbeamerfont{subsection in toc}{size=\small}
+\setbeamertemplate{subsection in toc shaded}[default][50]
+\setbeamertemplate{blocks}[rounded][shadow=false]
+\setbeamertemplate{itemize items}[circle]
+\setbeamertemplate{enumerate items}[default]
+\setbeamertemplate{caption}{\raggedright\scriptsize\insertcaption\par}
+\setbeamerfont{block title}{size=\small,series=\bfseries}
+\setbeamerfont{block body}{size=\small}
+\setbeamerfont{frametitle}{series=\bfseries}
+\setbeamerfont{subtitle}{size=\small}
+\setbeamercolor{block body}{bg=madridpale}
+
+\newcommand{\coursename}{Foundations of Social Sciences 20886 (ESS 20)}
+\newcommand{\keynum}[2]{{\color{madrid}\Large\bfseries #1\par}\vspace{1pt}{\scriptsize\raggedright #2\par}}
+\newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newlength{\unitbar}\setlength{\unitbar}{0.3mm}
+\newcommand{\cbar}[1]{\textcolor{madrid!60}{\rule{#1\unitbar}{1.15ex}}}
+\newlength{\unitdir}\setlength{\unitdir}{0.62mm}
+\newcommand{\lbar}[1]{{\scriptsize #1}\,\textcolor{loss!75}{\rule{#1\unitdir}{1.15ex}}}
+\newcommand{\gbar}[1]{\textcolor{gain!75}{\rule{#1\unitdir}{1.15ex}}\,{\scriptsize #1}}
+\newcommand{\grp}[1]{\multicolumn{3}{@{}l}{\textbf{\color{madrid}#1}}\\[1pt]}
+\newcommand{\up}{\textcolor{gain}{$\blacktriangle$}}
+\newcommand{\down}{\textcolor{loss}{$\blacktriangledown$}}
+
+\title{Do natural disasters change the vote for the incumbent?}
+\subtitle{A systematic review and meta-analysis}
+\author[Group 8: Catella, Marc, Miotto, Pellitta, Stronati]{\textbf{Group 8}\\[3pt] Federico Catella, Julijan Marc, Marina Miotto,\\ Giulia Pellitta, Edoardo Stronati}
+\institute{Bocconi University \\ \coursename}
+\date{30 November 2026}
+
+% Three-part footer (author | course | frame number)
+\setbeamertemplate{footline}{%
+  \leavevmode%
+  \hbox{%
+    \begin{beamercolorbox}[wd=.35\paperwidth,ht=2.5ex,dp=1.1ex,center]{author in head/foot}%
+      \hspace{1.2ex}\tiny\insertshortauthor
+    \end{beamercolorbox}%
+    \begin{beamercolorbox}[wd=.35\paperwidth,ht=2.5ex,dp=1.1ex,center]{title in head/foot}%
+      \tiny\coursename
+    \end{beamercolorbox}%
+    \begin{beamercolorbox}[wd=.30\paperwidth,ht=2.5ex,dp=1.1ex,right]{date in head/foot}%
+      \tiny\hspace{1ex}\ifbackup A\fi\insertframenumber/\ifbackup A\fi\inserttotalframenumber\hspace{1.2ex}
+    \end{beamercolorbox}%
+  }%
+}
+
+\begin{document}
+
+\frame{\titlepage}
+
+\begin{frame}{Outline}
+\begin{columns}[T]
+\begin{column}{0.46\textwidth}
+\tableofcontents[sections={1-3}]
+\end{column}
+\begin{column}{0.46\textwidth}
+\tableofcontents[sections={4-5}]
+\vspace{7pt}{\color{madrid}\usebeamerfont{section in toc}Appendix}\par\vspace{2pt}
+\appitem{PRISMA 2020 flow diagram}
+\appitem{Sensitivity analyses}
+\appitem{Dependent estimates}
+\appitem{GRADE assessment}
+\appitem{References}
+\end{column}
+\end{columns}
+\end{frame}
+
+% ---------------------------------------------------------------- 1 WHY
+\section{Background}
+\subsection{Hypotheses and research question}
+\begin{frame}{Hypotheses and research question}
+\begin{columns}[T]
+\begin{column}{0.48\textwidth}
+\begin{block}{Blind retrospection}
+Voters punish incumbents for harm outside their control, such as shark attacks, droughts and floods (Achen and Bartels, 2016).
+\end{block}
+\end{column}
+\begin{column}{0.48\textwidth}
+\begin{block}{Performance accountability}
+Voters separate the event from the response: declarations and relief are rewarded, preparedness spending is not (Healy and Malhotra, 2009; Gasper and Reeves, 2011).
+\end{block}
+\end{column}
+\end{columns}
+\vspace{5mm}
+\begin{columns}[T]
+\begin{column}{0.48\textwidth}
+\textbf{Gap in the literature}\\[3pt]
+\small Two systematic reviews (Kindsm\"uller 2022; Perich 2022) and a narrative review (Rubin 2020) found gains and losses, or mostly gains in municipal elections (Perich). None ran a meta-analysis: no pooled estimate, no measure of how much effects vary.
+\end{column}
+\begin{column}{0.48\textwidth}
+\textbf{Our question (PECOS)}\\[3pt]
+\small
+\begin{tabular}{@{}>{\bfseries\color{madrid}}l P{6.2cm}@{}}
+P & electoral units hit by a natural disaster\\
+E & exposure to the disaster\\
+C & unexposed or less-exposed units\\
+O & incumbent's share of valid votes, first election after the event\\
+S & quasi-experimental designs\\
+\end{tabular}\\[4pt]
+\textcolor{black!60}{Pre-specified moderator: months to the election.}
+\end{column}
+\end{columns}
+\end{frame}
+
+% ---------------------------------------------------------------- 2 PIPELINE
+\section{Methods}
+\subsection{Screening in numbers}
+\begin{frame}{Screening in numbers}
+\centering
+\begin{tikzpicture}[
+  box/.style={draw=madrid, fill=madridpale, rounded corners=2pt, align=center, font=\footnotesize, minimum height=11mm, text width=22mm, inner sep=2pt},
+  small/.style={font=\scriptsize\color{black!65}, align=center, text width=27mm},
+  arr/.style={-{Latex[length=2mm]}, madrid, thick}]
+\node[box] (a) at (0,0) {\textbf{3,691}\\records};
+\node[box] (b) at (3.0,0) {\textbf{2,440}\\unique records};
+\node[box] (c) at (6.0,0) {\textbf{316}\\forwarded};
+\node[box] (d) at (9.0,0) {\textbf{278}\\full texts read};
+\node[box] (e) at (12.0,0) {\textbf{58 studies}\\86 reports};
+\draw[arr] (a)--(b); \draw[arr] (b)--(c); \draw[arr] (c)--(d); \draw[arr] (d)--(e);
+\node[small, below=2mm of a] {six sources,\\7 November 2026;\\no date, language or\\document-type limits};
+\node[small, below=2mm of b] {1,251 duplicates\\removed by rules\\and by hand};
+\node[small, below=2mm of c] {AI first screener:\\2,124 excluded by AI,\\8 by the authors};
+\node[small, below=2mm of d] {308 sought,\\30 not retrievable;\\two readers each};
+\node[small, below=2mm of e] {29 meta-analysis\\28 SWiM\\1 neither};
+\end{tikzpicture}
+
+\vspace{1mm}
+\begin{columns}[T]
+\begin{column}{0.31\textwidth}
+\begin{block}{Protocol}
+Written on 5 November 2026, before the search. Two amendments and three clarifications, each logged with its date.
+\end{block}
+\end{column}
+\begin{column}{0.31\textwidth}
+\begin{block}{Eligibility}
+A real natural hazard and a real election; incumbent vote share; exposed vs.\ unexposed units in a quasi-experimental design (DiD, panel FE, change-on-change, matching, RD, IV, synthetic control).
+\end{block}
+\end{column}
+\begin{column}{0.31\textwidth}
+\begin{block}{Two syntheses}
+Binary exposure, effect in percentage points with a standard error: \textbf{random-effects meta-analysis} (REML, Hartung--Knapp).\\[2pt]
+All others: \textbf{synthesis without meta-analysis} (SWiM, direction of effect).
+\end{block}
+\end{column}
+\end{columns}
+\end{frame}
+
+% ---------------------------------------------------------------- 3 QUALITY CONTROL
+\subsection{Quality control}
+\begin{frame}{Quality control}
+\footnotesize
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{@{}P{2.3cm}P{5.2cm}P{6.6cm}@{}}
+\toprule
+\textbf{Stage} & \textbf{First pass} & \textbf{Check} \\
+\midrule
+Title and abstract & AI screener, calibrated on 100 records screened by all five authors (Fleiss'~$\kappa$~0.66) & recall 16/16 in the pilot; blind re-screen of a random 10\%: \textbf{no eligible record missed} (95\% CI 0--1.7\%) \\
+Full text & two authors, independently & agreement 93.5\% ($\kappa$ 0.85); a third author settles disagreements \\
+Extraction & one author, with a pre-specified codebook & AI as independent second extractor; all 413 discrepancies resolved by a second author against the full text \\
+Risk of bias & ROBINS-E, 7 domains, by the extracting author & calibration pilot on 3 studies ($\kappa$~0.40, then 6~clarifications); blind re-rating of a random 20\% \\
+Synthesis & Stata do-files written from the protocol & re-run by a second author on another machine: \textbf{every result identical} \\
+\bottomrule
+\end{tabular}
+
+\vspace{4mm}
+\scriptsize\raggedright AI use (Claude, Anthropic) declared as the course and the MAER-Net 2026 guidelines require. It was not used for full-text eligibility decisions, risk-of-bias judgements or analytic choices; all prompts, outputs and session settings are in the repository.
+\end{frame}
+
+% ---------------------------------------------------------------- 4 THE EVIDENCE
+\section{Included studies}
+\subsection{Study characteristics}
+\begin{frame}{Study characteristics}
+\footnotesize
+\renewcommand{\arraystretch}{1.02}
+\begin{columns}[T]
+\begin{column}{0.50\textwidth}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}l r p{12mm}@{}}
+\toprule
+ & \textbf{Studies} & \\
+\midrule
+\grp{Region}
+\quad Europe & 22 & \cbar{22}\\
+\quad North America & 16 & \cbar{16}\\
+\quad Latin America, Caribbean & 12 & \cbar{12}\\
+\quad Asia and Pacific & 5 & \cbar{5}\\
+\quad Africa & 1 & \cbar{1}\\
+\quad Cross-national & 2 & \cbar{2}\\
+\addlinespace[3pt]
+\grp{Hazard family}
+\quad Hydrological {\scriptsize\textcolor{black!55}{floods}} & 14 & \cbar{14}\\
+\quad Climatological {\scriptsize\textcolor{black!55}{droughts, wildfires}} & 14 & \cbar{14}\\
+\quad Meteorological {\scriptsize\textcolor{black!55}{cyclones, tornadoes}} & 13 & \cbar{13}\\
+\quad Geophysical {\scriptsize\textcolor{black!55}{earthquakes, tsunami}} & 10 & \cbar{10}\\
+\quad Several hazards & 10 & \cbar{10}\\
+\bottomrule
+\end{tabular*}
+\end{column}
+\begin{column}{0.44\textwidth}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}l r p{12mm}@{}}
+\toprule
+ & \textbf{Studies} & \\
+\midrule
+\grp{Incumbent office}
+\quad National & 33 & \cbar{33}\\
+\quad Local & 14 & \cbar{14}\\
+\quad Regional & 12 & \cbar{12}\\
+\addlinespace[3pt]
+\grp{Design}
+\quad DiD or event study & 24 & \cbar{24}\\
+\quad Panel fixed effects & 17 & \cbar{17}\\
+\quad Change-on-change & 13 & \cbar{13}\\
+\quad Matching & 3 & \cbar{3}\\
+\quad Instrumental variables & 1 & \cbar{1}\\
+\addlinespace[3pt]
+\grp{Publication}
+\quad Journal article & 39 & \cbar{39}\\
+\quad Working paper & 11 & \cbar{11}\\
+\quad Thesis & 8 & \cbar{8}\\
+\bottomrule
+\end{tabular*}
+\end{column}
+\end{columns}
+
+\vspace{4mm}
+\scriptsize\raggedright
+Most studied: United States 15, Italy 6, Germany 5, Brazil 5. Exposure binary in 32 studies, continuous in 26. 37 of the 58 studies are from 2021 or later; the protocol expected 25--30 studies in all. Categories can overlap within a study.
+\end{frame}
+
+% ---------------------------------------------------------------- 5 RISK OF BIAS
+\subsection{Risk of bias}
+\begin{frame}{Risk of bias}
+\begin{columns}[T]
+\begin{column}{0.62\textwidth}
+\includegraphics[width=0.9\textwidth]{fig/FIG_risk_of_bias_summary.png}
+\end{column}
+\begin{column}{0.36\textwidth}
+\vspace{4mm}
+\keynum{1 / 28 / 28 / 1}{low / some concerns / high / very high}
+\vspace{2mm}
+
+\textbf{Sources of the high ratings}
+\begin{itemize}\footnotesize
+\item \textbf{Confounding} (12): no pre-trend evidence or an unaddressed concurrent shock
+\item \textbf{Selection} (8): samples restricted to units where the incumbent ran again
+\item \textbf{Post-exposure interventions} (6): estimates net of relief
+\item \textbf{Exposure measurement} (5): disaster declarations used as the exposure
+\end{itemize}
+\end{column}
+\end{columns}
+\end{frame}
+
+% ---------------------------------------------------------------- 6 MAIN RESULT
+\section{Results}
+\subsection{Pooled effect}
+\begin{frame}{Pooled effect}
+\begin{columns}[T]
+\begin{column}{0.58\textwidth}
+\centering
+\includegraphics[height=0.82\textheight]{fig/fig1_forest.pdf}
+\end{column}
+\begin{column}{0.40\textwidth}
+\vspace{2mm}
+\keynum{+0.28 pp}{pooled change in the incumbent's vote share; 95\% CI $-$1.31 to +1.88 (30 samples, 28 studies)}
+\vspace{4mm}
+
+\keynum{$-$7.8 to +8.3}{95\% prediction interval: a new study could find a large loss or a large gain}
+\vspace{4mm}
+
+\keynum{$I^2$ = 98\%}{between-study heterogeneity; $\tau^2$ = 14.9}
+\vspace{4mm}
+
+\begin{itemize}\footnotesize
+\item 16 samples positive, 14 negative
+\item largest precise effects: $-$10.8 (US floods) and +9.2 (Italian earthquake)
+\item common-effect model +0.37 (0.19 to 0.55), driven by five precise samples with 70\% of the weight: comparison only
+\end{itemize}
+\end{column}
+\end{columns}
+\end{frame}
+
+% ---------------------------------------------------------------- 7 QUALITATIVE SUMMARY
+\subsection{Direction of effects}
+\begin{frame}{Direction of effects}
+\begin{columns}[T]
+\begin{column}{0.57\textwidth}
+\footnotesize\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{0.92}
+\textbf{All 50 samples} \textcolor{black!60}{(30 meta-analysis + 20 SWiM)}\\[3pt]
+\begin{tabular}{@{}l r >{\raggedleft\arraybackslash}p{20mm}@{\hspace{1pt}}>{\raggedright\arraybackslash}p{20mm} c@{}}
+\toprule
+ & $n$ & \multicolumn{1}{r}{\textcolor{loss}{\textbf{loss}}\,} & \multicolumn{1}{l}{\,\textcolor{gain}{\textbf{gain}}} & none \\
+\midrule
+\textbf{All samples} & 50 & \lbar{25} & \gbar{24} & 1 \\
+\addlinespace[2pt]
+\textit{Hazard family} &&&&\\
+\quad hydrological & 14 & \lbar{6} & \gbar{8} & \\
+\quad climatological & 12 & \lbar{7} & \gbar{4} & 1 \\
+\quad meteorological & 11 & \lbar{6} & \gbar{5} & \\
+\quad geophysical & 8 & \lbar{3} & \gbar{5} & \\
+\quad several hazards$^{\dagger}$ & 5 & \lbar{3} & \gbar{2} & \\
+\addlinespace[2pt]
+\textit{Office level} &&&&\\
+\quad national & 27 & \lbar{16} & \gbar{11} & \\
+\quad local & 12 & \lbar{5} & \gbar{7} & \\
+\quad regional & 11 & \lbar{4} & \gbar{6} & 1 \\
+\addlinespace[2pt]
+\textit{Risk of bias} &&&&\\
+\quad low or some concerns & 29 & \lbar{12} & \gbar{16} & 1 \\
+\quad high & 21 & \lbar{13} & \gbar{8} & \\
+\bottomrule
+\end{tabular}
+\vspace{2mm}
+
+{\scriptsize\raggedright
+\textbf{Meta-analysis:} 19 of 30 samples significant at 5\%, 12 gains and 7 losses.\\
+\textbf{SWiM:} 11 losses, 8 gains, 1 without direction; sign test $p = 0.65$.\\
+\textcolor{black!55}{$^{\dagger}$R0571 (Honduras, flood and storm) counted once.}}
+\end{column}
+\begin{column}{0.41\textwidth}
+\centering\includegraphics[height=0.66\textheight]{fig/fig6_effect_direction.pdf}\\[2pt]
+{\scriptsize\raggedright Samples are independent within each synthesis, not across the two: four settings appear in both, through different studies, and in three the signs differ (Hurricane Sandy, T\"urkiye 2023, US governors 1970--2006).\par}
+\end{column}
+\end{columns}
+\end{frame}
+
+% ---------------------------------------------------------------- 8 MODERATORS
+\subsection{Moderator analyses}
+\begin{frame}{Moderator analyses}
+\begin{columns}[T]
+\begin{column}{0.49\textwidth}
+\centering
+\includegraphics[width=0.84\textwidth]{fig/fig2_bubble_months.pdf}\\
+{\scriptsize\color{black!60} Meta-regression, 27 samples; bubble size = weight\par}
+\vspace{2mm}
+\begin{block}{Robustness checks}
+\footnotesize
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lr@{}}
+leave one study out & $-$0.01 to +0.68\\
+without high risk of bias & +0.42\\
+peer-reviewed studies only & +0.73\\
+three-level model & $-$0.26\\
+all 40 estimates as independent & $-$0.65\\
+\end{tabular*}
+\end{block}
+\end{column}
+\begin{column}{0.47\textwidth}
+\textbf{Months to the election} \textcolor{black!55}{(pre-specified)}
+\begin{itemize}\small
+\item slope $-$0.12\,pp per month\\ (95\%~CI $-$0.30 to 0.06)
+\item within 12 months: +1.20 (19 samples)
+\item beyond 12 months: $-$2.80 (3 samples)
+\end{itemize}
+\vspace{3mm}
+\textbf{Office level} \textcolor{black!55}{(exploratory: test $p = 0.90$, not interpreted)}\\[3pt]
+\small
+\begin{tabular}{@{}lrr@{}}
+ & pp & samples\\
+\midrule
+local & $-$0.04 & 7\\
+regional & +0.70 & 8\\
+national & +0.20 & 15\\
+\end{tabular}
+\vspace{5mm}
+
+\footnotesize\textcolor{black!70}{Both are associations across studies, with few samples in some groups: they do not show that timing or office level are irrelevant.}
+\end{column}
+\end{columns}
+\end{frame}
+
+% ---------------------------------------------------------------- 9 BIAS + GRADE
+\subsection{Publication bias and certainty}
+\begin{frame}{Publication bias and certainty}
+\begin{columns}[c]
+\begin{column}{0.45\textwidth}
+\centering
+\includegraphics[width=\textwidth]{fig/fig3_funnel.pdf}
+\end{column}
+\begin{column}{0.53\textwidth}
+\textbf{Small-study effects: weak signs, not excluded}
+\begin{itemize}\small
+\item funnel plot: no clear asymmetry; trim-and-fill imputes no study
+\item Egger's test borderline: $z = -1.63$, $p = 0.10$
+\item peer-reviewed studies only: +0.73, a shift selective publication could produce, small against the CI
+\end{itemize}
+\medskip
+\begin{block}{GRADE: certainty \textbf{low}}
+\small Starts high: with a ROBINS-type tool, design weakness is counted once, in risk of bias. $-1$ \textbf{inconsistency}: $I^2$ 98\%, not explained by the moderator. $-1$ \textbf{imprecision}: the CI includes election-deciding gains and losses. Not rated down for risk of bias, indirectness or publication bias (the closest call).
+\end{block}
+\end{column}
+\end{columns}
+\end{frame}
+
+% ---------------------------------------------------------------- 10 DISCUSSION
+\section{Discussion}
+\subsection{Validity and limitations}
+\begin{frame}{Validity and limitations}
+\vspace{2mm}
+\begin{columns}[T,totalwidth=\textwidth]
+\begin{column}{0.315\textwidth}
+\begin{block}{Internal validity}
+\footnotesize
+\begin{itemize}
+\item All estimates observational; 29 of 58 studies at high or very high risk of bias (confounding, selection)
+\item Pooling does not remove bias; without high-risk studies the average is still close to zero (+0.42)
+\item Each estimate is a total effect: hazard and response together
+\end{itemize}
+\end{block}
+\end{column}
+\begin{column}{0.315\textwidth}
+\begin{block}{Moderators}
+\footnotesize
+\begin{itemize}
+\item Associations across studies, not causal effects: timing and office level are not randomised and may be confounded with country, hazard and design
+\item Few samples in some groups (3 beyond 12 months)
+\item No evidence of an effect is not evidence of no effect
+\end{itemize}
+\end{block}
+\end{column}
+\begin{column}{0.315\textwidth}
+\begin{block}{External validity}
+\footnotesize
+\begin{itemize}
+\item The strength of a meta-analysis: pooled samples from 15 countries, four hazard families, three office levels
+\item Result: the sign does not carry over (prediction interval $-$7.8 to +8.3), so no single study generalises
+\item Mostly Europe and North America; binary exposures only in the pool
+\end{itemize}
+\end{block}
+\end{column}
+\end{columns}
+\vspace{4mm}
+{\scriptsize\raggedright\textbf{Process limits:} no citation searching; AI first screener (audit allows up to 1.7\% missed) and second extractor; authors of four incomplete studies not contacted; English search strings; risk-of-bias agreement fair ($\kappa$~0.35), every disagreement one step apart.\par}
+\end{frame}
+
+% ---------------------------------------------------------------- 11 CONCLUSIONS
+\subsection{Conclusions}
+\begin{frame}{Conclusions}
+\begin{enumerate}
+\setlength{\itemsep}{6pt}
+\item \textbf{Do natural disasters change the vote for the incumbent?} Yes, in both directions, so neither blind retrospection nor performance accountability holds as a general rule. The average change is close to zero (+0.28\,pp); in a new setting it can range from $-$7.8~to~+8.3~points. Certainty is low.
+\item \textbf{Open question:} why the effect is positive in some settings and negative in others. Timing and office level show no clear association across these studies, and no design separates the hazard from the government's response.
+\item \textbf{What primary studies should report:} the change in the incumbent's share of valid votes in percentage points with its standard error, exposed vs.\ unexposed units, months to the election, pre-trend evidence, and estimates net of relief and declarations.
+\end{enumerate}
+\end{frame}
+
+% ================================================================ BACKUP
+\begin{frame}[plain,noframenumbering]
+\begin{center}
+\vspace*{\fill}
+{\color{madrid}\fontsize{30}{36}\selectfont\bfseries Thank you}\\[14mm]
+{\footnotesize\color{black!60}Protocol, data, code and every number in the report}\\[2pt]
+{\small\texttt{github.com/marinamiotto/disasters-incumbent-vote}}
+\vspace*{\fill}
+\end{center}
+\end{frame}
+
+\appendix
+\backuptrue
+\begin{frame}{PRISMA 2020 flow diagram}
+\centering
+\includegraphics[height=0.8\textheight]{fig/prisma.pdf}
+\end{frame}
+
+\begin{frame}{Sensitivity analyses}
+\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Analysis & $k$ & Estimate & 95\% CI & $I^2$ (\%) \\
+\midrule
+Main analysis (REML, HKSJ) & 30 & 0.28 & $-$1.31 to 1.88 & 98.2 \\
+Common-effect model (comparison only) & 30 & 0.37 & 0.19 to 0.55 & \\
+\addlinespace
+Election within 12 months & 19 & 1.20 & $-$0.55 to 2.94 & 98.0 \\
+Election more than 12 months after & 3 & $-$2.80 & $-$21.87 to 16.26 & 91.3 \\
+Office: local / regional / national & 7 / 8 / 15 & $-$0.04 / 0.70 / 0.20 & & \\
+\addlinespace
+Leave-one-study-out (range) & 29 & $-$0.01 to 0.68 & & \\
+Excluding high or very high risk of bias & 20 & 0.42 & $-$1.86 to 2.69 & 99.0 \\
+Peer-reviewed studies only & 20 & 0.73 & $-$1.37 to 2.83 & 98.0 \\
+Three-level model (estimates within studies) & 40 & $-$0.26 & $-$1.99 to 1.48 & \\
+All estimates treated as independent & 40 & $-$0.65 & $-$2.39 to 1.08 & 98.8 \\
+\addlinespace
+Egger's test ($p$) & 30 & 0.10 & & \\
+\bottomrule
+\end{tabular}
+\end{frame}
+
+\begin{frame}{Dependent estimates}
+\begin{itemize}
+\item \textbf{Unit of analysis:} the independent sample. Several estimates of one study on the same units (several elections or hazards) were averaged, estimate and standard error alike --- this assumes perfect correlation and never claims more precision than one estimate (shifting unit of analysis; Cooper 1998; Patall and Cooper 2008). Estimates on disjoint subsamples were kept separate.
+\item \textbf{Overlap rule:} when studies analysed the same disaster, election and units, each synthesis kept one, in a pre-specified order: lowest risk of bias $\rightarrow$ most units $\rightarrow$ peer-reviewed $\rightarrow$ longer election span $\rightarrow$ more recent. Three overlaps in the meta-analysis, nine estimates removed in SWiM.
+\item \textbf{Check:} a three-level model of all 40 estimates nested in studies ($-$0.26) and a model treating them as independent ($-$0.65) bracket the main estimate without moving it away from zero.
+\end{itemize}
+\end{frame}
+
+\begin{frame}{GRADE assessment}
+\small\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{@{}P{2.7cm} c P{10.4cm}@{}}
+\toprule
+\textbf{Domain} & \textbf{Rating} & \textbf{Reason} \\
+\midrule
+Risk of bias & 0 & the 10 high-risk studies carry 33\% of the weight; without them +0.42 \\
+Inconsistency & $-$1 & $I^2$ 98.2\%, $\tau^2$ 14.9, prediction interval $-$7.8 to 8.3; not explained by the pre-specified moderator \\
+Indirectness & 0 & binary exposure and incumbent vote share throughout; 15 countries, four hazard families, three office levels \\
+Imprecision & $-$1 & the 95\% CI ($-$1.31 to 1.88) includes gains and losses large enough to decide an election \\
+Publication bias & 0 & weak signs: Egger borderline ($p = 0.10$), peer-reviewed estimate larger (+0.73); trim-and-fill adds no study. Closest call: $-$1 would give very low \\
+\midrule
+\textbf{Certainty} & \textbf{Low} & starts high (ROBINS-type tool), rated down twice: the true effect may differ substantially from the estimate \\
+\bottomrule
+\end{tabular}
+\end{frame}
+
+\begin{frame}{References}
+\scriptsize
+\begin{itemize}\setlength{\itemsep}{1pt}
+\item Achen, C. H., \& Bartels, L. M. (2016). \textit{Democracy for Realists}. Princeton University Press.
+\item Campbell, M., et al. (2020). Synthesis without meta-analysis (SWiM) in systematic reviews: reporting guideline. \textit{BMJ}, 368, l6890.
+\item Cook, N., et al. (2026). Reporting guidelines for meta-analysis in economics---updated for AI. \textit{Journal of Economic Surveys}.
+\item Cooper, H. (1998). \textit{Synthesizing Research: A Guide for Literature Reviews} (3rd ed.). Sage.
+\item Gasper, J. T., \& Reeves, A. (2011). Make it rain? \textit{American Journal of Political Science}, 55(2), 340--355.
+\item Guyatt, G. H., et al. (2008). GRADE: an emerging consensus on rating quality of evidence. \textit{BMJ}, 336, 924--926.
+\item Healy, A., \& Malhotra, N. (2009). Myopic voters and natural disaster policy. \textit{American Political Science Review}, 103(3), 387--406.
+\item Higgins, J. P. T., et al. (2024). A tool to assess risk of bias in non-randomized follow-up studies of exposure effects (ROBINS-E). \textit{Environment International}, 186, 108602.
+\item IntHout, J., Ioannidis, J. P. A., \& Borm, G. F. (2014). The Hartung-Knapp-Sidik-Jonkman method for random effects meta-analysis. \textit{BMC Medical Research Methodology}, 14, 25.
+\item Kindsm\"uller, A. (2022). A chance to win or lose it all? CIW Discussion Paper 1/2022, University of M\"unster.
+\item Page, M. J., et al. (2021). The PRISMA 2020 statement. \textit{BMJ}, 372, n71.
+\item Patall, E. A., \& Cooper, H. (2008). Conducting a meta-analysis. In \textit{The SAGE Handbook of Social Research Methods} (pp. 536--554). Sage.
+\item Perich, R. A. (2022). Como decis\~oes de governantes municipais durante calamidades interferem em elei\c{c}\~oes locais. Master's dissertation, UFPR.
+\item Rubin, O. (2020). The political dynamics of voter retrospection and disaster responses. \textit{Disasters}, 44(2), 239--261.
+\end{itemize}
+{\color{black!60} The 58 included studies are listed with full references in Appendix D of the report.}
+\end{frame}
+
+\end{document}

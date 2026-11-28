@@ -1,0 +1,101 @@
+ID;Q1;Q2;Q3;DECISION;CODE;TAG;REASON
+R2101;N;N;Y;E;T1;none;Commentary on Livingstone's campaign, 'perfect political storm' is metaphorical, not a quantitative study.
+R2102;Y;N;N;E;T2;none;Studies 'tornado risk' and support for 'a referendum for a tax exemption for tornado shelters', not a real disaster event.
+R2103;N;N;N;E;T1;none;Historical account of 'Election polls' and the media, the 1936 'disaster' is a metaphor.
+R2104;N;N;N;E;T1;version;Identical to R2103, historical account of 'Election polls' and the media, not quantitative.
+R2105;Y;N;N;E;T2;none;Oilfield engineering on 'scale control in the Varg field', 'incumbent scale inhibitor' is unrelated to elections or natural hazards.
+R2106;Y;N;N;E;T2;none;Oilfield study of 'scale inhibitor solutions for high temperature ESP lifted wells', no natural hazard or election.
+R2107;N;N;N;E;T1;none;Book offering an 'indictment of neoliberal imperial politics', not a quantitative empirical study.
+R2108;Y;Y;N;E;T3;none;Survey of 'drought-related stress' and 'psychological distress', no electoral outcome (Electoral Roll used only for sampling).
+R2109;N;N;N;E;T1;none;Descriptive economic 'Survey of recent developments', 'Sidoarjo mud disaster' is not an eligible natural hazard.
+R2110;?;Y;?;U;;none;'The 2006 New Orleans mayoral election: The political ramifications of a large-scale natural disaster', Hurricane Katrina, method and outcome unclear.
+R2111;N;N;N;E;T1;none;Descriptive essay on 'parliamentary elites', 'electoral earthquake of 2002' is metaphorical.
+R2112;N;N;N;E;T1;none;Review of 'the macroeconomy and labour market', 'continuing drought' and election only mentioned as context.
+R2113;N;N;N;E;T1;none;Qualitative analysis of 'the outcome of the Orange Revolution', no natural hazard.
+R2114;N;N;N;E;T1;none;Descriptive overview of 'Dominican affairs in 2007', storm management mentioned only as a policy issue.
+R2115;N;N;N;E;T1;none;Historical study of 'The Yugoslav national party', 'storms' used metaphorically.
+R2116;N;N;N;E;T1;none;Commentary on the 'US health care delivery system', 'A Perfect Storm of Overutilization' is metaphorical.
+R2117;N;N;N;E;T1;none;Film history essay, 'Movies and the new woman', no natural hazard.
+R2118;N;N;N;E;T1;none;Film history essay, disasters are 'Challenger' and 'Chernobyl', technological not natural.
+R2119;Y;N;?;E;T2;none;Relates 'smallpox vaccination rates' to 'presidential election results', no natural hazard.
+R2120;N;N;N;E;T1;none;'A numerical experiment' on millimeter waves in a 'simulated weakly ionised fire plume', simulation only.
+R2121;N;N;N;E;T1;none;Political commentary on Albania, 'economic and social situation remains a disaster' is metaphorical.
+R2122;N;N;N;E;T1;none;Essay on 'American power and allied restraint', 'disaster in Iraq' is not a natural hazard.
+R2123;N;N;N;E;T1;none;News item on the 'Eurofighter Typhoon' aircraft order, not a cyclone or quantitative study.
+R2124;N;N;N;E;T1;none;Account of 'The United Nations (UN) operation in Cambodia', 'Operation Desert Storm' is a war.
+R2125;N;N;N;E;T1;none;'Mathematical modeling of complex systems', a 'popular account' of catastrophes, not empirical.
+R2126;?;?;?;U;;none;Abstract missing, title 'Climate politics: Showdown in a sunburnt country' does not allow a clear decision.
+R2127;N;?;N;E;T1;none;News digest 'Commonwealth update', notes 'Hurricane Dean delays elections in Jamaica', not a study.
+R2128;?;N;N;E;T2;none;Network design for 'disaster recovery operations', 'incumbent communications infrastructure', no real hazard before an election.
+R2129;N;N;N;E;T1;none;Book on 'Democratization in Morocco' combining 'political theory with empirical material', qualitative.
+R2130;N;N;N;E;T1;none;Commentary on the 'European Security and Defense Policy', disasters mentioned only for military relief.
+R2131;?;?;N;E;T3;none;Evaluates 'historical accounts of chaparral wildfires', 'voter registration rolls' used only as sources, no electoral outcome.
+R2132;N;N;N;E;T1;none;Descriptive assessment of 'federal aid legacy', Katrina mentioned only regarding 'emergency assistance'.
+R2133;N;?;N;E;T1;none;Interprets the Aceh conflict 'with the Drama Theory', a game-theoretic framework, not empirical estimation.
+R2134;N;N;N;E;T1;none;Historiographical essay on 'the arrival of the Anglo-Saxons in Britain'.
+R2135;N;N;N;E;T1;none;Design of a 'microcontroller based insect pest detection and management system'.
+R2136;N;N;N;E;T1;none;Economic survey, 'perfect storm of election-year misappropriation' is metaphorical.
+R2137;N;N;N;E;T1;none;Historiographical review of 'the 1929-31 Labour government', no natural hazard.
+R2138;N;N;N;E;T1;none;Book on cinema, 'Flirting With Disaster' and 'Election' are film titles.
+R2139;?;Y;?;U;;none;Book on 'ramifications of Hurricane Katrina' that will 'investigate racial voting patterns' including the '2006 New Orleans mayoral election'.
+R2140;N;N;N;E;T1;none;Biography of 'Randall Lee Gibson', flood control legislation only.
+R2141;N;N;N;E;T1;none;Political commentary on Romania, 'since the storm' is metaphorical.
+R2142;Y;N;N;E;T2;none;Studies 'multivictim terrorist attacks on Israel', man-made, and media coverage, not natural hazards.
+R2143;N;N;N;E;T1;none;Proceedings on distributed systems, 'flood sequencing protocols' and 'leader election' are technical terms.
+R2144;N;?;N;E;T1;none;Descriptive economic 'Survey of recent developments', 'severe flooding in and around Jakarta' only reported.
+R2145;?;Y;?;U;;none;'The impact of the summer 2007 forest fires in Greece', discusses 'results of the 2007 national elections', incumbent outcome unclear.
+R2146;N;N;N;E;T1;none;Essay on 'New York's adequacy judgment', hurricane only a journalistic example.
+R2147;N;N;N;E;T1;none;Essay on 'the new imperial presidency', 'perfect constitutional and historical storm' is metaphorical.
+R2148;N;N;N;E;T1;none;Clinical commentary, 'Pain is a public health disaster' is metaphorical.
+R2149;N;N;N;E;T1;none;'A methodology is proposed for assessing the risk of damage', 'electoral boundaries' only a spatial scale.
+R2150;N;N;N;E;T1;none;Algorithm for 'flooding and routing in wireless ad-hoc networks'.
+R2151;N;N;N;E;T1;none;Career profile of 'Andy Savoy', Katrina fundraising only.
+R2152;N;N;N;E;T1;none;News on the 'Eurofighter Typhoon' procurement inquiry, not a cyclone.
+R2153;N;N;N;E;T1;none;Discourse analysis of 'natural disaster' metaphors in immigration communication.
+R2154;N;?;N;E;T1;none;Country review before EU accession, 'severe flooding' mentioned only for agricultural output.
+R2155;N;?;N;E;T1;none;News digest 'Commonwealth update' listing an 'earthquake' and elections, not a study.
+R2156;N;N;N;E;T1;none;'Obstacle hybrid routing algorithm', 'CDS election' and 'flooding-based approach' are technical terms.
+R2157;N;N;N;E;T1;none;Legal commentary on 'corporate manslaughter', 'capsize disaster' is man-made.
+R2158;N;N;N;E;T1;none;Commentary on Italy's elections, 'economic disaster' is metaphorical.
+R2159;N;N;N;E;T1;none;Popular book on measurement, mentions 'hurricanes, and tsunamis' and the '2000 presidential election' only.
+R2160;Y;N;N;E;T2;none;'Earthquakes and aftershocks' is metaphorical, studies 'racially charged ballot propositions' and party identification.
+R2161;Y;N;N;E;T2;none;Validates a sampling tool using 'election precincts' as clusters, no real natural-hazard event studied.
+R2162;N;N;N;E;T1;none;Theory of mergers, 'flood of entrants' and 'incumbent firms' are economic terms.
+R2163;N;N;N;E;T1;none;Analysis of 'Service First' civil service reform, hurricanes listed only as news stories.
+R2164;?;N;N;E;T2;none;Urban research critique, 'flood of work on creativity' is metaphorical.
+R2165;N;N;N;E;T1;none;Political commentary, 'Lithuania storm warnings' is metaphorical.
+R2166;N;N;N;E;T1;none;Routing protocol design with 'Simulation results', 'broadcast storm' is a network term.
+R2167;N;?;N;E;T1;none;'A lumber market report', 'flood-related problems' and election only affect mill production.
+R2168;N;N;N;E;T1;none;Political commentary on Macedonia, 'weathered the storm' is metaphorical.
+R2169;N;N;N;E;T1;version;Near-identical text to R2156, 'obstacle mobile grid routing algorithm' with 'CDS election'.
+R2170;N;N;N;E;T1;none;Descriptive essay on 'New York's governorship', no natural hazard.
+R2171;N;N;N;E;T1;none;Routing protocol design, 'flooding of new information' is a network term.
+R2172;N;N;N;E;T1;none;Cultural analysis of 'Pim Fortuyn, Theo van Gogh', 'flooded with flowers' is metaphorical.
+R2173;N;N;N;E;T1;none;Rhetorical criticism of Bush at 'the Earth Summit of 1992', no natural hazard.
+R2174;Y;Y;N;E;T3;none;Models voter support for 'a ballot initiative' with 'recent flood damage', a referendum not an incumbent outcome.
+R2175;N;?;N;E;T1;none;Planning 'progress report' on reconstructing New Orleans after Hurricane Katrina, not an empirical electoral study.
+R2176;N;?;N;E;T1;none;Country review, 'devastating floods' mentioned only for agriculture.
+R2177;N;?;?;E;T1;none;Descriptive annual review, 'The tsunami' and 'a presidential election' discussed without quantitative analysis.
+R2178;N;N;N;E;T1;none;Account of a stewardship planning process, 'League of Women Voters' only a stakeholder.
+R2179;N;N;N;E;T1;none;Analysis of 'the battle for postal reform in Japan', 'Storming the castle' is metaphorical.
+R2180;N;?;N;E;T1;none;Descriptive economic 'Survey of recent developments', 'massive earthquake' in Yogyakarta only reported.
+R2181;N;N;N;E;T1;none;Tax policy commentary, 'Hurricane Katrina' mentioned only as a recent development.
+R2182;N;N;N;E;T1;none;Essay on New Orleans' existence, 'election-time reform' anecdote only.
+R2183;?;N;?;U;;none;Abstract missing and title mentions 'elections', so U by rule, although 'political earthquake' appears metaphorical.
+R2184;N;N;N;E;T1;none;Discussion of 'The Hamas victory', 'major earthquake' is metaphorical.
+R2185;?;N;?;E;T2;none;'When a political earthquake does not create a critical election', the earthquake is metaphorical.
+R2186;N;?;N;E;T1;none;Policy essay, 'there may well be casualties among the politicians when voters go to the polls', no election analysed.
+R2187;N;N;N;E;T1;none;Descriptive election report, Labor 'storm out from the shadows' is metaphorical.
+R2188;N;N;N;E;T1;none;Essay on 'transition to sustainability', 'preventing disaster' is generic.
+R2189;N;N;N;E;T1;none;'A collection of James K. Galbraith's recent writings', Katrina and 2004 election only topics.
+R2190;Y;Y;Y;I;;none;'A prominent election in a large city followed a devastating flood', 'voters are willing to punish the incumbent mayor'.
+R2191;N;N;N;E;T1;none;Reputation system design, 'flooding based polling' and 'voter anonymity' are technical terms.
+R2192;Y;N;Y;E;T2;none;'A perfect storm' is metaphorical for factors that 'unseated Senate Minority Leader Tom Daschle'.
+R2193;N;N;N;E;T1;none;Commentary on 'A political earthquake in Poland', 'stormy weather' is metaphorical.
+R2194;N;N;N;E;T1;none;Policy report on 'State building, sustaining growth, and reducing poverty', drought only as a shock.
+R2195;N;N;N;E;T1;none;Proceedings on 'Agent-Based Simulation', 'incumbent monopolist' and 'disaster response' are simulation topics.
+R2196;N;N;N;E;T1;none;Routing algorithm with simulation, 'election strategy' and 'directional flooding' are technical terms.
+R2197;N;N;N;E;T1;none;Economic overview, 'helped Brazil weather the storm' is metaphorical.
+R2198;N;?;N;E;T1;none;News digest 'Commonwealth update', 'Devastating hurricanes batter Grenada' alongside election news.
+R2199;N;N;N;E;T1;none;Essay on 'national trauma', 'weather the storm' is metaphorical.
+R2200;N;N;N;E;T1;none;Commentary on news cycles, 'cyclones' in the title is not studied.

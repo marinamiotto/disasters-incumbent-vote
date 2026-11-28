@@ -1,0 +1,26 @@
+file,records,first ID,last ID,records without abstract
+batch_01.csv,100,R0001,R0100,6
+batch_02.csv,100,R0101,R0200,7
+batch_03.csv,100,R0201,R0300,13
+batch_04.csv,100,R0301,R0400,10
+batch_05.csv,100,R0401,R0500,10
+batch_06.csv,100,R0501,R0600,7
+batch_07.csv,100,R0601,R0700,3
+batch_08.csv,100,R0701,R0800,8
+batch_09.csv,100,R0801,R0900,7
+batch_10.csv,100,R0901,R1000,6
+batch_11.csv,100,R1001,R1100,6
+batch_12.csv,100,R1101,R1200,8
+batch_13.csv,100,R1201,R1300,11
+batch_14.csv,100,R1301,R1400,5
+batch_15.csv,100,R1401,R1500,10
+batch_16.csv,100,R1501,R1600,5
+batch_17.csv,100,R1601,R1700,5
+batch_18.csv,100,R1701,R1800,11
+batch_19.csv,100,R1801,R1900,11
+batch_20.csv,100,R1901,R2000,11
+batch_21.csv,100,R2001,R2100,8
+batch_22.csv,100,R2101,R2200,2
+batch_23.csv,100,R2201,R2300,9
+batch_24.csv,100,R2301,R2400,10
+batch_25.csv,40,R2401,R2440,13

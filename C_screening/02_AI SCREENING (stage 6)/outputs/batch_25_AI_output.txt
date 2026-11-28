@@ -1,0 +1,41 @@
+ID;Q1;Q2;Q3;DECISION;CODE;TAG;REASON
+R2401;N;N;N;E;T1;none;Descriptive country profile, 'The Central American republic of El Salvador lies on the Pacific', no estimates.
+R2402;N;N;N;E;T1;none;Descriptive country profile, 'The West African country of Mauritania bridges the chasm', no estimates.
+R2403;N;N;N;E;T1;none;Engineering plan, 'a comprehensive and innovative flood control plan was developed and implemented', not an empirical election study.
+R2404;N;?;?;E;T1;none;Qualitative ethnography, 'consciousness could be operationalized within an anthropological framework', no estimates of incumbent vote.
+R2405;Y;N;N;E;T2;none;Studies 'supranational EC decisions on the CAP', drought mentioned only as a world price factor, no hazard-before-election effect.
+R2406;N;N;N;E;T1;none;Engineering news, 'the project is believed to be the largest soft ground job ever in the U. S.'
+R2407;N;N;N;E;T1;none;Descriptive policy history, 'pressure for change... saw the policy overturned', no analysis of votes.
+R2408;?;N;?;E;T2;none;'voting behaviour at general elections in the UK helped the Labour Party', no natural hazard studied.
+R2409;N;N;N;E;T1;none;Textbook, 'Intended as a main text for general human geography courses'.
+R2410;N;N;N;E;T1;none;Theory, 'uses some simple models of public choice', flood risk only hypothetical.
+R2411;N;N;N;E;T1;none;Instrument description, 'presents one such assessment scheme' for 'accidents with dangerous chemicals', man-made hazard.
+R2412;N;N;N;E;T1;none;Medical commentary, 'thoughtful predisaster preparation', no data or election.
+R2413;?;Y;Y;U;;none;'Because of an earthquake in 1968' a newcomer 'defeated the local politician', study design unclear.
+R2414;N;N;N;E;T1;version;Same abstract as R2411, 'presents one such assessment scheme', chemical hazard instrument, not an empirical election study.
+R2415;N;N;N;E;T1;none;Commentary, 'Simon Mohun looks at the results', 'economic disaster' is metaphorical.
+R2416;N;N;?;E;T1;none;Historical narrative, 'disasters and tribulations' of the Reform Act are metaphorical, no natural hazard.
+R2417;N;N;N;E;T1;none;List of book reviews, 'G. D. Phillips, The Diehards', not an empirical study.
+R2418;Y;N;N;E;T2;none;'bond election voting results as a surrogate for demand signals', no natural-hazard event before an election.
+R2419;N;N;N;E;T1;none;Clinical guidance, 'The primary care of head-injuries is incumbent on general-practitioners', no data or election.
+R2420;Y;N;N;E;T2;none;Survey on 'drainage bond referendum in DeKalb County', no disaster event, referendum outcome only.
+R2421;N;N;N;E;T1;none;Case lesson, 'a technical flood prevention study within a small town is described', no vote data.
+R2422;?;N;?;U;;none;Abstract missing, title mentions 'military disaster' and 'election of 1944', U by missing-abstract rule though war is not eligible.
+R2423;N;N;N;E;T1;none;Presidential address, 'This address has been deliberately concerned with insight', not empirical.
+R2424;N;N;N;E;T1;none;Commentary, 'Television has certainly contributed to changing the old order', no natural hazard.
+R2425;N;N;N;E;T1;none;Commentary, 'could add up to a trillion dollar overkill', no natural hazard or incumbent vote.
+R2426;Y;N;N;E;T2;none;Lab test of columns under 'horizontal earthquake loading', no real event before an election.
+R2427;N;N;N;E;T1;none;Descriptive, 'women... have steadily increased their responsibilities as voters', 'flood control' only a committee area.
+R2428;?;Y;?;U;;none;Abstract missing, title 'the effect of a hurricane on an urban election'.
+R2429;N;N;N;E;T1;none;Biographical, 'His stormy career is reviewed', no natural hazard.
+R2430;?;N;?;U;;none;Abstract missing, title 'Flood tide for the democrats: American mid-term elections', flood likely metaphorical, U by rule.
+R2431;?;?;?;U;;none;Abstract missing, title 'Do voters prefer relief over preparedness? Evidence from Malawi'.
+R2432;Y;Y;?;U;;none;Abstract missing, title 'Do Floods Make People Vote Green?', incumbent outcome unclear.
+R2433;?;?;?;U;;none;Abstract missing, title 'Electoral Consequences of Extreme Weather Events', hazard type unclear.
+R2434;?;Y;?;U;;none;Abstract missing, title 'Gender, Natural Disasters, and Electoral Accountability in the Philippines'.
+R2435;?;Y;N;U;;none;Abstract missing, title 'Impact of the 2004 Boxing Day Tsunami on Voter Turnout', turnout only but U by rule.
+R2436;?;Y;?;U;;none;Abstract missing, title 'Natural Disasters and Electoral Behavior: Evidence from the2023 Turkish Earthquake'.
+R2437;?;?;?;U;;none;Abstract missing, title 'Electoral Consequences of Disaster Response to Hurricane María in Puerto Rico'.
+R2438;?;Y;?;U;;none;Abstract missing, title 'Storms and Ballots: The Electoral Consequences of Tropical Cyclones in Malawi'.
+R2439;?;?;?;U;;none;Abstract missing, title 'The Social Impact of Natural Disasters: The Evidence from Japan', electoral outcome unclear.
+R2440;?;?;?;U;;none;Abstract missing, title 'eTS PLOS|| 3' gives no information to judge.

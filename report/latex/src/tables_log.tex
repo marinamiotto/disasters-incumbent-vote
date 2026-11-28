@@ -1,0 +1,160 @@
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{longtable}{@{}c l L{2.2cm} L{3.6cm} L{3.6cm} L{3.0cm} L{1.6cm}@{}}
+\caption{Protocol amendments (\texttt{PROJECT\_LOG.xlsx}, tab Amendments).}\label{tab:log-amendments}\\
+\toprule
+No. & Date & Protocol section (page) & Original text & New text & Reason & Recorded before stage \\
+\midrule
+\endfirsthead
+\toprule
+No. & Date & Protocol section (page) & Original text & New text & Reason & Recorded before stage \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+1 & 24/11/2026 & Other search strategies; Stage 8 (Screening stages) & Backward citation searching of the reference lists of all included studies and of the three existing reviews, and forward citation searching of the first 100 works citing each included study in Google Scholar, running alongside the full-text assessment. & Citation searching was not performed. The review relies on the searches of the databases and other sources (Scopus, Web of Science, EconLit, Google Scholar, IDEAS/RePEc, SSRN); the "other methods" arm of the PRISMA flow diagram contains no citation searching, only one later version of an included study found in the authors' repository during extraction (R2441, Correction 6). & Time constraints of the project; the full-text assessment of 283 reports by two independent readers took the time available. & N \\
+2 & 26/11/2026 & Procedures to contact authors; Missing data (Stage 9) & We will email the corresponding author once when the full text cannot be obtained, when a standard error cannot be derived, or when it is unclear which estimate is the headline one. Replies received before data extraction ends are used. [...] Standard error not derivable: the authors are contacted; if no reply arrives before data extraction ends, the study is synthesised with SWiM. & Authors are not contacted. Studies for which contact would have been needed (flag "Author contact needed" = 1 in the extraction sheets: R0139, R0236, R2428, R2438) are treated as in the protocol's no-reply case: synthesised with SWiM when a direction is reported, otherwise included in the review but in no synthesis (R2438, whose report gives only interaction terms). The report states the number of such studies. & Time constraints of the project (deadline 29/11/2026): no reply could arrive before data extraction ends. & Y (recorded before the synthesis began) \\
+\end{longtable}
+
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{longtable}{@{}c l L{2.2cm} L{4.6cm} L{4.8cm} L{1.9cm}@{}}
+\caption{Clarifications of the criteria (\texttt{PROJECT\_LOG.xlsx}, tab Clarifications).}\label{tab:log-clarifications}\\
+\toprule
+No. & Date & Stage & Question raised & Clarification agreed & Example record ID \\
+\midrule
+\endfirsthead
+\toprule
+No. & Date & Stage & Question raised & Clarification agreed & Example record ID \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+1 & 25/11/2026 & Stage 9 (AI extraction prompt) & With a continuous exposure the nine estimate and SE fields are all empty, and a long run of empty | separators makes the AI output prone to a wrong field count (integrity check). & Output format only: the prompt now asks the AI to write NA in every empty or non-applicable field and to return exactly 43 fields per line. The extraction rules are unchanged; NA is read as empty in the comparison. Applies to every AI extraction run from this date; outputs that already passed the check are unchanged. & R1818 \\
+2 & 26/11/2026 & Stage 8 (full text), criterion F3 & Is the two-party vote share (incumbent votes / Democrat + Republican votes) an eligible "incumbent vote share"? The protocol says share of valid votes (or of votes cast) and rules out shares of registered voters; it does not mention the two-party share. Third-author decisions had treated it both ways: excluded with F3 for R1924, R1378/R1484 and R0533, but included for R0596, R1340 and R0730, and the extraction codebook already refers to it in the sign rule. & The two-party share is an incumbent vote share with a restricted denominator (votes for the two major candidates), not a share of registered voters, so it does not move with turnout and is eligible. Full-text decisions revised accordingly (Corrections 4); the restricted denominator is recorded in "Incumbent definition" and considered in the risk-of-bias assessment. & R1924 \\
+3 & 26/11/2026 & Stage 10 (ROBINS-E calibration pilot) & Five independent ratings of R0621, R0357 and R1337 with the draft prompts disagreed on: recorded-event counts (D2), a pre-trend the authors control for (D1), wildfire ignition with an upwind design (D1), samples restricted to incumbents who stood again (D3), design restrictions counted as missing data (D5), and which column to rate (rule of thumb, D4). & Six clarifications written into ROBINS-E\_prompts.docx: recorded-event and damage counts are D2 'some concerns'; a controlled-for pre-trend is D1 'some concerns'; ignition unknown is D1 'high' only if the design does nothing about it; 'incumbent stood again' samples are D3 'high'; design restrictions count once, under D3; rate the extracted estimate, not the authors' preferred column. Fleiss' kappa before the meeting 0.40 (overall), 0.51 (21 domain judgements). Details in ROBINS-E\_pilot.xlsx. & R0621, R0357, R1337 \\
+\end{longtable}
+
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{longtable}{@{}c l L{2.2cm} L{4.4cm} L{4.4cm} L{3.0cm}@{}}
+\caption{Corrections to counts and files (\texttt{PROJECT\_LOG.xlsx}, tab Corrections).}\label{tab:log-corrections}\\
+\toprule
+No. & Date & Stage & What was wrong & Correction made & Effect on counts \\
+\midrule
+\endfirsthead
+\toprule
+No. & Date & Stage & What was wrong & Correction made & Effect on counts \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+1 & 20/11/2026 & Stage 4 & Hand check of the 21 AI-assisted duplicate decisions: one pair (Zotero keys 7ZA7TBT6 / SC54E4TR) had been merged as "the same Google Scholar result saved twice", but it is the article by Gallagher (2019) and its separately indexed Data Appendix, i.e. two documents of the same study. The other 20 decisions and all 30 sampled rule-based removals were confirmed. & Decision changed from DUPLICATE to DIFFERENT VERSION; dedup.py re-run with the corrected decisions file. The appendix is a separate record again and will be linked to the article at full text. & Duplicates removed 1,252 $\rightarrow$ 1,251; unique records 2,439 $\rightarrow$ 2,440; without abstract 201 $\rightarrow$ 202. Record IDs from R1162 onward shifted by one. \\
+2 & 24/11/2026 & Stage 8 (retrieval) & R0043 and R0442 were marked Retrieved in the person 2 retrieval sheet, but no PDF had been obtained. & Status changed to Not found, note "Not retrievable with Bocconi credentials"; both removed from the full-text assessment sheets (allocation otherwise unchanged). & Reports retrieved 285 $\rightarrow$ 283; reports not retrieved 23 $\rightarrow$ 25. \\
+3 & 24/11/2026 & Stage 8 (full text) & The PDFs saved for R0067 (24-page preview) and R2438 (an unrelated paper) were not the full texts the third authors used to include them. & Replaced with the complete versions: R0067 from the UMSL repository (dissertation 1594); R2438, the correct Fernandes "Storms and Ballots" draft. & None. \\
+4 & 24/11/2026 & Stage 8 (full text) & R0441 was included by the third author, but only a 24-page preview without the results could be obtained, so the study cannot be extracted. & Final decision changed from Include to Not retrieved by the coordinator; third-author decision kept visible in the adjudication log with a note. & Reports included 81 $\rightarrow$ 80; studies included 56 $\rightarrow$ 55; reports not retrieved 29 $\rightarrow$ 30; reports assessed 279 $\rightarrow$ 278. \\
+4 & 26/11/2026 & Stage 8 (full text) & Four reports excluded with F3 because the outcome was the two-party vote share (R1924; R1378 and R1484 = study S17; R0533), while three included studies use the same outcome (R0596, R1340, R0730). & Clarification 2 applied; third-author decisions revised to Include (Adjudication log, column "Coordinator change"). The three studies were allocated for extraction (R1378 and R0533 to person 3, R1924 to person 1) and the AI extraction is run on them like on the others. & Reports included 80 $\rightarrow$ 84; reports excluded 198 $\rightarrow$ 194 (F3 55 $\rightarrow$ 51); studies included 55 $\rightarrow$ 58. \\
+5 & 26/11/2026 & Stage 8 (full text) & R0854 (2021 record "Electoral earthquake: natural disasters and the geography of discontent") was excluded with F3, but the PDF retrieved for it is the published 2023 article already included as R0530 (Cerqua, Ferrante \& Letta, European Economic Review). & R0854 linked to R0530 as another version of the same study (S24); decision changed to Include. & Reports included 84 $\rightarrow$ 85; reports excluded 194 $\rightarrow$ 193 (F3 51 $\rightarrow$ 50); studies unchanged (58). \\
+6 & 26/11/2026 & Stage 9 (extraction) & The main report of R0886 (Hilbig \& Riaz, 2021 working paper) prints no numerical estimate for the incumbent party; the extractor (person 3) used the authors' later draft (22 September 2022, OSF https://osf.io/3k64w/), which tabulates it, without a record for that version. & The 2022 draft was added as report R2441, linked to R0886 (study S25) and recorded in the PRISMA diagram as identified via other methods (authors' repository, during extraction); R0886 remains the main report and the extraction Notes state which version the values come from. & Reports of included studies 85 $\rightarrow$ 86 (one via other methods); studies unchanged (58). \\
+7 & 26/11/2026 & Stage 9 (extraction), coordinator check before resolution & Checking the five extraction sheets against the codebook and the full texts before the second-author resolution, the coordinator found: values outside the dropdown lists (R0210 Direction; R1959 and R1239 Method), free text in date fields (R0215, R2094, R1241, R2438, R1239, R0357, R1340, R0875, R0306, R2001), whole numbers saved as decimals (person 4), an old version of the Sheet check formula in three workbooks, an almost empty row (R0139), a Metric deleted to force the SWiM routing (R0888), a non-independent second estimate marked Y (R2094 estimate 2), and in the coordinator's own sheet a direction taken from an interaction term (R0130), an East-minus-West difference entered as a flood effect (R0943) and a raw change entered instead of the flooded-minus-dry difference (R2428). & Formats normalised (free text moved to Notes); R0139 completed from Table 4 col. 1 (sum of main and interaction terms, no SE, SWiM); R0888 Metric restored (post-event flag kept, stays in the meta-analysis); R2094 estimate 2 set to N; R0130 direction/significance taken from the drought main effect; R0943 split into the West and East estimates (Table 2 cols 1-2); R2428 estimate recomputed as flooded minus dry change (-0.6 pp). Each extractor was informed of the changes to their sheet. The human-AI comparison is computed on the corrected sheets. & No change in the number of studies; one more estimate row (R0943). \\
+8 & 26/11/2026 & Stage 9 (extraction), second-author review of the resolved dataset & The codebook had no "Hazard family" value for estimates that pool hazards of different families (Hazard type = "several"), so the extractors had assigned one family (usually "meteorological") to 12 such rows (R0139, R0233, R0306, R0556, R0596, R1239, R1340, R1924 x2, R2056, R2094 est. 2, R2438). Found by the second author (ES) when reading the resolution file. & "several" added to the allowed values of Hazard family (codebook and dropdown) and applied to the 12 rows; each change is in the Resolution log of the final dataset. The analysis code maps it to a fifth hazard group ("Several hazards") used only to order the forest plot. Also noted for R0215 that 1985-2021 is the flood period, not a stated election period. & No change in the number of studies or estimates; Table 1 hazard-family counts updated. \\
+\end{longtable}
+
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{longtable}{@{}l l l l l c c c c r@{}}
+\caption{AI sessions (model, date, interface and settings of every run) (\texttt{PROJECT\_LOG.xlsx}, tab AI sessions).}\label{tab:log-ai}\\
+\toprule
+Stage & Run / batch & Date & Model & Interface & No Project & Memory off & Web off & New conv. & Records in \\
+\midrule
+\endfirsthead
+\toprule
+Stage & Run / batch & Date & Model & Interface & No Project & Memory off & Web off & New conv. & Records in \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+Pilot & Run 1 & 22/11/2026 & Claude Opus 5.5 & claude.ai & Y & Y & Y & Y & 100 \\
+Pilot & Run 2 & 22/11/2026 & Claude Opus 5.5 & claude.ai & Y & Y & Y & Y & 100 \\
+Stage 6 & Batch 01 & 23/11/2026 & Claude Opus 5.5 & claude.ai & Y & Y & Y & Y & 100 \\
+Stage 6 & Batch 02 & 23/11/2026 & Claude Opus 5.5 & claude.ai & Y & Y & Y & Y & 100 \\
+Stage 6 & Batch 02 -- re-run & 23/11/2026 & Claude Opus 5.5 & claude.ai & Y & Y & Y & Y & 62 \\
+Stage 6 & Batch 03 & 23/11/2026 & Claude Opus 5.5 & claude.ai & Y & Y & Y & Y & 100 \\
+Stage 6 & Batch 04 & 23/11/2026 & Claude Opus 5.5 & claude.ai & Y & Y & Y & Y & 100 \\
+Stage 6 & Batch 05 & 23/11/2026 & Claude Opus 5.5 & claude.ai & Y & Y & Y & Y & 100 \\
+Stage 6 & Batch 06 & 23/11/2026 & Claude Opus 5.5 & claude.ai & Y & Y & Y & Y & 100 \\
+Stage 6 & Batch 07 & 23/11/2026 & Claude Opus 5.5 & claude.ai & Y & Y & Y & Y & 100 \\
+Stage 6 & Batch 08 & 23/11/2026 & Claude Opus 5.5 & claude.ai & Y & Y & Y & Y & 100 \\
+Stage 6 & Batch 09 & 23/11/2026 & Claude Opus 5.5 & claude.ai & Y & Y & Y & Y & 100 \\
+Stage 6 & Batch 10 & 23/11/2026 & Claude Opus 5.5 & claude.ai & Y & Y & Y & Y & 100 \\
+Stage 6 & Batch 11 & 23/11/2026 & Claude Opus 5.5 & claude.ai & Y & Y & Y & Y & 100 \\
+Stage 6 & Batch 12 & 23/11/2026 & Claude Opus 5.5 & claude.ai & Y & Y & Y & Y & 100 \\
+Stage 6 & Batch 13 & 23/11/2026 & Claude Opus 5.5 & claude.ai & Y & Y & Y & Y & 100 \\
+Stage 6 & Batch 14 & 23/11/2026 & Claude Opus 5.5 & claude.ai & Y & Y & Y & Y & 100 \\
+Stage 6 & Batch 15 & 23/11/2026 & Claude Opus 5.5 & claude.ai & Y & Y & Y & Y & 100 \\
+Stage 6 & Batch 16 & 23/11/2026 & Claude Opus 5.5 & claude.ai & Y & Y & Y & Y & 100 \\
+Stage 6 & Batch 17 & 23/11/2026 & Claude Opus 5.5 & claude.ai & Y & Y & Y & Y & 100 \\
+Stage 6 & Batch 18 & 23/11/2026 & Claude Opus 5.5 & claude.ai & Y & Y & Y & Y & 100 \\
+Stage 6 & Batch 19 & 23/11/2026 & Claude Opus 5.5 & claude.ai & Y & Y & Y & Y & 100 \\
+Stage 6 & Batch 20 & 23/11/2026 & Claude Opus 5.5 & claude.ai & Y & Y & Y & Y & 100 \\
+Stage 6 & Batch 21 & 23/11/2026 & Claude Opus 5.5 & claude.ai & Y & Y & Y & Y & 100 \\
+Stage 6 & Batch 22 & 23/11/2026 & Claude Opus 5.5 & claude.ai & Y & Y & Y & Y & 100 \\
+Stage 6 & Batch 23 & 23/11/2026 & Claude Opus 5.5 & claude.ai & Y & Y & Y & Y & 100 \\
+Stage 6 & Batch 24 & 23/11/2026 & Claude Opus 5.5 & claude.ai & Y & Y & Y & Y & 100 \\
+Stage 6 & Batch 25 & 23/11/2026 & Claude Opus 5.5 & claude.ai & Y & Y & Y & Y & 40 \\
+Stage 9 & R0621 & 24/11/2026 & Claude Opus 5.5 & claude.ai & Y & Y & Y & Y & 1 \\
+Stage 9 & R0124 & 24/11/2026 & Claude Opus 5.5 & claude.ai & Y & Y & Y & Y & 1 \\
+Stage 9 & R1938 & 25/11/2026 & Claude Opus 5.5 & claude.ai & Y & Y & Y & Y & 1 \\
+Stage 9 & R0210 & 24/11/2026 & Claude Opus 5.5 & claude.ai & Y & Y & Y & Y & 1 \\
+Stage 9 & R0820 & 24/11/2026 & Claude Opus 5.5 & claude.ai & Y & Y & Y & Y & 1 \\
+Stage 9 & R0347 & 24/11/2026 & Claude Opus 5.5 & claude.ai & Y & Y & Y & Y & 1 \\
+Stage 9 & R0215 & 24/11/2026 & Claude Opus 5.5 & claude.ai & Y & Y & Y & Y & 1 \\
+Stage 9 & R1549 & 24/11/2026 & Claude Opus 5.5 & claude.ai & Y & Y & Y & Y & 1 \\
+Stage 9 & R0556 & 24/11/2026 & Claude Opus 5.5 & claude.ai & Y & Y & Y & Y & 1 \\
+Stage 9 & R0054 & 25/11/2026 & Claude Opus 5.5 & claude.ai & Y & Y & Y & Y & 1 \\
+Stage 9 & R2094 & 24/11/2026 & Claude Opus 5.5 & claude.ai & Y & Y & Y & Y & 1 \\
+Stage 9 & R0570 & 25/11/2026 & Claude Opus 5.5 & claude.ai & Y & Y & Y & Y & 1 \\
+Stage 9 & R0766 & 25/11/2026 & Claude Opus 5.5 & claude.ai & Y & Y & Y & Y & 1 \\
+Stage 9 & R2056 & 25/11/2026 & Claude Opus 5.5 & claude.ai & Y & Y & Y & Y & 1 \\
+Stage 9 & R0067 & 25/11/2026 & Claude Opus 5.5 & claude.ai & Y & Y & Y & Y & 1 \\
+Stage 9 & R1480 & 25/11/2026 & Claude Opus 5.5 & claude.ai & Y & Y & Y & Y & 1 \\
+Stage 9 & R0139 & 25/11/2026 & Claude Opus 5.5 & claude.ai & Y & Y & Y & Y & 1 \\
+Stage 9 & R1766 & 25/11/2026 & Claude Opus 5.5 & claude.ai & Y & Y & Y & Y & 1 \\
+Stage 9 & R0735 & 25/11/2026 & Claude Opus 5.5 & claude.ai & Y & Y & Y & Y & 1 \\
+Stage 9 & R0117 & 25/11/2026 & Claude Opus 5.5 & claude.ai & Y & Y & Y & Y & 1 \\
+Stage 9 & R0121 & 25/11/2026 & Claude Opus 5.5 & claude.ai & Y & Y & Y & Y & 1 \\
+Stage 9 & R0888 & 25/11/2026 & Claude Opus 5.5 & claude.ai & Y & Y & Y & Y & 1 \\
+Stage 9 & R0970 & 25/11/2026 & Claude Opus 5.5 & claude.ai & Y & Y & Y & Y & 1 \\
+Stage 9 & R0233 & 25/11/2026 & Claude Opus 5.5 & claude.ai & Y & Y & Y & Y & 1 \\
+Stage 9 & R0236 & 25/11/2026 & Claude Opus 5.5 & claude.ai & Y & Y & Y & Y & 1 \\
+Stage 9 & R2438 & 25/11/2026 & Claude Opus 5.5 & claude.ai & Y & Y & Y & Y & 1 \\
+Stage 9 & R1241 & 25/11/2026 & Claude Opus 5.5 & claude.ai & Y & Y & Y & Y & 1 \\
+Stage 9 & R1959 & 25/11/2026 & Claude Opus 5.5 & claude.ai & Y & Y & Y & Y & 1 \\
+Stage 9 & R0530 & 25/11/2026 & Claude Opus 5.5 & claude.ai & Y & Y & Y & Y & 1 \\
+Stage 9 & R1338 & 25/11/2026 & Claude Opus 5.5 & claude.ai & Y & Y & Y & Y & 1 \\
+Stage 9 & R0834 & 25/11/2026 & Claude Opus 5.5 & claude.ai & Y & Y & Y & Y & 1 \\
+Stage 9 & R1239 & 25/11/2026 & Claude Opus 5.5 & claude.ai & Y & Y & Y & Y & 1 \\
+Stage 9 & R0886 & 25/11/2026 & Claude Opus 5.5 & claude.ai & Y & Y & Y & Y & 1 \\
+Stage 9 & R0357 & 25/11/2026 & Claude Opus 5.5 & claude.ai & Y & Y & Y & Y & 1 \\
+Stage 9 & R1340 & 25/11/2026 & Claude Opus 5.5 & claude.ai & Y & Y & Y & Y & 1 \\
+Stage 9 & R0875 & 25/11/2026 & Claude Opus 5.5 & claude.ai & Y & Y & Y & Y & 1 \\
+Stage 9 & R0571 & 25/11/2026 & Claude Opus 5.5 & claude.ai & Y & Y & Y & Y & 1 \\
+Stage 9 & R0148 & 25/11/2026 & Claude Opus 5.5 & claude.ai & Y & Y & Y & Y & 1 \\
+Stage 9 & R0306 & 25/11/2026 & Claude Opus 5.5 & claude.ai & Y & Y & Y & Y & 1 \\
+Stage 9 & R1916 & 25/11/2026 & Claude Opus 5.5 & claude.ai & Y & Y & Y & Y & 1 \\
+Stage 9 & R0730 & 25/11/2026 & Claude Opus 5.5 & claude.ai & Y & Y & Y & Y & 1 \\
+Stage 9 & R2001 & 25/11/2026 & Claude Opus 5.5 & claude.ai & Y & Y & Y & Y & 1 \\
+Stage 9 & R0238 & 25/11/2026 & Claude Opus 5.5 & claude.ai & Y & Y & Y & Y & 1 \\
+Stage 9 & R0465 & 25/11/2026 & Claude Opus 5.5 & claude.ai & Y & Y & Y & Y & 1 \\
+Stage 9 & R0596 & 24/11/2026 & Claude Opus 5.5 & claude.ai & Y & Y & Y & Y & 1 \\
+Stage 9 & R0130 & 24/11/2026 & Claude Opus 5.5 & claude.ai & Y & Y & Y & Y & 1 \\
+Stage 9 & R1818 & 25/11/2026 & Claude Opus 5.5 & claude.ai & Y & Y & Y & Y & 1 \\
+Stage 9 & R0123 & 24/11/2026 & Claude Opus 5.5 & claude.ai & Y & Y & Y & Y & 1 \\
+Stage 9 & R1337 & 24/11/2026 & Claude Opus 5.5 & claude.ai & Y & Y & Y & Y & 1 \\
+Stage 9 & R0144 & 24/11/2026 & Claude Opus 5.5 & claude.ai & Y & Y & Y & Y & 1 \\
+Stage 9 & R1247 & 24/11/2026 & Claude Opus 5.5 & claude.ai & Y & Y & Y & Y & 1 \\
+Stage 9 & R0352 & 24/11/2026 & Claude Opus 5.5 & claude.ai & Y & Y & Y & Y & 1 \\
+Stage 9 & R0943 & 24/11/2026 & Claude Opus 5.5 & claude.ai & Y & Y & Y & Y & 1 \\
+Stage 9 & R2428 & 24/11/2026 & Claude Opus 5.5 & claude.ai & Y & Y & Y & Y & 1 \\
+Stage 9 & R1659 & 25/11/2026 & Claude Opus 5.5 & claude.ai & Y & Y & Y & Y & 1 \\
+\end{longtable}

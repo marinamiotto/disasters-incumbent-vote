@@ -1,0 +1,101 @@
+ID;Q1;Q2;Q3;DECISION;CODE;TAG;REASON
+R0401;N;N;N;E;T1;none;No abstract, title 'New environment secretary appointed' is a news announcement with no disaster or election.
+R0402;Y;?;Y;U;;none;Wildfire-related 'illegal constructions in protected burned forest areas' studied, 'Violations... increase the likelihood of a change in mayoral leadership', unclear if hazard effect.
+R0403;N;?;?;E;T1;none;'Theoretically, it sets the analysis' of why Laschet photographs in 'flood-stricken city' resonated, not a quantitative study.
+R0404;N;N;N;E;T1;none;Proposes 'cluster head (CH) is elected based on reinforcement learning algorithm', an IoT algorithm, not empirical election study.
+R0405;Y;N;N;E;T2;none;Oilfield 'scale inhibitor squeeze' laboratory study, 'incumbent solution' refers to chemistry, no natural hazard or election.
+R0406;N;N;N;E;T1;none;'adopts the socio-legal line', 'surveying and studying documents and bibliography' on Meta content moderation.
+R0407;Y;N;N;E;T2;none;Assesses 'farmer's perceived effectiveness of the scheme' with SEM, drought programme evaluation, no disaster effect on elections.
+R0408;Y;N;N;E;T2;none;Survey on 'climate change-related forest dieback' perception, not an eligible hazard event and no electoral outcome.
+R0409;N;Y;N;E;T1;none;Tweets after '2023 Great Earthquakes' were 'manually gathered and categorized', descriptive analysis of communication, not vote outcomes.
+R0410;?;?;?;U;;none;No abstract, title 'Political Economy of Disasters' mentions disasters, so cannot judge.
+R0411;N;N;N;E;T1;none;Commentary on Georgia, 'all signs point to a storm' is metaphorical, no empirical analysis.
+R0412;N;N;N;E;T1;none;'Using semiotic aspects of representation', chapter on communication during crises in Zimbabwe, not quantitative.
+R0413;N;N;N;E;T1;none;Historical essay on 'Race, racism, and anti-racism', BLM activists 'flooded city streets' is metaphorical.
+R0414;N;N;N;E;T1;none;'Hybrid inductive-deductive analysis' of race conversations during the 2020 election, qualitative, no natural hazard.
+R0415;?;?;?;U;;none;No abstract, title 'Ready for the storm ? : What judges should know about election law' mentions election.
+R0416;Y;N;N;E;T2;none;Forensic study of '1988 Indian Airlines 113-737 Crash', a man-made disaster with no electoral outcome.
+R0417;N;N;N;E;T1;none;Chapter 'proposes the concept of rhetorical resonance' building on hermeneutic theory, not empirical.
+R0418;Y;N;N;E;T2;none;Analyses 'low temperatures' and 'bud damage' from frost in almond, extreme-temperature event without election.
+R0419;N;N;N;E;T1;none;Proposes 'routing optimization algorithm' for UAVs, 'cluster head election' is technical, simulation-based.
+R0420;N;N;N;E;T1;none;Philosophical chapter on 'Sartre' and extremists who 'stormed the Capitol', not empirical.
+R0421;Y;N;Y;E;T2;none;'STORM IN A TEACUP' metaphorical, studies 'populist attitudes' and voting for 'the ruling party (HDZ)', no natural hazard.
+R0422;N;N;N;E;T1;none;'We study this general setting in simulation', robot controllers, earthquakes only as application example.
+R0423;?;?;?;U;;none;No abstract, title mentions 'Political Competition Undermines Disaster Preparedness', so cannot judge.
+R0424;Y;Y;N;E;T3;none;Outcome is 'help-seeking behavior' after 'Hurricane Laura' and the 2020 Election, not incumbent vote.
+R0425;Y;N;N;E;T2;none;Studies 'conflict intensity' and attention to refugees via news coverage, conflict not natural hazard, no election.
+R0426;N;N;N;E;T1;none;Analysis of East China Sea rivalry, 'incumbent regional hegemon' refers to US, conceptual commentary.
+R0427;N;N;N;E;T1;none;'This commentary examines the implications of Yahya Sinwar's election' as Hamas head, no natural hazard.
+R0428;Y;N;N;E;T2;none;Survey on 'social media' and 'political literacy', 'flood of false information' is metaphorical.
+R0429;?;Y;?;U;;none;No abstract, title 'Sociopolitical Factors and Mental Health Following the Turkey-Syria Earthquake' mentions a disaster.
+R0430;Y;?;N;E;T3;none;Outcome is representatives' 'roll calls', 'natural disasters' only as distraction, no incumbent electoral support.
+R0431;Y;N;Y;E;T2;none;Studies 'the onset of the COVID-19 pandemic' on Bavarian local elections, pandemic is not eligible hazard.
+R0432;Y;N;N;E;T2;none;'flood social media with fake news' is metaphorical, studies 'supersharers' on Twitter.
+R0433;Y;N;N;E;T2;none;Spiral of silence study with 'structural equation modeling', 'storming of the capitol' unrelated to natural hazards.
+R0434;Y;N;N;E;T2;none;'Synergistic Scale Inhibitor Blends' field trial, 'incumbent product' is a chemical, no hazard or election.
+R0435;N;N;N;E;T1;none;Commentary on Salinas 'unveiled' as PRI candidate, 'disaster' in title is metaphorical.
+R0436;?;N;?;E;T2;none;'dust storms' appears only in Key's quote, chapter on 'Partisan Changes' in Texas with no hazard event studied.
+R0437;N;N;N;E;T1;none;Narrative review of Thailand 'general election and its contested aftermath', 'massive floods in 2024' only context.
+R0438;N;?;?;E;T1;none;'This article delves into the contrasting campaign strategies' of Erdoğan and Kılıçdaroğlu, qualitative argument.
+R0439;N;N;N;E;T1;none;Uses 'critical discourse analysis (CDA) framework' on election killings, earthquake engineering only a metaphorical model.
+R0440;N;N;N;E;T1;none;'Applying role theory' and 'expert interviews' on EU High Representatives, 'incumbents' are officeholders.
+R0441;?;?;?;U;;none;No abstract, title 'How Resilience Influences Disaster Requests and Voting in Communities' mentions disasters and voting.
+R0442;?;?;?;U;;none;No abstract, title mentions 'Electoral Disaster in the 2021 German Federal Election', so U by rule.
+R0443;N;N;N;E;T1;none;'The Perfect Storm' metaphor, 'analyzed publicly available documents and interviewed 14 key stakeholders', qualitative.
+R0444;N;N;N;E;T1;none;Biography of a legislator, 'half of his district flooded to make a reservoir' is man-made.
+R0445;N;N;N;E;T1;none;Commentary on 'The Urgent Need for Disaster Education', 'incumbent upon' CEPH, no data analysis.
+R0446;N;N;N;E;T1;none;Journalistic book on 'toxic politics', 'electoral disaster' is metaphorical.
+R0447;Y;N;N;E;T2;none;'topic modeling and visual analysis' of IRA propaganda, 'The flood' is metaphorical.
+R0448;Y;Y;N;E;T3;none;Outcome is 'success of voter referenda for open-space conservation' after 'a recent major disaster', referendums not incumbent vote.
+R0449;N;N;N;E;T1;none;'Reflections from oral history interviews' and archives on anti-nuclear Scotland, Chernobyl is technological.
+R0450;Y;?;N;E;T3;none;Measures 'relative salience of climate change' after 'devastating floods', issue salience not incumbent vote.
+R0451;N;N;N;E;T1;none;No abstract, title 'The need for radical climate interventions' suggests commentary, no disaster or election mentioned.
+R0452;N;N;N;E;T1;none;'reflection on the ways of provision of the service of supplying of water', legal analysis, 'election' means choice.
+R0453;N;N;N;E;T1;none;Studies 'proposal of reforming the article 41' on party funding, 2017 earthquakes only context, qualitative.
+R0454;Y;?;N;E;T3;none;Outcome is 'Regulatory Quality', 'Mean Drought Index' is a predictor, no election outcome.
+R0455;N;N;N;E;T1;none;Essay on British labour force, 'immediate disaster of Thatcherism' is metaphorical.
+R0456;N;N;N;E;T1;none;Cultural analysis of 'American superheroes from 9/11 to Hurricane Katrina', not quantitative.
+R0457;Y;?;N;E;T3;none;Weather shocks studied on 'political trust' and 'participation in national elections', trust and turnout, frost not eligible.
+R0458;?;N;N;E;T2;none;Statistical method 'Total Variation Floodgate' with 'simulations and a case study in conjoint analysis', no hazard.
+R0459;Y;N;N;E;T2;none;'YouTube dataset labelled by real-world news events' including natural disasters and elections, benchmark not effect study.
+R0460;N;N;N;E;T1;none;'depth hermeneutic cultural analysis' of Trump's speech on 'the storming of the Capitol', not quantitative.
+R0461;Y;?;N;E;T3;none;Outcomes are child 'pneumonia, acute respiratory infections, diarrhea, underweight, and stunting', drought index, no election outcome.
+R0462;N;N;N;E;T1;none;Chapter views 'the attack on October 7', 'Al-Aqsa Flood' is a military operation name, not empirical.
+R0463;N;N;N;E;T1;none;Book on 'ungoverning' and the administrative state, conceptual argument with examples.
+R0464;?;Y;?;U;;none;No abstract, title 'Voting Behavior in the Aftermath of Earthquakes in Turkey' mentions disaster and voting.
+R0465;?;?;?;U;;none;No abstract, title 'Voting and Climate Change' mentions voting, cannot judge.
+R0466;Y;N;N;E;T2;none;Oilfield 'well plugging' scale study, 'seawater-flooded' refers to injection, 'incumbent scale control program' is chemical.
+R0467;Y;N;Y;E;T2;none;'fracking-related earthquakes' are human-induced, although 'Incumbent vote share decreases'.
+R0468;Y;N;N;E;T2;none;Tests 'nanny statism' and response to 'the first wave of COVID-19', pandemic not eligible.
+R0469;Y;N;N;E;T2;none;'effect of the COVID-19 pandemic on political engagement', pandemic not eligible and no incumbent vote.
+R0470;Y;N;N;E;T2;none;'representative survey conducted in 2021 among 9900 young people', storming is metaphorical, no natural hazard.
+R0471;N;N;N;E;T1;none;'documentary analysis', 'interviews with party elites, and personal observations' on Zimbabwe electoral reforms.
+R0472;N;N;N;E;T1;none;Conceptual paper outlining 'three criminogenic antecedents' of the Capitol insurrection, policy proposals.
+R0473;N;N;N;E;T1;none;Historical paper on 'the Presbytery of Debrecen', 'political storms' metaphorical, 'election method' of presbyters.
+R0474;N;N;N;E;T1;none;'The proceedings contain 11 papers', a conference summary listing topics such as 'Forest Fire Data Clustering'.
+R0475;?;Y;Y;U;;none;'Even in the cities where the earthquake costed high level of damage, AKP and Erdogan got significantly high votes', design unclear.
+R0476;Y;N;N;E;T2;none;Builds 'community resilience index', 'electoral participation' is an indicator, no hazard event effect on elections.
+R0477;N;N;N;E;T1;none;'A Dominating Tree Based Leader Election Algorithm', 'flooding process' is a network protocol.
+R0478;N;N;N;E;T1;none;Conceptual essay considering 'QAnon to be a kind of modern and expansive Q-fundamentalism'.
+R0479;Y;N;N;E;T2;none;'Twitter sentiment analysis' to predict Thailand 2023 election, natural disasters only mentioned as Twitter uses.
+R0480;Y;N;N;E;T2;none;'questionnaire survey on the use of elementary school facilities', shelters and elections as facility uses.
+R0481;N;N;N;E;T1;none;'A distributed hydrological model is proposed' to predict pesticide concentrations, modelling framework.
+R0482;N;N;N;E;T1;none;Proposes 'reinforcement learning-based cluster routing scheme' for UAVs, 'cluster head election' technical.
+R0483;Y;N;N;E;T2;none;'sentiment analysis' of Russian media on 'humanitarian crisis' at Polish-Belarusian border, migration not natural hazard.
+R0484;N;N;N;E;T1;none;'energy efficient cluster head (CH) selection technique' investigated 'within the MATLAB', simulation.
+R0485;Y;N;N;E;T2;none;'extremely cold, snowy winter' and 'allocation of humanitarian aid', cold event and aid only.
+R0486;N;N;N;E;T1;none;'We propose an pseudo-anonymous e-voting platform' based on Tornado Cash, system design.
+R0487;N;N;N;E;T1;none;Proposes clustering algorithm to 'reduce the broadcast storm problem', 'Simulation results' only.
+R0488;Y;N;N;E;T2;none;Fake news 'spread like wildfire' is metaphorical, 'ML models' for detection.
+R0489;N;N;N;E;T1;none;'This research uses qualitative methods by analyzing online news media' on SIDALIH voter data system.
+R0490;N;N;N;E;T1;none;Legal analysis of 'obligations of Occupying Powers' on climate adaptation, 'incumbent upon' used legally.
+R0491;Y;N;N;E;T2;none;Stakeholders prioritise sub-watersheds by 'flood generation potential' using game theory, no real flood event or election.
+R0492;Y;N;N;E;T2;none;'Asymmetric flooding' with entertainment content by IRA trolls, metaphorical, no natural hazard.
+R0493;N;N;N;E;T1;none;Chapter on 'Theresa May and the media', 'The disaster of the 2017 general election' metaphorical.
+R0494;Y;Y;N;E;T3;none;'Hurricane Michael' studied on 'turnout', outcome is turnout only.
+R0495;N;N;N;E;T1;none;'TYPESCRIPT DIARY' of Beatrice Webb, historical source, 'real disaster' about the budget.
+R0496;N;N;N;E;T1;none;'using the process tracing method', 'political earthquake' metaphorical, Ecuador indigenous movement.
+R0497;Y;N;N;E;T2;none;Breeding report on peach cultivar, 'final election' is selection, 'flood irrigation' agricultural.
+R0498;?;N;N;E;T2;none;'political earthquake' metaphorical, explores 'Brexit identities and how they relate to policy norms'.
+R0499;N;N;N;E;T1;none;Covers 'a brief history of disaster recovery and business continuity planning' for election systems, policy review.
+R0500;Y;N;N;E;T2;none;'automatic topic modeling procedure' on municipal COVID-19 Facebook posts, pandemic not eligible.

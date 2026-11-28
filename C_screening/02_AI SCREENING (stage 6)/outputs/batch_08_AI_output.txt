@@ -1,0 +1,101 @@
+ID;Q1;Q2;Q3;DECISION;CODE;TAG;REASON
+R0701;N;N;N;E;T1;none;Qualitative case study that 'follows the flow of wastewater in Los Angeles' to explore 'technopolitics', drought mentioned but no election analysis.
+R0702;?;N;N;E;T2;none;Forecasting system 'based on ANN approaches', disasters mentioned only as generic market events, no disaster effect on elections.
+R0703;?;N;N;E;T2;none;'fog computing federated learning system for smart healthcare', 'election algorithm' and 'disaster tolerance' are technical terms, no natural hazard.
+R0704;N;N;N;E;T1;none;Qualitative study of women in disaster risk management 'combined with key informant interviews', no election outcome analysed.
+R0705;Y;N;N;E;T2;none;Machine learning on 'global competency indices', natural disasters only a survey variable, 'classroom elections' are not real elections.
+R0706;Y;N;N;E;T2;none;Government response alone, 'allocation of federal aid to counties' by incumbent governors, outcome is aid allocation not votes.
+R0707;N;?;?;U;;none;No abstract, title 'Guest Editorial' on 'Earthquake Hazard Forecasting' mentions a disaster, so U by the missing-abstract rule.
+R0708;Y;N;N;E;T2;none;'How Twitter Interactions Leak Political Trends' estimates party affinity from Twitter, no natural hazard involved.
+R0709;Y;N;N;E;T2;none;'Twitter data from the 2018 U.S. midterm elections' used to study sampling bias, no natural hazard involved.
+R0710;N;N;N;E;T1;none;Qualitative analysis of 'parodic memes' about 'a doctored map of Hurricane Dorian', no electoral outcome estimated.
+R0711;N;N;N;E;T1;none;Protocol design evaluated by 'simulation results', 'flooding' and 'leader-election' are network terms.
+R0712;Y;Y;N;E;T3;none;Hurricane Florence exposure studied, but outcome is 'reduced skepticism about the impact of climate change', not incumbent vote.
+R0713;?;N;N;E;T2;none;'stable election routing protocol in air pollution monitoring WSNs', 'disaster management' is only an application, no natural hazard event.
+R0714;N;N;N;E;T1;none;Introductory essay on movements that 'have taken many countries by storm', a metaphor, no data analysis.
+R0715;Y;Y;N;E;T3;none;2021 floods studied, but outcome is 'voter support for Germany's major environmentalist party, the Green Party', a non-incumbent party only.
+R0716;Y;N;N;E;T2;none;Book on trust using World Values Survey, 'Disasters flow from gullible beliefs' is metaphorical, no natural hazard.
+R0717;N;N;N;E;T1;none;'This work creates a conceptual model of data sharing in (re)insurance', 'incumbent firms' are insurers, not politicians.
+R0718;?;?;?;U;;none;No abstract, title 'Incumbent disadvantage in a swing province' in 'Zambia's 2021 general election' mentions an election, so U.
+R0719;N;N;N;E;T1;none;Proceedings listing, 'The proceedings contain 67 papers' including 'Flood Prediction' and 'E-voting', not an empirical study.
+R0720;N;N;N;E;T1;none;Book introduction on January 6 and 'losers' consent', supporters 'stormed the US Capitol' is not a natural hazard.
+R0721;N;N;N;E;T1;none;Book introduction on populism after a crowd 'stormed the US Capitol', commentary with no data analysis.
+R0722;N;N;N;E;T1;none;Interpretive essay on 'loss, vulnerability, and public discourse in Peru', 'caused a storm on social media' is metaphorical.
+R0723;N;N;N;E;T1;none;Descriptive annual review of Korea 2022, 'a series of disasters and incidents' linked to 'approval rating', no data analysis.
+R0724;N;?;N;E;T1;none;Historical chapter that 'examines the long-term marginalisation of the Tonga people' during the 2008 drought, no electoral estimates.
+R0725;Y;N;?;E;T2;none;Exposure is 'local temperature anomalies', an extreme-temperature measure, outcome 'vote shares for Republican candidates'.
+R0726;Y;N;N;E;T2;none;'hypothetical Italian referendum' study, the 'political earthquake' of the 2013 elections is metaphorical.
+R0727;?;N;N;E;T2;none;Budget study of municipalities 'struggling with the disaster (covid-19 pandemic)', pandemics are not eligible hazards.
+R0728;Y;N;?;E;T2;none;'Regional Earthquake Election in Germany 2018' is metaphorical, focus is 'the immigration issue', no natural hazard.
+R0729;Y;N;?;E;T2;none;Welsh election analysis, 'quiet earthquake' and 'Minor Tremor' are metaphors for the result, no natural hazard.
+R0730;Y;Y;Y;I;;none;'effects of Hurricane Sandy on the 2012 presidential election', 'incumbent-party candidates ... underperformed in disaster-affected counties'.
+R0731;?;?;?;U;;none;No abstract, title 'Natural disasters support authoritarian populism: Evidence from the Brazilian shrimp vote' mentions disasters and a vote, so U.
+R0732;N;N;N;E;T1;none;'This theoretical chapter' on Czech party change, 'electoral earthquakes' is metaphorical.
+R0733;N;N;N;E;T1;none;'juridical normative research that uses literature review' on elections during COVID-19, not quantitative.
+R0734;N;N;N;E;T1;none;Commentary chapter, the pandemic 'political context has suffered an earthquake' is metaphorical.
+R0735;Y;Y;?;U;;none;'pre-election drought in Australia', reports 'regional micro-parties in drought-affected regions gained vote share', incumbent vote not stated.
+R0736;N;N;N;E;T1;none;'Using the historical method', describes PDIP environmental and 'disaster prevention' programs, no electoral estimates.
+R0737;?;?;?;U;;none;No abstract, title 'economic voting: Evidence from India' concerns elections, so U by the missing-abstract rule.
+R0738;?;Y;?;U;;none;No abstract, title 'Hurricane Agnes, the 1972 Election' mentions a disaster and an election, so U.
+R0739;N;N;N;E;T1;none;Rhetorical essay on 'banana republic' after Trump supporters 'stormed the US Capitol', no data analysis.
+R0740;Y;N;N;E;T2;none;COVID-19 study of 'Trump's approval ratings', pandemics are not eligible hazards and approval is not a vote.
+R0741;N;?;N;E;T1;none;Historical analysis of 'rumours of body part theft', drought coincided with campaigns but no quantitative estimates.
+R0742;?;?;?;U;;none;No abstract, title 'Politics of floods and fear during pre-15th general election in Malaysia' mentions floods and an election, so U.
+R0743;Y;N;N;E;T2;none;Studies 'the effects of right-wing populism on the COVID-19 pandemic', pandemic is not an eligible hazard.
+R0744;N;N;N;E;T1;none;Commentary on 'Populism and the 2022 Australian Election', 'a disaster for the Morrison approach' is metaphorical.
+R0745;Y;N;N;E;T2;none;'COVID-19-related school closures around the world' analysed with Cox models, pandemic not eligible, no vote outcome.
+R0746;N;N;N;E;T1;none;Policy commentary, 'a flood of China experts offered' advice is metaphorical.
+R0747;N;N;N;E;T1;none;Theoretical assessment of 'COVID-19's impact on South Africa's democracy', 'state of disaster' refers to the pandemic.
+R0748;?;N;N;E;T2;none;Retracted forgery-detection paper using 'Mask R-CNN with MobileNet', natural disasters and elections mentioned only as contexts.
+R0749;?;N;N;E;T2;version;Retraction notice repeating the R0748 abstract on 'Mask R-CNN with MobileNet', no natural hazard event.
+R0750;Y;N;N;E;T2;none;Studies 'mass preferences over the distribution of disaster relief', government response alone, outcome not incumbent vote.
+R0751;Y;Y;Y;I;;none;'flooding of the Tiber River substantially increased the ability of those randomly placed in the city to achieve the top executive office'.
+R0752;Y;N;N;E;T2;none;'Riding out the storm of industry convergence' is metaphorical, outcome is 'firm survival'.
+R0753;N;N;N;E;T1;none;'The proceedings contain 44 papers', 'preparing for disaster' and 'leader election' are computing topics.
+R0754;Y;N;N;E;T2;none;Laboratory study of 'back-produced EOR polymer', 'polymer flooding' and 'incumbent demulsifiers' are technical terms.
+R0755;N;N;N;E;T1;none;Historical chapter on Japanese socialist premiers, 'electoral disasters for their party' is metaphorical.
+R0756;?;N;N;E;T2;none;'descriptive survey research design' on 'the spread of COVID-19 infodemic', pandemic not eligible.
+R0757;N;N;N;E;T1;none;Biography of a congressman, 'mitigating flooding in the Kankakee River Basin' is a legislative topic, no data analysis.
+R0758;Y;N;N;E;T2;none;'Storm the Capitol' refers to the January 6 insurrection, Twitter analysis with no natural hazard.
+R0759;N;N;N;E;T1;none;Legal article arguing 'stress tests should be seen as potentially powerful tools', no data analysis.
+R0760;N;N;N;E;T1;none;'qualitative study' of Iberian leaders, 'Surfing the hurricane' refers to the debt crisis.
+R0761;N;N;N;E;T1;none;Legal commentary, 'a perfect storm for a figure like President Trump' is metaphorical.
+R0762;Y;N;N;E;T2;none;'Hillsborough soccer disaster' is man-made, outcomes are 'attitudes toward leaving the EU' and referendum results.
+R0763;N;N;N;E;T1;none;Descriptive annual review, 'COVID-19 spread like wildfire throughout Thailand' is metaphorical.
+R0764;N;N;N;E;T1;none;Commentary on the 'African Peace and Security Architecture', no data analysis.
+R0765;N;N;N;E;T1;none;'This microhistory' of the 1911 Drohobycz election violence, 'nationalist storm' is metaphorical.
+R0766;Y;Y;?;U;;none;'floods of 2010' and 'the 2005 earthquake' studied, outcome 'support for the Taliban', but tests 'anger against incumbents' mechanism.
+R0767;N;N;N;E;T1;none;Conceptual paper on 'climate refugees' tracing 'the historical evolution of this debate', no estimates of disaster effects on votes.
+R0768;N;N;N;E;T1;none;Discourse analysis of 'horizontal architecture' policy 'from the perspective of architect Turgut Cansever'.
+R0769;N;N;N;E;T1;none;Theoretical essay arguing 'The market lives on death', no data analysis.
+R0770;Y;Y;N;E;T3;none;Drought studied, but 'The dependent variable captures the number of crimes perpetrated against scheduled castes', not incumbent vote.
+R0771;Y;N;N;E;T2;none;'Left Party's Electoral Disaster' is metaphorical, explained with manifesto and expert survey data.
+R0772;Y;N;N;E;T2;none;Dissertation on the 'political implications of the pandemic' and 'mask mandates', pandemic not eligible.
+R0773;?;Y;?;U;;none;'western Germany experienced sudden, catastrophic flooding' during the 2021 campaign, design and incumbent outcome unclear.
+R0774;N;N;N;E;T1;none;Commentary chapter on 'Disaster Capitalism' and 'the 2021 United Nations Food Systems Summit', no data analysis.
+R0775;?;N;?;U;;none;No abstract, title mentions 'two electoral earthquakes', likely metaphorical, but U by the missing-abstract rule.
+R0776;Y;N;N;E;T2;none;Randomized experiment on 'public health messages about wildfire smoke on Facebook', no wildfire effect on elections.
+R0777;N;N;N;E;T1;none;'a review of research in social media' misinformation, a systematic review not about disasters and incumbent votes.
+R0778;?;Y;Y;U;;none;'explores the impact of natural disasters on re-election rates' using 'quantitative data and qualitative comparisons', design unclear.
+R0779;Y;Y;N;E;T3;none;Flood experience studied, but outcome is 'voter support for open space referenda', referendums are not eligible.
+R0780;Y;N;N;E;T2;none;Studies 'climate change awareness' in general, no specific natural hazard event before an election.
+R0781;N;N;N;E;T1;none;Argumentative article on 'the government's post 9-11 torture program', no data analysis.
+R0782;N;N;N;E;T1;none;Qualitative analysis of the 'material politics' of stormwater, 'incumbent public utilities' are not politicians.
+R0783;?;?;?;U;;none;No abstract, title 'The politics of drought relief: Evidence from southern India' mentions a disaster, so U.
+R0784;Y;N;N;E;T2;none;Government response alone, 'influence the allocation of disaster recovery payments', outcome is payments not votes.
+R0785;N;N;N;E;T1;none;Descriptive annual review of Timor-Leste, 'highly damaging floods' mentioned without analysis of electoral effects.
+R0786;?;N;N;E;T2;none;'Fire Identification Model in Satellite Images', 'election' refers to choosing the CNN, no electoral analysis.
+R0787;?;N;N;E;T2;none;'Temporal Event Detection: A Dataset and Benchmarks' with natural disasters and elections only as video labels.
+R0788;Y;N;N;E;T2;none;Validates 'measures for mapping social infrastructure in cities', no natural hazard event or election.
+R0789;N;N;N;E;T1;none;Evaluated by 'simulation of the proposed protocol in the network simulator', 'cluster-head election' is technical.
+R0790;Y;N;N;E;T2;none;Studies 'the effect of voters' turnout on the spread of COVID-19', pandemic is not an eligible hazard.
+R0791;Y;?;Y;U;;none;'we exploit rainfall shocks' in 'drought-prone areas', finds 'reducing vulnerability decreases votes for incumbent mayors', hazard link unclear.
+R0792;N;N;N;E;T1;none;Argumentative essay relying 'on the literature on economic voting', 'bad luck' refers to the pandemic and economy.
+R0793;N;N;N;E;T1;none;Commentary on women's leadership in 'the COVID-19 pandemic disaster', no data analysis.
+R0794;N;N;N;E;T1;none;'We simulate four multi-day dust events using' WRF-CHEM, election mentioned only as exposure context.
+R0795;?;N;N;E;T2;none;Waterlogging intervention report, 'State Assembly Election' mentioned only as a project limitation.
+R0796;Y;Y;Y;I;;none;Hurricanes, floods, storms studied, 'voters are more likely to punish governors who are ideologically less supportive of public action after a climate disaster'.
+R0797;N;N;N;E;T1;none;Legal essay on 'Stop the Steal' conspiracy theories after insurrectionists 'stormed the U.S. Capitol'.
+R0798;N;N;N;E;T1;none;Discourse analysis of 'fake news' during COVID-19, 'gathered storm' is metaphorical.
+R0799;N;N;N;E;T1;none;'The proceedings contain 17 papers', 'Leader Election' and 'Amnesiac Flooding' are computing topics.
+R0800;N;N;N;E;T1;none;Architectural essay on 'January 6, 2021 in Seven Scenes', 'storming of the US Capitol' is not a natural hazard.

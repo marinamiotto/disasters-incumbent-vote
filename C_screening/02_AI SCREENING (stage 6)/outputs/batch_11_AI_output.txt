@@ -1,0 +1,101 @@
+ID;Q1;Q2;Q3;DECISION;CODE;TAG;REASON
+R1001;Y;Y;N;E;T3;none;Survey "before and after a severe earthquake" measures "right-wing authoritarianism (RWA)", not incumbent vote.
+R1002;N;N;N;E;T1;none;Technical design: "a fault-tolerance mechanism for a distributed system was designed", "election" refers to node election.
+R1003;N;N;N;E;T1;none;Descriptive chapter that "examines selected past instances in which the government has aided troubled industries".
+R1004;Y;N;N;E;T2;none;Uses "the Fukushima nuclear disaster", a technological disaster, and outcomes are "macroeconomic, education, and environmental outcomes".
+R1005;N;?;N;E;T1;none;Legal chapter that "closely examines the 1987 constitution", mentioning "post-earthquake amendments of 2012".
+R1006;N;?;N;E;T1;none;Qualitative "four case studies" on "humanitarian aid, centralisation, and politics" after the Haiti earthquake and Hurricane Matthew.
+R1007;Y;N;N;E;T2;none;Anonymization algorithms tested on a "candidate election dataset", no natural hazard.
+R1008;N;?;N;E;T1;none;Conference front matter: "The proceedings contain 37 papers", not a single empirical study.
+R1009;?;N;N;E;T2;none;"populist earthquake" is metaphorical, study explains radical right parties' "actions and alliances in the European Parliament".
+R1010;N;N;N;E;T1;none;Introductory chapter that "outlines the chapters" on crises and constitutional stability.
+R1011;N;N;N;E;T1;none;Special-issue introduction on "interwar women writers", "Storm Jameson" is a person's name.
+R1012;?;N;N;E;T2;none;"The Perfect Populist Storm" is metaphorical, article analyses "the victorious parties, the Lega and the Five-Star Movement".
+R1013;Y;N;N;E;T2;none;Survey of nursing students "after the Fukushima Nuclear Power Plant disaster", a technological disaster.
+R1014;N;N;N;E;T1;none;Descriptive annual review of the "COVID-19 pandemic" on the Korean peninsula.
+R1015;Y;N;N;E;T2;none;Linguistics study of "English word stress production", "typhóon" and "eléction" are example words.
+R1016;N;N;N;E;T1;none;Historical narrative of "The parliamentary election campaign of 1957", "disaster" used figuratively.
+R1017;?;N;N;E;T2;none;Releases "a multi-domain and multi-modality event dataset" for retrieval research, no disaster effect on voting.
+R1018;N;?;N;E;T1;none;Overview article providing "the analysis of the core modern global problems that influence the world economy".
+R1019;N;?;N;E;T1;none;Descriptive paper that "traces the history of water management in the Basin", including the "millennium drought".
+R1020;N;N;N;E;T1;none;Qualitative study of "letters and diaries of elite South Carolina women", "terrible storm" is metaphorical.
+R1021;N;N;N;E;T1;none;Describes "the role and key activities of the User Forum" and its satisfaction survey, no disaster-election analysis.
+R1022;Y;N;Y;E;T2;none;Studies "effects of school shootings on ... election outcomes", shootings are not a natural hazard.
+R1023;?;Y;Y;U;;none;Case studies of "natural disasters, campaigns policies and the election results", unclear if quantitative, "the ruling party lost the elections".
+R1024;N;N;N;E;T1;none;Historical assessment of neurologists' "affiliations with National Socialism", "Storm Troopers" is not a hazard.
+R1025;Y;N;N;E;T2;none;Ecological study of "sex ratio at birth" after "the 2016 US presidential election", no natural hazard.
+R1026;N;N;N;E;T1;none;Database comparison "using computational complexity theory with Big O notation", not an empirical election study.
+R1027;Y;N;N;E;T2;none;DEA of power companies "before and after the disaster of Fukushima Daiichi nuclear power plant", a technological disaster.
+R1028;?;?;?;U;;none;Abstract missing, title mentions "the 2020 US election".
+R1029;?;Y;?;U;;none;Abstract missing, title "hurricane Agnes, the 1972 Election" links a disaster to an election.
+R1030;N;?;N;E;T1;none;Policy review counting bills, "128 introduced bills specifically mentioned 'flooding'", outcome is legislation, not votes.
+R1031;Y;N;N;E;T2;none;Studies media framing of "COVID-19", a pandemic, and "support for the government".
+R1032;N;?;N;E;T1;none;Historical chapter arguing "political history ... needs of a narrative", mentions "the 1985 earthquake".
+R1033;Y;N;N;E;T2;none;"unanticipated violent attack by a rebel group in Mali" affecting "approval of politicians and trust".
+R1034;N;N;N;E;T1;none;Scenario chapter, "the chapter constructs two opposed scenarios", "perfect storm" is metaphorical.
+R1035;Y;N;N;E;T2;none;Studies "the distribution of ad hoc agricultural disaster payments", government response only, outcome is aid allocation.
+R1036;Y;Y;N;E;T3;none;Outcome is "evacuation decisions" during "Hurricane Irma", 2016 election results only classify voters.
+R1037;Y;Y;Y;I;;none;Hurricane Katrina changed "race-based voting for mayoral candidates" and voters' "evaluation of the incumbent mayor".
+R1038;Y;?;N;E;T3;none;Predicts "personal attitudes" from tweets on "Hurricane Harvey", no electoral outcome.
+R1039;Y;N;N;E;T2;none;Predictive model on "tweets of the regional election in India", no natural hazard.
+R1040;N;N;N;E;T1;none;Conference front matter: "The proceedings contain 150 papers".
+R1041;N;N;N;E;T1;none;"This year's review examines five texts" on psychoanalysis and politics.
+R1042;N;N;N;E;T1;none;"This narrative review" of COVID-19 "and its impact on African populations".
+R1043;N;N;N;E;T1;none;Historical chapter on tobacco growers, "spread like wildfire" is metaphorical.
+R1044;Y;N;N;E;T2;none;Survey of emergency managers' "attitudes" about federal policy, no specific natural-hazard event.
+R1045;N;N;N;E;T1;none;Proposes a conceptual "model ... for managing political risks" of the United Russia party.
+R1046;N;N;N;E;T1;none;"SWOT analysis" of a meteorological institute and the WMO reform.
+R1047;N;?;N;E;T1;none;Descriptive overview of "recent physical and human geographical events in Latin America", including "Amazon rainforest fires".
+R1048;N;N;N;E;T1;none;Routing protocol evaluated by "Simulation results", "election" refers to cluster heads.
+R1049;?;Y;N;E;T3;none;"sentimental analysis" of tweets on "the recent Kerala flood", no electoral outcome.
+R1050;Y;N;N;E;T2;none;Survey on "rebuying intention of smartphones", "flooding" and "incumbent" are not used in an electoral sense.
+R1051;?;N;N;E;T2;none;Study of "the Twitter war" in Zimbabwe's 2018 elections, "cyber storm troopers" is metaphorical.
+R1052;Y;N;N;E;T2;none;Lab study of scale inhibitors and "polymer flooding waters", no natural hazard or election.
+R1053;Y;N;N;E;T2;none;"Spatial analysis of radon gas concentration" in Baghdad soils, "election" means sample selection.
+R1054;Y;N;N;E;T2;none;Methods for filtering social media data, motivated by "a disaster event such as a bombing".
+R1055;N;N;N;E;T1;none;"This paper reviews the literature" on spatiotemporal event detection methods.
+R1056;N;?;N;E;T1;none;Interviews with street artists, "The dialogue consists in questions", earthquake only as context.
+R1057;N;N;N;E;T1;none;"An agent-based model (ABM) is developed" to simulate food market scenarios.
+R1058;N;N;N;E;T1;none;Archival history of "THE 1965 BELGIAN GOVERNMENTAL CRISIS", "stormy negotiations" is metaphorical.
+R1059;Y;N;N;E;T2;none;"automated coding approach" to campaign "policy narratives", no natural hazard.
+R1060;?;Y;?;U;;none;Abstract missing, title "How a Natural Disaster Affected Ascension Parish Elections".
+R1061;?;N;N;E;T2;none;"proved to be a disaster for the Bharatiya Jana Sangh" is metaphorical electoral failure.
+R1062;N;N;N;E;T1;none;Review: "we review how COVID-19 will impact cirrhosis care".
+R1063;?;N;N;E;T2;none;"earthquake elections of 2012" is metaphorical, chapter studies "the Far Right" in Greece.
+R1064;N;N;N;E;T1;none;Descriptive chapter on "the historical evolution" of the Greek party system, "earthquake elections" is metaphorical.
+R1065;N;N;N;E;T1;none;Book on "#NeverTrump Conservatives", "a political earthquake" is metaphorical.
+R1066;Y;N;N;E;T2;none;Lab study of "seabed silt" for artificial reefs, "scanning election microscope" is a typo.
+R1067;Y;N;N;E;T2;none;"concentration indices" of party support, "earthquake election" of 2011 is metaphorical.
+R1068;Y;N;N;E;T2;none;Reconstructs "the early phase of the current COVID-19" epidemic, a pandemic.
+R1069;N;N;N;E;T1;none;Legal "gloss to the judgement" on a vogt's duties including "flood protection".
+R1070;N;Y;?;E;T1;review;"takes stock of the fast-growing area of research" on disasters and voting, then qualitatively contrasts "Denmark and Sweden".
+R1071;?;Y;N;E;T3;none;Explains "how Chile's national elected officials responded" to drought, outcome is "adaptive policy solutions".
+R1072;Y;?;N;E;T3;none;Essays study a "public referendum", "avalanche incidents" and traffic tickets, no incumbent vote.
+R1073;Y;Y;N;E;T3;none;Studies "mafia firms" in "public procurement auctions" after Italian "earthquakes", no electoral outcome.
+R1074;?;?;?;U;;none;Abstract missing, title mentions "consequences of seismic and environmental shocks on society".
+R1075;Y;N;N;E;T2;none;Network analysis of legislators' votes, "political storms" is metaphorical.
+R1076;Y;N;N;E;T2;none;Hashtag use in "the 2019 Indian elections", "flooding the online space" is metaphorical.
+R1077;N;N;N;E;T1;none;Leader election algorithm tested in "PeerSim simulator" against "a representative flooding algorithm".
+R1078;N;N;N;E;T1;none;Network monitoring scheme with a "monitors' election method", "flooding false alarms" is not a hazard.
+R1079;Y;N;N;E;T2;none;Machine learning classifiers on "The dataset sentiment140", "Twitter is flooded with opinions".
+R1080;?;N;N;E;T2;none;European elections "did not turn out to be an 'earthquake'", the term is metaphorical.
+R1081;Y;N;N;E;T2;none;PTSD among children "during a period of widespread post-election violence", no natural hazard.
+R1082;Y;N;N;E;T2;none;Content analysis of "fake news about the Catalan riots", "floods the network" is metaphorical.
+R1083;Y;?;N;E;T3;none;Effects of "heavy precipitation and extreme heat" on "perceptions of global warming", not votes.
+R1084;Y;N;N;E;T2;none;Identifies "cyber-armies/professional users" before Taiwan's "2018 national election", no natural hazard.
+R1085;N;?;N;E;T1;none;Abstract is a historical account of "forest fires raging in the Middle-Volga region", title is a comparative analysis of elections.
+R1086;N;N;N;E;T1;none;"A Primer for Health Care Providers" on disaster risk and preparedness.
+R1087;Y;N;N;E;T2;none;Studies "the experience of man-made earthquakes", which are induced, and "protest voting".
+R1088;N;?;N;E;T1;none;Normative "typology of reasons why elections might be delayed", with "comparative analysis of past cases".
+R1089;?;N;N;E;T2;none;"electoral disaster" is metaphorical, paper studies why Mexican parties cheat.
+R1090;Y;N;N;E;T2;none;Compares "hindsight bias" in individuals and Wikipedia for "a state election".
+R1091;Y;Y;N;E;T3;none;Wildfires increased "support for costly, climate-related ballot measures", a referendum outcome.
+R1092;N;N;N;E;T1;none;"This article is a literature review study" of women's representation in Indonesia.
+R1093;?;?;?;U;;none;Abstract missing, title mentions "Voter Registration and Ballot Access in the Wake of Natural Disasters".
+R1094;N;N;N;E;T1;none;Conference front matter: "The proceedings contain 27 papers".
+R1095;N;N;N;E;T1;none;Conference front matter: "The proceedings contain 34 papers".
+R1096;N;N;N;E;T1;none;Conference front matter: "The proceedings contain 37 papers".
+R1097;N;N;N;E;T1;none;Chapter "analyses the effort of national politicians to manage this legitimacy crisis" after an assassination.
+R1098;N;N;N;E;T1;none;"Using archival methods, I analyze policy documents" on slum relocation.
+R1099;?;?;?;U;;none;Abstract missing, title mentions "Climate Change and Election Outcomes".
+R1100;N;N;N;E;T1;none;"We present a conceptual framework" for collective reactions to events in social media.

@@ -1,0 +1,31 @@
+You are screening records for a systematic review. Research question: when a natural disaster strikes, does the incumbent (the party or candidate in office) gain or lose votes at the next election?
+
+The attached CSV file contains one record per row, with the columns ID, TYPE, TITLE, ABSTRACT. Read only the title and abstract of each record. Do not use web search, your knowledge of the specific paper, or any other source. Judge each record on its own.
+
+For each record, answer three questions with Y (yes), N (no) or ? (cannot tell):
+
+Q1. Is it a quantitative empirical study, one that analyses data and reports (or could report) estimates? Theory, commentary, reviews and meta-analyses, simulations, and qualitative or purely descriptive work are N.
+
+Q2. Does it study the effect of a real natural-hazard event that occurred before an election? Eligible hazards: earthquakes, including the tsunamis they trigger; volcanic eruptions; tropical cyclones (hurricanes, typhoons); tornadoes and other severe storms; floods, including flooding caused by extreme rainfall; landslides; droughts, including severe rainfall deficits; wildfires. Not eligible (N): metaphorical uses of disaster words (for example 'political earthquake' or 'perfect storm'); weather on election day; heatwaves, cold waves and other extreme-temperature events; epidemics and pandemics; man-made or technological disasters; earthquakes induced by human activity; wars; animal attacks. A study of the government's response alone (relief, aid, disaster declarations) is N; a study of both the disaster and the response is Y. A study that uses disaster declarations only to identify the affected areas is Y.
+
+Q3. Is an outcome the electoral support of the incumbent (vote share, re-election or winning) in a real election? Official results and individuals' reported vote in a real election both count. N: turnout only; approval or trust; polls or vote intention; hypothetical vote choices in survey or conjoint experiments; referendums; votes for non-incumbent parties only (for example green parties); aid allocation; policy outcomes.
+
+DECISION:
+I = include: Y on Q1, Q2 and Q3.
+E = exclude: only if at least one question is CLEARLY N. Give the code of the first one that applies:
+  T1 not a quantitative empirical study (Q1 = N)
+  T2 no eligible natural hazard (Q2 = N)
+  T3 no incumbent electoral outcome (Q3 = N)
+U = uncertain: every other case.
+
+RULES:
+- When in doubt, choose U, never E.
+- If the abstract is missing, decide on the title. If the title mentions a disaster or an election, choose U.
+- Never exclude a record because the abstract does not describe the comparison, the method, the estimate, the standard error, the timing or the exact outcome measure.
+- Never exclude a record because of its language.
+
+TAG: review (a review or meta-analysis on this topic); version (looks like another version of a record already in this file); otherwise none.
+
+OUTPUT: return only a CSV block, with no other text, with this header and exactly one line per record, in the order of the input:
+ID;Q1;Q2;Q3;DECISION;CODE;TAG;REASON
+CODE is empty unless DECISION is E. REASON is one sentence of at most 25 words that quotes the words of the title or abstract that decided the record. Do not skip any record. Use semicolons only as separators; inside REASON write commas instead of semicolons.

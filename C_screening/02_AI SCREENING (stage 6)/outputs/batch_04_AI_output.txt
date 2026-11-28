@@ -1,0 +1,101 @@
+ID;Q1;Q2;Q3;DECISION;CODE;TAG;REASON
+R0301;?;?;?;U;;none;No abstract, title 'Voter Responses to Climate Adaptation in High-Risk Communities' mentions voters, so it cannot be judged without the full text.
+R0302;Y;N;N;E;T2;none;Studies 'government's decision to accept or reject foreign assistance', a response-only treatment, with outcome 'evaluations of government performance'.
+R0303;?;?;?;U;;none;No abstract, title 'Voters can reward climate adaptation policy' refers to electoral reward, cannot tell whether a disaster event is studied.
+R0304;Y;Y;Y;I;;none;'electoral effects of Vaia, a devastating storm', difference-in-differences, 'significantly increased support for the regional incumbent'.
+R0305;N;N;N;E;T1;none;Qualitative foreign policy analysis, 'security storm' is metaphorical, no data analysis or election outcome.
+R0306;Y;Y;Y;I;;none;'over 47,000 climate-related disasters in Colombia' with presidential results, 'disasters significantly reduce incumbent vote share'.
+R0307;?;?;?;U;;none;No abstract, title 'When the Storm Decides: Crises, Perception, and Electoral Outcomes' mentions a storm and elections.
+R0308;?;N;N;E;T2;none;Analyses forum reactions to 'the 2008 election of Barack Obama', 'Stormfront' is a community name, no natural hazard.
+R0309;Y;N;N;E;T2;none;'a fire at a natural gas plant and historically low temperatures' is a technological and cold event, outcome is thermostat settings.
+R0310;N;?;N;E;T1;none;'textual analysis of posts from the MP' on the Mepe flood, a qualitative rhetoric study.
+R0311;N;N;N;E;T1;none;'discourse-analytical method of argumentation analysis' of a campaign, 'Storm the town halls' is metaphorical.
+R0312;N;N;N;E;T1;none;Commentary on 'Air pollution exposures' and the 2024 elections, no empirical analysis of disaster effects on votes.
+R0313;N;N;N;E;T1;none;'simulation results' for wireless sensor network 'election of a new cluster head', not a voting study.
+R0314;?;Y;?;U;;none;No abstract, title mentions 'Natural Disasters' and 'Voter Turnout', turnout may be the only outcome but cannot confirm.
+R0315;N;N;N;E;T1;none;Historical reinterpretation of 1985 local elections as 'a somewhat under-appreciated political earthquake', a metaphorical use.
+R0316;N;?;?;E;T1;none;Book chapter discussing climate policy and 'the 2019–20 bushfires and their aftermath', qualitative, no data analysis.
+R0317;Y;N;N;E;T2;none;Survey on triage 'in a pandemic', pandemics are ineligible and outcomes are fairness ratings.
+R0318;N;N;N;E;T1;none;Qualitative analysis of 'Donald Trump's speech before the US Capitol attack', no natural hazard.
+R0319;N;N;N;E;T1;none;'Simulation results' for an underwater sensor 'table forwarding based election (TFBE) scheme'.
+R0320;Y;N;N;E;T2;none;'survey experiment' on adaptation spending preferences, no specific disaster event, outcome is project choice not vote.
+R0321;Y;?;Y;U;;none;Treatment is 'disaster relief', with 'maximum hourly rainfall as an instrumental variable', outcome 'governing parties' vote share', disaster effect unclear.
+R0322;Y;?;N;E;T3;none;Dissertation on climate risk for 'those living in hurricane prone regions', 'incumbent residents' are not electoral incumbents, no vote outcome.
+R0323;Y;N;N;E;T2;none;'selective attribution during the COVID-19 pandemic', pandemics are ineligible and outcome is blame attribution.
+R0324;N;Y;N;E;T1;none;'empirical observations from selected disaster affected villages' after 'cyclones like Amphan and Yaas', qualitative governance analysis.
+R0325;Y;N;N;E;T2;none;'Election Algorithm' is an optimisation method for 'hydrological drought prediction', no election studied.
+R0326;Y;?;N;E;T3;none;Effect of 'foreign natural disaster events' on donations, outcome is 'political donations' not incumbent electoral support.
+R0327;N;?;?;E;T1;none;No abstract, title 'Areas tO Watch What's coming up in 2024' indicates a forward-looking commentary piece.
+R0328;Y;N;N;E;T2;none;NLP analysis of 'government plans of ten candidates', natural disasters only listed as policy challenges.
+R0329;Y;N;N;E;T2;none;Measures 'urban regimes' via municipal spending, no specific disaster event and no incumbent vote outcome.
+R0330;Y;N;N;E;T2;none;Panel survey of 'blame attribution related to the COVID-19 pandemic', pandemic is ineligible.
+R0331;N;N;N;E;T1;none;Proposes 'a new approach called Blind Vote', a blockchain voting protocol, not an empirical study of elections.
+R0332;N;N;N;E;T1;none;Describes a 'Blockchain Enabled' e-voting system design, 'disaster' is used figuratively.
+R0333;?;Y;N;E;T3;none;Links 'forest fires' to the 2019 crisis via disinformation analysis, outcome is 'Morales' popularity' and resignation, not vote share.
+R0334;N;N;N;E;T1;none;'grounded analysis of ethnographic data' from Yemen and Libya, humanitarian disasters are war-related.
+R0335;N;?;?;E;T1;none;Book discussing 'how disaster events have historically affected human reasoning', conceptual rather than quantitative.
+R0336;N;?;N;E;T1;none;Special issue 'introduction' on climate change in Africa, not an empirical study.
+R0337;Y;N;N;E;T2;none;'online survey experiment' on 'information about COVID-19 infection status', pandemic is ineligible, outcome is attitudes.
+R0338;N;?;N;E;T1;none;'notes and observations from the field' on community media, preliminary qualitative insights.
+R0339;?;N;N;E;T2;none;'leader election mechanism' in a blockchain consensus algorithm, 'disaster preparedness ability' is technical, no natural hazard.
+R0340;Y;N;N;E;T2;none;'online survey experiments' on preparedness information 'in the context of public health and the COVID-19 pandemic'.
+R0341;N;N;N;E;T1;none;Book chapter by 'two climate professionals' discussing settler colonialism, conceptual and not quantitative.
+R0342;N;N;N;E;T1;none;Journalistic 'exposé of the far right', not a quantitative study, no natural hazard.
+R0343;Y;N;N;E;T2;none;'impact of the COVID-19 pandemic on voter behavior', pandemic is ineligible and outcome is convenience voting.
+R0344;Y;N;N;E;T2;none;'Botcheck' bot detection applied to 'the 2021 Chilean Presidential elections', no natural hazard.
+R0345;?;?;?;U;;none;No abstract, title 'Disasters and Divisions' mentions disasters, outcome appears to be 'Policymaker Responses' but cannot confirm.
+R0346;?;Y;?;U;;none;No abstract, title mentions 'tropical cyclones, political opinions', electoral outcomes cannot be ruled out.
+R0347;Y;Y;Y;I;;none;'wildfires in the election year', 'Green party's vote share' as governing party and 'incumbent Social Democratic party appears to have been electorally punished'.
+R0348;Y;Y;Y;I;;none;Japanese governor elections, 'days between an election and most recent disaster' affected 'the vote share of the incumbent/successor'.
+R0349;N;N;N;E;T1;none;Policy essay on China and Taiwan, 'weather the storm' is metaphorical.
+R0350;Y;N;N;E;T2;none;Studies 'partisan bias in the allocation of drought aid relief', response-only, outcome is aid allocation.
+R0351;N;N;N;E;T1;none;E-voting system design where 'flood their services' refers to DDOS attacks, not an empirical study.
+R0352;Y;?;?;U;;none;No abstract, title 'Extreme Weather Events and Electoral Outcomes' with 'difference-in-differences', hazard type and incumbent outcome unclear.
+R0353;N;N;N;E;T1;none;Outlines 'prospective design and deployment of an Early Warning System for Floods', no election studied.
+R0354;N;?;N;E;T1;none;Legal chapter arguing 'States should adopt election emergency laws', not empirical.
+R0355;?;N;N;E;T2;none;'Flooding' is a sensor network message method with 'cluster head (CH) election', no natural hazard.
+R0356;N;?;?;E;T1;none;Book explaining why Erdogan 'was again reelected' despite a 'deadly earthquake', a qualitative political narrative.
+R0357;Y;Y;Y;I;;none;Chapter 3 assesses 'whether voters punish incumbent mayors' after fires and finds 'upwind fires significantly decrease incumbents' vote shares'.
+R0358;?;?;?;U;;none;No abstract, title 'Exogenous shocks and electoral outcomes' mentions elections, shocks may include natural disasters.
+R0359;Y;Y;N;E;T3;none;Links 'FEMA-declared disasters' to survey data, outcome is 'climate change beliefs', not vote for the incumbent.
+R0360;N;N;N;E;T1;none;'we systematically review existing fake news detection', a literature review unrelated to natural hazards.
+R0361;Y;N;N;E;T2;none;Fake news classifier, 'spreads like wildfire' is metaphorical, no natural hazard or election effect.
+R0362;N;N;N;E;T1;none;1901 book review of 'AFRICA FOR BOYS', 'election' and 'flood' are incidental words.
+R0363;N;N;N;E;T1;none;Descriptive chapter that 'examines selected past instances in which the government has aided troubled industries'.
+R0364;Y;N;N;E;T2;none;Survey on 'pandemic fatigue' and youth participation, pandemic ineligible and outcome is political participation.
+R0365;N;?;N;E;T1;none;'interviews conducted with 56 energy actors' about Puerto Rico's energy transition, qualitative.
+R0366;N;N;N;E;T1;none;Commentary on Macron, 'storming the sleepy bastions' is metaphorical, no data analysis.
+R0367;?;N;N;E;T2;none;'Flood-based communication protocols' with 'leader-election process', a networking study, no natural hazard.
+R0368;N;?;?;E;T1;none;Adopts 'Hirschman's exit, voice, and loyalty framework' to explain Erdoğan's win, conceptual not quantitative.
+R0369;N;N;N;E;T1;none;Qualitative account of Greece's 2015 'political earthquake', a metaphorical use.
+R0370;Y;N;N;E;T2;none;Forage grass breeding in 'flood-prone regions', 'election of the parental combinations' is not voting.
+R0371;Y;N;N;E;T2;none;Studies 'National Hockey League outcomes and short-term fertility spikes', no natural hazard or election.
+R0372;Y;N;Y;E;T2;none;'voters' reactions to the early spread of COVID-19', epidemics are ineligible hazards.
+R0373;Y;Y;Y;I;;none;'comparing county-level voting results with precipitation records', Carter support versus 'incumbent President Gerald Ford' linked to 'unusually severe drought'.
+R0374;N;N;N;E;T1;none;'this review article focuses on' white supremacist activism, not empirical and no natural hazard.
+R0375;Y;N;N;E;T2;none;'we simulate a crisis' in an experiment, outcome is 'gender stereotypes', no real natural hazard.
+R0376;N;?;N;E;T1;none;News piece on helping people after 'devastating floods in the South of Brazil', not an empirical study.
+R0377;N;N;N;E;T1;none;Book on legal ways of 'overturning election results', not quantitative, no natural hazard.
+R0378;N;N;N;E;T1;none;'The proceedings contain 75 papers', a conference summary, not an empirical study.
+R0379;N;N;N;E;T1;none;Insurtech market study of 'AI applied on satellite data', 'Incumbent' refers to insurers, no data estimates.
+R0380;N;N;N;E;T1;none;Conceptual article on 'institutionalized mistrust' and impeachment, Capitol 'storming' is not a natural hazard.
+R0381;Y;N;N;E;T2;none;Studies 'the effect of election day weather on voter turnout', which is ineligible.
+R0382;Y;N;N;E;T2;none;Statistical analysis of voter suppression bills, 'opened the flood gates' is metaphorical.
+R0383;N;N;N;E;T1;none;Book introduction on the Capitol riot and democracy, conceptual, no natural hazard.
+R0384;N;N;N;E;T1;none;Categorizes 'the storming of the U.S. Capitol Building' as a coup attempt, not quantitative.
+R0385;N;N;N;E;T1;none;'qualitative approach' with 'in-depth interviews' on 'COVID-19 pandemic preparedness and response'.
+R0386;N;N;N;E;T1;none;'Short Communication' on river management philosophy, 'incumbent upon us' is not electoral.
+R0387;N;N;N;E;T1;none;Assessment of the European Green Deal, 'political earthquake' is metaphorical.
+R0388;Y;N;N;E;T2;none;Machine learning on news 'leading up to the 2016 U.S. election', no natural hazard studied.
+R0389;N;N;N;E;T1;none;'NS-2 simulator trials' for underwater routing, 'Directional Flooding' is a protocol name.
+R0390;Y;N;Y;E;T2;none;Treatment is 'information about the state and implications of democracy and media freedom', not a natural hazard.
+R0391;Y;Y;N;E;T3;none;Effect of 'droughts' on 'private bank inceptions', 'incumbent banks' are not electoral incumbents.
+R0392;N;N;N;E;T1;none;'present essay' tracking Russian information warfare, 'flood of research' is metaphorical.
+R0393;Y;Y;N;E;T3;none;'experiencing a flood significantly increased the level of political participation', outcome is turnout only.
+R0394;N;N;N;E;T1;none;Legal essay on antitrust standing, 'like wildfire' is metaphorical.
+R0395;N;N;N;E;T1;none;'This review summarizes recent work' on nanotechnology in agriculture, unrelated to elections.
+R0396;Y;Y;N;E;T3;none;Effects of 'a severe flood' on 'Green Party voting', an outcome for a non-incumbent party only.
+R0397;?;?;?;U;;none;No abstract, title 'Natural Hazards and Local Public Policies' mentions hazards, electoral outcomes cannot be judged.
+R0398;Y;Y;Y;I;;none;'occurrence of a natural disaster significantly decreases the chances of re-election of incumbent mayors'.
+R0399;?;N;N;E;T2;none;'election of an AGgregator Node' in wireless sensor networks, no natural hazard or voting.
+R0400;N;?;N;E;T1;none;Year-in-review of Nepal covering 'climate change, disaster, and health', descriptive not quantitative.

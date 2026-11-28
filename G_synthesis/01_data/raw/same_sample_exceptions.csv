@@ -1,0 +1,5 @@
+study,estno,sample,why_separate
+R0943,1,West,"West German municipalities only (Table 2 col. 1, p. 8); disjoint from the East sample"
+R0943,2,East,"East German municipalities only (Table 2 col. 2, p. 8); disjoint from the West sample"
+R0533,1,Democratic governor,"Counties with a Democratic incumbent governor (Table D.4 col. II); disjoint from col. III"
+R0533,2,Republican governor,"Counties with a Republican incumbent governor (Table D.4 col. III); disjoint from col. II"

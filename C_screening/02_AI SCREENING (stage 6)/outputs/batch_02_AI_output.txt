@@ -1,0 +1,40 @@
+ID;Q1;Q2;Q3;DECISION;CODE;TAG;REASON
+R0101;N;N;N;E;T1;none;Collaborative essay that 'reflects on' academic life 'through personal narrative', with 'political storm' used metaphorically.
+R0102;N;N;N;E;T1;none;Engineering optimization 'to optimize fractional-order proportional integral derivative (PID) controller' for microgrids, 'election campaign strategy' is an algorithm term.
+R0103;Y;?;N;E;T3;none;Studies Hurricane Matthew and 'the outcome of peace referendums', a referendum rather than an incumbent election, hurricane struck 'during the referendum'.
+R0104;N;Y;?;E;T1;none;Qualitative study 'Based on 25 in-depth interviews' on 'survivors' perceptions' after the 6 February 2023 earthquakes.
+R0105;Y;Y;N;E;T3;none;Survey outcome is 'appraisals of government performance' on 'disaster management, preparedness, and blame attribution', not vote.
+R0106;Y;Y;N;E;T3;none;Outcome is 'environmental messaging' in '88,211 tweets from U.S. Congress members', not electoral support.
+R0107;N;?;N;E;T1;none;'case study approach, specifically through in-depth interviews with 10 informants' on brokers using 'tidal flooding' as narratives.
+R0108;?;?;?;U;;none;Chapter 'critically reviews' LDF hegemony, links welfare 'during crises including the two great floods of 2018 and 2019' to 'performance legitimacy' in elections.
+R0109;N;N;N;E;T1;none;'using thematic analysis method' on Erdoğan's speeches, earthquakes only 'instrumentalized' in campaign rhetoric.
+R0110;N;N;N;E;T1;none;Descriptive chapter on 'adequate isolation measures within emergency departments' after disasters, no election.
+R0111;N;N;N;E;T1;none;Theoretical legal 'Article considers' prediction incentives of officials and judges, no data or real disaster.
+R0112;Y;N;N;E;T2;none;Experiment where participants 'read about a fictional community facing a threat of flood' and 'rated their support for a disaster policy'.
+R0113;N;N;N;E;T1;none;Network security method tested through 'Simulations', 'HELLO flooding' is a cyberattack, not a natural hazard.
+R0114;N;N;?;E;T1;none;'using qualitative methods, and data collection was carried out through in-depth interviews' in a 'disaster-prone' Jakarta kampong.
+R0115;N;?;N;E;T1;none;Conceptual paper that 'argues that these crises' including 'the recent major earthquakes' indicate state transformation in Turkey.
+R0116;Y;N;N;E;T2;none;Granger causality on 'real tax revenues and non-interest expenditures', 'post-earthquake consolidation' is fiscal context, not an electoral effect.
+R0117;Y;Y;Y;I;;none;'exposure to larger wildfires is associated with greater support for the incumbent' using 'polling places covering three municipal electoral cycles'.
+R0118;N;N;N;E;T1;none;'This viewpoint argues' about the auto industry, 'Same storm' is a metaphor for a business shock.
+R0119;?;N;N;E;T2;none;Abstract missing and title 'Science & Economic Geography' mentions no disaster or election.
+R0120;N;N;N;E;T1;none;Advocacy 'Black Paper' that 'provides concrete solutions' on threats including 'Extreme Weather', no data analysis or election outcome.
+R0121;Y;Y;Y;I;;none;'the intensity of the shock positively influenced support for the incumbent national government' after the L'Aquila earthquake, using 'European election results'.
+R0122;Y;N;N;E;T2;none;Studies 'earthquakes induced by gas drilling in the Netherlands' and 'Green Party vote share'.
+R0123;Y;Y;Y;I;;none;'quantitative analysis' of the February 2023 earthquakes and 'the presidential election held three months later', finding 'electoral rewards' for Erdoğan.
+R0124;?;Y;?;U;;none;Abstract missing, title 'How Earthquakes Shape sLocal Political Representation' mentions earthquakes and political selection.
+R0125;N;?;N;E;T1;none;'semi-structured interviews' (N = 38) on collaborative governance, residents 'cooperate during crises such as flooding'.
+R0126;N;N;?;E;T1;none;Descriptive country review of 'Sri Lanka in 2024 and 2025', 'Cyclone Ditwah struck, in November 2025' after the elections.
+R0127;Y;Y;N;E;T3;none;Outcome is whether 'sudden destructive weather events spark anti-government protests', tested with 'self-compiled protest data'.
+R0128;?;N;N;E;T2;none;Book on populist attitudes in Canada, 'gathering storm' is a metaphor, no natural hazard.
+R0129;Y;Y;?;U;;none;'hurricane nearly hit areas' reduce 'Democrats' vote share' in House and Senate races, incumbency of the party not stated.
+R0130;Y;Y;Y;I;;none;'how drought severity affects municipal incumbent vote share in the Province of Buenos Aires' over '11 elections'.
+R0131;Y;Y;N;E;T3;none;Outcome is 'impact of the February 6, 2023 earthquakes on public finance', tax collection and expenditures, not votes.
+R0132;?;N;N;E;T2;none;Chapter on The Left Party's 2025 return, 'perfect storms' is metaphorical, no natural hazard.
+R0133;Y;N;N;E;T2;none;'survey experiment' on 'blame-attributing crisis frames', earthquake is a hypothetical frame, outcome 'public attitudes toward the government'.
+R0134;N;N;N;E;T1;none;Qualitative argument on 'personalist rule' using 'The government's response to the 6 February 2023 twin earthquakes' as a case.
+R0135;N;?;?;E;T1;review;'This article synthesizes emerging research' including 'the political effects of climate exposure'.
+R0136;Y;N;?;E;T2;none;Survey measures 'preferences for disaster prevention and postdisaster relief', no real disaster event studied.
+R0137;Y;N;N;E;T2;none;Studies FEMA response 'measured by response time and allocation of resources', a government response outcome only.
+R0138;N;N;?;E;T1;none;Historical chapter on the 1876-77 election, 'the storm never broke' is metaphorical.
+R0139;Y;Y;Y;I;;none;'mayoral elections observations (1989–2021)

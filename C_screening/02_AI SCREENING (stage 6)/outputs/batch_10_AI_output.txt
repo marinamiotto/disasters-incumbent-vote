@@ -1,0 +1,101 @@
+ID;Q1;Q2;Q3;DECISION;CODE;TAG;REASON
+R0901;Y;N;N;E;T2;none;Survey of 'perceptions of the importance of different levels of government' in 'responding to the COVID-19 pandemic', a pandemic, not an eligible hazard.
+R0902;N;N;N;E;T1;none;Descriptive account: 'the Center for Community Engagement began developing service-learning projects that were designed to be done remotely'.
+R0903;N;N;N;E;T1;none;Qualitative study 'based on 36 in-depth interviews with the staff of different types of India-based development organizations'.
+R0904;N;N;N;E;T1;none;Theoretical work 'with the method of literature review' on populism, the 'storm' in the title is metaphorical.
+R0905;Y;N;N;E;T2;none;'Shelter in a Storm' is metaphorical, the study covers 'committee assignments, campaign contributions, and election results from 1985 to 2012'.
+R0906;N;N;N;E;T1;none;Historical narrative of 'The political storm which broke out in November 1968', no data analysis.
+R0907;N;?;N;E;T1;none;'This review of the Japanese sociological literature on information and communication technologies' is not an empirical study.
+R0908;?;N;N;E;T2;none;Chapter on austerity and populism, 'navigating the covid-19 storm' is a metaphor and a pandemic, not an eligible hazard.
+R0909;N;N;N;E;T1;none;'the author mostly relied on an analysis based on secondary resources' about media framing of nuclear phase-out.
+R0910;N;N;N;E;T1;none;Theoretical model: 'We introduce an asymmetric noisy voter model to study... two species competing for space'.
+R0911;N;N;?;E;T1;none;'uses the public choice perspective to examine the squatter housing transformations', with earthquake risk only as discourse.
+R0912;Y;N;N;E;T2;none;'Using multinomial logistic regression, we investigate domestic and foreign location patterns of firms', no natural hazard.
+R0913;Y;N;N;E;T2;none;'online survey experiment' on 'partisan differences in support for Puerto Rican migration', disasters are context, not the studied effect.
+R0914;N;N;N;E;T1;none;'This article details a resident's perspective on redeployment of surgical residents to the COVID-19 frontline'.
+R0915;N;N;N;E;T1;none;'This paper reviews how this three-way interaction evolved', where 'perfect storm' is metaphorical.
+R0916;N;N;N;E;T1;none;Discourse analysis of 'conceptual frameworks' in Podemos' speeches, 'by storm' is metaphorical.
+R0917;?;?;?;U;;none;No abstract, the title 'The 2020 trials and tribulations' does not show whether any criterion applies.
+R0918;N;N;N;E;T1;none;Commentary arguing 'this COVID-19 global pandemic appears to represent a deliberate act of Bioterrorism'.
+R0919;?;N;N;E;T2;none;Studies 'co-optation of dissent' in 'political public art' between Russian presidential elections, no natural hazard.
+R0920;?;Y;Y;U;;none;'evaluates the 1927 Great Mississippi Flood and its impact on both the 1928 and 1932 presidential elections' using 'a historical lens'.
+R0921;?;?;?;U;;none;No abstract, title 'The Effect of A Natural Catastrophe on Election's Outcomes' mentions a disaster and an election.
+R0922;?;?;?;U;;none;No abstract, title 'The Effect of Natural Disasters on Minority Voter Turnout' mentions disasters.
+R0923;Y;?;N;E;T3;none;Outcome is that Hispanics in 'areas with large Okie migrations' are more likely 'to vote and identify as Republicans', not incumbent support.
+R0924;N;N;N;E;T1;none;Narrative: 'Farhana Yamin... recounts why and how the High Ambition Coalition (HAC) was formed'.
+R0925;Y;Y;N;E;T3;none;Outcome is turnout only: 'voter turnout was 2.9... percentage points lower in precincts in which the polling place was relocated due to earthquake damage'.
+R0926;N;N;N;E;T1;none;'This lively and provocative look at the tension between economics and politics' is commentary.
+R0927;N;N;N;E;T1;none;Historiographical study to 'define the role of the military element' in support for Nazism.
+R0928;N;N;N;E;T1;none;Descriptive profile of 'Oath Keepers (OK)... a prominent organization within the militia/patriot movement'.
+R0929;N;?;N;E;T1;none;Qualitative policy account: 'We show how Abenergynomics shaped Japanese policy toward nuclear power'.
+R0930;N;N;N;E;T1;none;'This chapter tells the story of the ebb and flow of party support—as revealed by the polls'.
+R0931;N;N;?;E;T1;none;Descriptive report of 2021 Cyprus elections, 'Electoral Earthquake' is metaphorical.
+R0932;N;N;N;E;T1;none;'This chapter reviews the key milestones and communication events' of the US COVID-19 response.
+R0933;Y;N;N;E;T2;none;Pandemic study: 'the early pandemic boosted presidential approval and intentions to vote for the incumbent president'.
+R0934;N;N;N;E;T1;none;'A descriptive and analytical approach is followed in the paper' on COVID-19 politics in India.
+R0935;Y;N;N;E;T2;none;'I study the allocation of drought relief', response only, other outcome is 'voting for the British National Party'.
+R0936;Y;Y;Y;I;;none;'the probability of winning the election increases for the ruling party after cyclone Fani' in the 2019 parliamentary election.
+R0937;N;N;N;E;T1;none;Theoretical essay on how 'science fiction... might open legal discourse to hitherto unseen... perspectives'.
+R0938;N;N;N;E;T1;none;Engineering simulation, 'We simulated our scheme in an urban environment', 'broadcast storm' is a network term.
+R0939;Y;N;N;E;T2;none;'a survey that targeted all RBP sworn officers' to identify training needs, no natural hazard.
+R0940;N;N;N;E;T1;none;'The author analyses reasons leading... to the growth of authoritarian sentiments', a non-empirical analysis.
+R0941;N;N;N;E;T1;none;Commentary on 'attacks on the ACA' ahead of the 2020 election.
+R0942;N;N;N;E;T1;none;'This chapter identifies some particular features of the Venezuelan case', descriptive.
+R0943;Y;Y;Y;I;;none;'a 2.2%... increase in the vote share for the incumbent party in the flooded municipalities' after 'a flood in 2013'.
+R0944;Y;Y;Y;I;;version;Same study as R0943: 'increase in the vote share for the incumbent party in the flooded municipalities'.
+R0945;N;?;N;E;T1;none;'critical discourse analysis of specialist rural radio coverage' of the Murray-Darling issue.
+R0946;N;N;N;E;T1;none;Commentary: 'this presentation explores some of the lessons we have learned' from the COVID-19 pandemic.
+R0947;Y;N;?;E;T2;none;Hazard is induced: 'earthquakes caused by oil and gas production', not an eligible natural hazard.
+R0948;N;N;N;E;T1;none;Qualitative study 'Based on 20 semistructured interviews with students from 12 high schools'.
+R0949;?;Y;?;U;;none;'The cyclone's occurrence just three weeks prior to the first general elections in Pakistan', method and electoral outcome unclear.
+R0950;N;?;N;E;T1;none;Historical analysis of 'the urban growth of Nouakchott... between 1960 and 2016' and slavery.
+R0951;Y;N;N;E;T2;none;Survey of Republicans on 'intentions to engage in activism or radicalism', no natural hazard.
+R0952;?;N;N;E;T2;none;Analysis of 'posts on Stormfront.org' framing elections, no natural hazard.
+R0953;N;N;N;E;T1;none;Conference record: 'The proceedings contain 38 papers'.
+R0954;N;N;N;E;T1;none;Conference record: 'The proceedings contain 132 papers'.
+R0955;N;N;N;E;T1;none;Introduction to a symposium: 'The research presented here highlights the field of Election Science and Administration'.
+R0956;?;N;N;E;T2;none;Cultivar description: ''Zhongpan 13' is an early-mid ripening flat peach', no natural hazard or election.
+R0957;N;N;N;E;T1;none;Theoretical design: 'we extend these ideas to construct a general-purpose, decentralized oracle'.
+R0958;N;N;N;E;T1;none;Conceptual essay on 'adaptive governance' and 'turbulent governance', 'perfect storm' is metaphorical.
+R0959;Y;N;N;E;T2;none;'electoral earthquakes' is metaphorical, the study analyses 'support for the movement of Mayors and Independents (STAN)'.
+R0960;N;N;N;E;T1;none;Algorithm study, 'The simulation results show' improvements for 'the IoT after the coal mine disaster'.
+R0961;N;N;N;E;T1;none;Wireless sensor network algorithm, 'Simulation results show the performance of the proposed strategy'.
+R0962;N;N;N;E;T1;none;'The simulation and their comparative analysis of the protocols' for wireless sensor networks.
+R0963;Y;?;Y;U;;none;'the reward-based instrument increased the share of votes to the incumbent governor' in the policy response to the '2014–15 drought'.
+R0964;?;N;?;E;T2;none;'proved to be a disaster' is metaphorical, the study covers fraud in Afghanistan's 2018 elections.
+R0965;Y;N;N;E;T2;none;'questionnaire surveys of water treatment facilities and waste treatment facilities', no natural hazard.
+R0966;Y;?;N;E;T3;none;Outcome is 'American public concern for climate change' and approval of Trump, not vote.
+R0967;Y;?;N;E;T3;none;Outcome is giving: 'foreign natural disasters, which are positive shocks to charitable giving, crowd out political giving'.
+R0968;Y;N;N;E;T2;none;'flooding them with high levels of data traffic' refers to cyberattacks, not a natural hazard.
+R0969;N;N;N;E;T1;none;Argument book: 'This book argues that the United States now has... a genuine two-party system'.
+R0970;Y;Y;Y;I;;none;'an accidental fire up to 9 months ahead of a municipal election increases the incumbent party's vote share by up to 8 percentage points'.
+R0971;?;N;N;E;T2;none;'managed flooding protocol' is a Bluetooth mesh networking term.
+R0972;?;?;?;U;;none;No abstract, title 'voter decision making under risk' refers to voting.
+R0973;Y;N;?;E;T2;none;'we utilise twitter data to analyse the 2019 Indian general election', no natural hazard studied.
+R0974;?;Y;?;U;;none;No abstract, title 'The political consequences of Nepal's 2015 earthquake' mentions a disaster.
+R0975;Y;N;N;E;T2;none;Response only: recipients of 'a post-disaster cash transfer are up to 20 per cent more likely to be very satisfied with the government'.
+R0976;Y;Y;N;E;T3;none;Outcome is referendums: 'increase support by 0.7 percentage points for ballot initiatives which expand government spending'.
+R0977;N;N;N;E;T1;none;Blockchain mechanism, 'The simulation results demonstrate the CTM, which is feasible and effective'.
+R0978;Y;N;N;E;T2;none;'topic modeling of 21,919 articles' from right-wing media, no natural hazard.
+R0979;?;N;N;E;T2;none;'coordinator controller election algorithm' for SDN networks, no natural hazard.
+R0980;Y;N;N;E;T2;none;'This election caused a political earthquake' is metaphorical, data article on an online election poll.
+R0981;?;N;N;E;T2;none;Land cover model, 'large dams that could flood up to 10 million hectares' is not a natural hazard.
+R0982;Y;N;N;E;T2;none;Epidemic: 'impact of the 2014 West African Ebola outbreak on political participation'.
+R0983;Y;Y;N;E;T3;none;Outcome is monetary policy: 'whether the economic consequences of earthquakes affect the policy interest rate'.
+R0984;Y;N;N;E;T2;none;'Emulsion created by EOR chemical flooding', an oil engineering topic.
+R0985;N;N;N;E;T1;none;Historical study of the Benedictine Congregation and its 'new Constitution', no data analysis.
+R0986;Y;Y;Y;I;;none;'negative impact of the size of the burnt area on the votes received by Alejandro Guillier', 'the incumbent candidate'.
+R0987;N;?;N;E;T1;none;Policy analysis, 'a case study for Mt. Parnassos recording how regional development has been promoted'.
+R0988;Y;N;N;E;T2;none;'logit regression' on residents' use of school facilities, no natural hazard event.
+R0989;Y;N;N;E;T2;version;Same study as R0988: 'logit regression' on use of school facilities, no natural hazard event.
+R0990;Y;N;N;E;T2;none;'Electoral earthquakes' is metaphorical, the study covers 'public opinion survey' on anti-partyism.
+R0991;Y;Y;Y;I;;none;Typhoon strength and dayoffs: 'a correct dayoff... can significantly increase the incumbent's vote share'.
+R0992;Y;N;N;E;T2;none;Response only: 'whether the public spending provided in response to a natural disaster is affected by upcoming elections'.
+R0993;N;N;N;E;T1;none;Overview chapter, 'electoral earthquakes or realignments did occur' is metaphorical.
+R0994;Y;N;N;E;T2;none;Technological event: 'the July 2012 blackout in India' and 'confidence in politicians'.
+R0995;N;N;N;E;T1;none;Review: 'This review discusses prevalence rates of electronic (e-)cigarette use among youth'.
+R0996;N;N;N;E;T1;none;Teaching case: 'The case describes the fall of Eskom'.
+R0997;?;?;?;U;;none;No abstract, title 'Essays on the political economy of urbanization and climate change' does not settle any criterion.
+R0998;Y;?;N;E;T3;none;Outcome is wildfire: 'comparing wildfire outcomes in local election years against non-election years'.
+R0999;Y;N;N;E;T2;none;'core flood experiments' for a scale inhibitor, no natural hazard.
+R1000;N;N;N;E;T1;none;'Through a qualitative method, this article assesses how social media influenced the landscape of 14th GE'.

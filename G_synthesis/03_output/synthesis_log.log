@@ -1,0 +1,2452 @@
+------------------------------------------------------------------------------------------------------------------------
+      name:  <unnamed>
+       log:  <G_synthesis>/03_output/synthesis_log.log
+  log type:  text
+ opened on:  27 Nov 2026, 21:34:59
+
+. 
+. display as text "Synthesis run started: `c(current_date)' `c(current_time)'"
+Synthesis run started: 27 Nov 2026 21:34:59
+
+. display as text "Stata version: `c(stata_version)'"
+Stata version: 19.5
+
+. 
+. do "$code/01_build_analysis_data.do"
+
+. * =============================================================================
+. * 01_build_analysis_data.do
+. * Builds the analysis datasets from the frozen final dataset (stage 9 output),
+. * the risk-of-bias ratings (stage 10) and the overlap groups.
+. * Called by 00_master.do (globals $data, $out).
+. * =============================================================================
+. 
+. * -----------------------------------------------------------------------------
+. * 1. Final dataset: sheet "Extraction", read by column letter
+. *    (row 1 = headers; values of the formula columns are read as computed)
+. * -----------------------------------------------------------------------------
+. import excel using "$data/raw/FINAL_DATASET_resolved.xlsx", ///
+>     sheet("Extraction") cellrange(A2) allstring clear
+(55 vars, 999 obs)
+
+. 
+. rename (A B D E G H K L M N O P Q R S T Y AA AC AM AN AO AP AQ AT AY AZ BA BC) ///
+>        (study estno_s authors year_s pubtype peer_s country gov_level        ///
+>         elec_level elec_date use hazard_family hazard_type event_date        ///
+>         months_raw exposure method units_s postctrl_s direction significance ///
+>         tab_no tab_col page extractor es_s se_s goes_to human_s)
+
+. 
+. keep study estno_s authors year_s pubtype peer_s country gov_level elec_level ///
+>      elec_date use hazard_family hazard_type event_date months_raw exposure  ///
+>      method units_s postctrl_s direction significance tab_no tab_col page    ///
+>      extractor es_s se_s goes_to human_s
+
+. 
+. foreach v of varlist _all {
+  2.     replace `v' = strtrim(`v')
+  3. }
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+
+. drop if study == ""
+(903 observations deleted)
+
+. 
+. * numeric versions (real() returns double; an empty cell becomes missing)
+. gen int    estno          = real(estno_s)
+
+. gen int    year           = real(year_s)
+
+. gen byte   peer           = real(peer_s)
+
+. gen double units          = real(units_s)
+(54 missing values generated)
+
+. gen byte   postctrl       = real(postctrl_s)
+
+. gen double es             = real(es_s)
+(33 missing values generated)
+
+. gen double se             = real(se_s)
+(36 missing values generated)
+
+. gen byte   human_reviewed = real(human_s)
+
+. drop estno_s year_s peer_s units_s postctrl_s es_s se_s human_s
+
+. 
+. label var es "Effect on incumbent vote share (pp)"
+
+. label var se "Standard error (pp)"
+
+. 
+. * -----------------------------------------------------------------------------
+. * 2. Checks against the frozen dataset (stop if the file was changed)
+. * -----------------------------------------------------------------------------
+. assert _N == 96
+
+. isid study estno
+
+. assert inlist(use, "Y", "N")
+
+. assert inlist(goes_to, "meta-analysis", "SWiM")
+
+. assert human_reviewed == 1
+
+. count if use == "Y" & goes_to == "meta-analysis"
+  47
+
+. assert r(N) == 47
+
+. count if use == "Y" & goes_to == "SWiM"
+  30
+
+. assert r(N) == 30
+
+. assert !missing(es, se) & se > 0 if use == "Y" & goes_to == "meta-analysis"
+
+. assert inlist(gov_level, "local", "regional", "national")
+
+. assert inlist(peer, 0, 1)
+
+. 
+. * -----------------------------------------------------------------------------
+. * 3. Coded variables
+. * -----------------------------------------------------------------------------
+. * hazard family, in the EM-DAT order (forest plot is ordered by it)
+. gen byte hazfam = .
+(96 missing values generated)
+
+. replace hazfam = 1 if hazard_family == "geophysical"
+(13 real changes made)
+
+. replace hazfam = 2 if hazard_family == "meteorological"
+(26 real changes made)
+
+. replace hazfam = 3 if hazard_family == "hydrological"
+(22 real changes made)
+
+. replace hazfam = 4 if hazard_family == "climatological"
+(23 real changes made)
+
+. replace hazfam = 5 if hazard_family == "several"
+(12 real changes made)
+
+. assert !missing(hazfam)
+
+. label define hazfam 1 "Geophysical" 2 "Meteorological" 3 "Hydrological" ///
+>                     4 "Climatological" 5 "Several hazards"
+
+. label values hazfam hazfam
+
+. label var hazfam "Hazard family"
+
+. 
+. * level of the incumbent office (exploratory subgroups)
+. gen byte gov = .
+(96 missing values generated)
+
+. replace gov = 1 if gov_level == "local"
+(14 real changes made)
+
+. replace gov = 2 if gov_level == "regional"
+(28 real changes made)
+
+. replace gov = 3 if gov_level == "national"
+(54 real changes made)
+
+. label define gov 1 "Local" 2 "Regional" 3 "National"
+
+. label values gov gov
+
+. label var gov "Incumbent office level"
+
+. 
+. * months from event to election (pre-specified moderator).
+. * Reported as one number, or as a range for panels of many events
+. * ("0-6", "1 to 3"): a range is coded at its midpoint. Not reported:
+. * the estimate is left out of the timing analysis only (protocol).
+. gen str40 m_s = subinstr(months_raw, " to ", "-", .)
+(16 missing values generated)
+
+. gen double months = real(m_s)
+(60 missing values generated)
+
+. gen double m_lo = real(substr(m_s, 1, strpos(m_s, "-") - 1)) if strpos(m_s, "-") > 0
+(52 missing values generated)
+
+. gen double m_hi = real(substr(m_s, strpos(m_s, "-") + 1, .))  if strpos(m_s, "-") > 0
+(52 missing values generated)
+
+. gen byte months_range = !missing(m_lo, m_hi)
+
+. replace months = (m_lo + m_hi) / 2 if months_range
+(44 real changes made)
+
+. assert !missing(months) if m_s != ""
+
+. label var months "Months from event to election (midpoint if a range)"
+
+. 
+. * within 12 months (descriptive comparison if fewer than 10 studies);
+. * a range counts only if it lies entirely on one side of 12 months
+. gen byte within12 = .
+(96 missing values generated)
+
+. replace within12 = 1 if !months_range & months <= 12
+(27 real changes made)
+
+. replace within12 = 0 if !months_range & months > 12 & !missing(months)
+(9 real changes made)
+
+. replace within12 = 1 if months_range & m_hi <= 12
+(36 real changes made)
+
+. replace within12 = 0 if months_range & m_lo > 12
+(0 real changes made)
+
+. label define within12 0 "More than 12 months" 1 "Within 12 months"
+
+. label values within12 within12
+
+. drop m_s m_lo m_hi
+
+. 
+. * study label for plots: first author (et al.), year, study ID, estimate no.
+. gen str80 author1 = authors
+
+. replace author1 = substr(authors, 1, strpos(authors, ",") - 1) if strpos(authors, ",") > 0
+(96 real changes made)
+
+. replace author1 = author1 + " et al." if strpos(authors, ";") > 0
+(43 real changes made)
+
+. gen str120 studylab = author1 + " " + string(year) + " [" + study + "]"
+
+. replace studylab = author1 + " [" + study + "]" if missing(year)
+(0 real changes made)
+
+. 
+. * -----------------------------------------------------------------------------
+. * 4. Risk of bias (stage 10): overall ROBINS-E judgement per study
+. * -----------------------------------------------------------------------------
+. capture confirm file "$data/raw/robins_e_final.csv"
+
+. if _rc {
+.     display as error "robins_e_final.csv not found in 01_data/raw."
+.     display as error "The synthesis is run only after stage 10 is complete."
+.     exit 601
+. }
+
+. preserve
+
+.     import delimited using "$data/raw/robins_e_final.csv", varnames(1) ///
+>         stringcols(_all) clear
+(encoding automatically selected: ISO-8859-1)
+(12 vars, 58 obs)
+
+.     keep study rob_overall
+
+.     replace study = strtrim(study)
+(0 real changes made)
+
+.     replace rob_overall = strtrim(rob_overall)
+(0 real changes made)
+
+.     isid study
+
+.     tempfile rob
+
+.     save `rob'
+file /var/folders/4f/5rbfy6c95dv34rtn52r2tv380000gn/T//S_89871.000002 saved as .dta format
+
+. restore
+
+. merge m:1 study using `rob', assert(match) nogenerate
+
+    Result                      Number of obs
+    -----------------------------------------
+    Not matched                             0
+    Matched                                96  
+    -----------------------------------------
+
+. 
+. gen byte rob = .
+(96 missing values generated)
+
+. replace rob = 1 if rob_overall == "low"
+(2 real changes made)
+
+. replace rob = 2 if rob_overall == "some concerns"
+(55 real changes made)
+
+. replace rob = 3 if rob_overall == "high"
+(38 real changes made)
+
+. replace rob = 4 if rob_overall == "very high"
+(1 real change made)
+
+. assert !missing(rob)
+
+. label define rob 1 "Low" 2 "Some concerns" 3 "High" 4 "Very high"
+
+. label values rob rob
+
+. label var rob "Overall risk of bias (ROBINS-E)"
+
+. 
+. * -----------------------------------------------------------------------------
+. * 5. One estimate per independent sample, in both syntheses (protocol,
+. *    extractor rules and synthesis plan): when several studies analyse the
+. *    same disaster, the same election and overlapping units, or reanalyse
+. *    the same data, each synthesis keeps the study with the lowest overall
+. *    risk of bias, then the most units (skipped if a candidate does not
+. *    report its units), then the peer-reviewed one, then the longer span of
+. *    elections, then the more recent one. The rule is applied within the
+. *    meta-analysis and within the SWiM synthesis separately: groups A-D are
+. *    meta-analysis groups, E-K SWiM groups (overlap_groups.csv, agreed by the
+. *    group). A study of one synthesis that overlaps a study of the other is
+. *    kept in both and the pair is listed in the report.
+. * -----------------------------------------------------------------------------
+. gen byte in_meta = use == "Y" & goes_to == "meta-analysis"
+
+. gen byte in_swim = use == "Y" & goes_to == "SWiM"
+
+. 
+. preserve
+
+.     import delimited using "$data/raw/overlap_groups.csv", varnames(1) ///
+>         stringcols(_all) clear
+(encoding automatically selected: ISO-8859-1)
+(7 vars, 29 obs)
+
+.     keep overlap_group study estno units_study
+
+.     gen int estno_n = real(estno)
+
+.     drop estno
+
+.     rename estno_n estno
+
+.     gen double units_study_n = real(units_study)
+(12 missing values generated)
+
+.     drop units_study
+
+.     rename units_study_n units_study
+
+.     isid study estno
+
+.     tempfile ovl
+
+.     save `ovl'
+file /var/folders/4f/5rbfy6c95dv34rtn52r2tv380000gn/T//S_89871.000004 saved as .dta format
+
+. restore
+
+. merge 1:1 study estno using `ovl', keep(master match) assert(master match) nogenerate
+
+    Result                      Number of obs
+    -----------------------------------------
+    Not matched                            67
+        from master                        67  
+        from using                          0  
+
+    Matched                                29  
+    -----------------------------------------
+
+. assert use == "Y" if overlap_group != ""
+
+. * a group never mixes the two syntheses
+. bysort overlap_group: egen byte _mixsyn = sd(in_meta)
+
+. assert _mixsyn == 0 | missing(_mixsyn) if overlap_group != ""
+
+. drop _mixsyn
+
+. 
+. * span of elections covered (years), from the first and last year in elec_date
+. gen int _y1 = real(regexs(1)) if regexm(elec_date, "^([0-9][0-9][0-9][0-9])")
+
+. gen int _y2 = real(regexs(1)) if regexm(elec_date, "([0-9][0-9][0-9][0-9])[^0-9]*$")
+(61 missing values generated)
+
+. gen int elec_span = cond(missing(_y1, _y2), 0, _y2 - _y1)
+
+. drop _y1 _y2
+
+. 
+. * sort keys: lower risk of bias first; then more units, but only when every
+. * lowest-risk candidate of the group reports its units (otherwise the
+. * criterion is skipped); then peer-reviewed; then longer span; then more
+. * recent; then study id (never reached in practice)
+. bysort overlap_group: egen byte _robmin = min(rob)
+
+. gen byte _candmiss = overlap_group != "" & rob == _robmin & missing(units_study)
+
+. bysort overlap_group: egen byte _anymiss = max(_candmiss)
+
+. gen double key_units = cond(_anymiss == 1 | missing(units_study), 0, -units_study)
+
+. gen byte   key_peer  = -peer
+
+. gen int    key_span  = -elec_span
+
+. gen int    key_year  = -year
+
+. bysort overlap_group (rob key_units key_peer key_span key_year study): ///
+>     gen str10 overlap_winner = study[1] if overlap_group != ""
+(67 missing values generated)
+
+. drop _robmin _candmiss _anymiss
+
+. 
+. gen byte drop_overlap = overlap_group != "" & study != overlap_winner
+
+. gen str13 synthesis = cond(in_meta, "meta-analysis", cond(in_swim, "SWiM", ""))
+(19 missing values generated)
+
+. 
+. preserve
+
+.     keep if overlap_group != ""
+(67 observations deleted)
+
+.     keep overlap_group synthesis study estno studylab rob units_study peer ///
+>          elec_span year overlap_winner drop_overlap
+
+.     order overlap_group synthesis study estno studylab rob units_study peer ///
+>           elec_span year overlap_winner drop_overlap
+
+.     sort overlap_group study estno
+
+.     export delimited using "$out/overlap_decisions.csv", replace
+file <G_synthesis>/03_output/overlap_decisions.csv saved
+
+.     list, sepby(overlap_group) noobs abbreviate(14)
+
+  +----------------------------------------------------------------------------------------------------------------+
+  | overlap_group |     synthesis | study | estno |                         studylab |           rob | units_study |
+  |             A | meta-analysis | R1338 |     1 |             Rudolph 2018 [R1338] |          High |         402 |
+  |----------------------------------------------------------------------------------------------------------------|
+  |      peer       |      elec_span       |      year       |      overlap_winner       |      drop_overlap       |
+  |         0       |              0       |      2018       |               R1916       |                 1       |
+  +----------------------------------------------------------------------------------------------------------------+
+
+  +----------------------------------------------------------------------------------------------------------------+
+  | overlap_group |     synthesis | study | estno |                         studylab |           rob | units_study |
+  |             A | meta-analysis | R1916 |     1 |      Bechtel et al. 2011 [R1916] | Some concerns |         299 |
+  |----------------------------------------------------------------------------------------------------------------|
+  |      peer       |      elec_span       |      year       |      overlap_winner       |      drop_overlap       |
+  |         1       |              0       |      2011       |               R1916       |                 0       |
+  +----------------------------------------------------------------------------------------------------------------+
+
+  +----------------------------------------------------------------------------------------------------------------+
+  | overlap_group |     synthesis | study | estno |                         studylab |           rob | units_study |
+  |             B | meta-analysis | R0943 |     1 |      Neugart et al. 2021 [R0943] |           Low |        2168 |
+  |----------------------------------------------------------------------------------------------------------------|
+  |      peer       |      elec_span       |      year       |      overlap_winner       |      drop_overlap       |
+  |         1       |              0       |      2021       |               R0943       |                 0       |
+  +----------------------------------------------------------------------------------------------------------------+
+
+  +----------------------------------------------------------------------------------------------------------------+
+  | overlap_group |     synthesis | study | estno |                         studylab |           rob | units_study |
+  |             B | meta-analysis | R0943 |     2 |      Neugart et al. 2021 [R0943] |           Low |        2168 |
+  |----------------------------------------------------------------------------------------------------------------|
+  |      peer       |      elec_span       |      year       |      overlap_winner       |      drop_overlap       |
+  |         1       |              0       |      2021       |               R0943       |                 0       |
+  +----------------------------------------------------------------------------------------------------------------+
+
+  +----------------------------------------------------------------------------------------------------------------+
+  | overlap_group |     synthesis | study | estno |                         studylab |           rob | units_study |
+  |             B | meta-analysis | R1338 |     3 |             Rudolph 2018 [R1338] |          High |         402 |
+  |----------------------------------------------------------------------------------------------------------------|
+  |      peer       |      elec_span       |      year       |      overlap_winner       |      drop_overlap       |
+  |         0       |              0       |      2018       |               R0943       |                 1       |
+  +----------------------------------------------------------------------------------------------------------------+
+
+  +----------------------------------------------------------------------------------------------------------------+
+  | overlap_group |     synthesis | study | estno |                         studylab |           rob | units_study |
+  |             B | meta-analysis | R1338 |     4 |             Rudolph 2018 [R1338] |          High |         402 |
+  |----------------------------------------------------------------------------------------------------------------|
+  |      peer       |      elec_span       |      year       |      overlap_winner       |      drop_overlap       |
+  |         0       |              0       |      2018       |               R0943       |                 1       |
+  +----------------------------------------------------------------------------------------------------------------+
+
+  +----------------------------------------------------------------------------------------------------------------+
+  | overlap_group |     synthesis | study | estno |                         studylab |           rob | units_study |
+  |             C | meta-analysis | R0124 |     1 |      Baraldi et al. 2026 [R0124] |          High |        1816 |
+  |----------------------------------------------------------------------------------------------------------------|
+  |      peer       |      elec_span       |      year       |      overlap_winner       |      drop_overlap       |
+  |         1       |             26       |      2026       |               R0888       |                 1       |
+  +----------------------------------------------------------------------------------------------------------------+
+
+  +----------------------------------------------------------------------------------------------------------------+
+  | overlap_group |     synthesis | study | estno |                         studylab |           rob | units_study |
+  |             C | meta-analysis | R0888 |     1 |      Masiero et al. 2021 [R0888] |          High |        5549 |
+  |----------------------------------------------------------------------------------------------------------------|
+  |      peer       |      elec_span       |      year       |      overlap_winner       |      drop_overlap       |
+  |         1       |             22       |      2021       |               R0888       |                 0       |
+  +----------------------------------------------------------------------------------------------------------------+
+
+  +----------------------------------------------------------------------------------------------------------------+
+  | overlap_group |     synthesis | study | estno |                         studylab |           rob | units_study |
+  |             D | meta-analysis | R0067 |     9 |                Shaw 2026 [R0067] | Some concerns |        2724 |
+  |----------------------------------------------------------------------------------------------------------------|
+  |      peer       |      elec_span       |      year       |      overlap_winner       |      drop_overlap       |
+  |         0       |              0       |      2026       |               R0533       |                 1       |
+  +----------------------------------------------------------------------------------------------------------------+
+
+  +----------------------------------------------------------------------------------------------------------------+
+  | overlap_group |     synthesis | study | estno |                         studylab |           rob | units_study |
+  |             D | meta-analysis | R0067 |    10 |                Shaw 2026 [R0067] | Some concerns |        2724 |
+  |----------------------------------------------------------------------------------------------------------------|
+  |      peer       |      elec_span       |      year       |      overlap_winner       |      drop_overlap       |
+  |         0       |              0       |      2026       |               R0533       |                 1       |
+  +----------------------------------------------------------------------------------------------------------------+
+
+  +----------------------------------------------------------------------------------------------------------------+
+  | overlap_group |     synthesis | study | estno |                         studylab |           rob | units_study |
+  |             D | meta-analysis | R0067 |    11 |                Shaw 2026 [R0067] | Some concerns |        2724 |
+  |----------------------------------------------------------------------------------------------------------------|
+  |      peer       |      elec_span       |      year       |      overlap_winner       |      drop_overlap       |
+  |         0       |              0       |      2026       |               R0533       |                 1       |
+  +----------------------------------------------------------------------------------------------------------------+
+
+  +----------------------------------------------------------------------------------------------------------------+
+  | overlap_group |     synthesis | study | estno |                         studylab |           rob | units_study |
+  |             D | meta-analysis | R0533 |     1 |            Ruthardt 2023 [R0533] | Some concerns |        3108 |
+  |----------------------------------------------------------------------------------------------------------------|
+  |      peer       |      elec_span       |      year       |      overlap_winner       |      drop_overlap       |
+  |         0       |             60       |      2023       |               R0533       |                 0       |
+  +----------------------------------------------------------------------------------------------------------------+
+
+  +----------------------------------------------------------------------------------------------------------------+
+  | overlap_group |     synthesis | study | estno |                         studylab |           rob | units_study |
+  |             D | meta-analysis | R0533 |     2 |            Ruthardt 2023 [R0533] | Some concerns |        3108 |
+  |----------------------------------------------------------------------------------------------------------------|
+  |      peer       |      elec_span       |      year       |      overlap_winner       |      drop_overlap       |
+  |         0       |             60       |      2023       |               R0533       |                 0       |
+  +----------------------------------------------------------------------------------------------------------------+
+
+  +----------------------------------------------------------------------------------------------------------------+
+  | overlap_group |     synthesis | study | estno |                         studylab |           rob | units_study |
+  |             E |          SWiM | R0556 |     2 |       Graham et al. 2023 [R0556] |          High |           . |
+  |----------------------------------------------------------------------------------------------------------------|
+  |      peer       |      elec_span       |      year       |      overlap_winner       |      drop_overlap       |
+  |         1       |             64       |      2023       |               R2001       |                 1       |
+  +----------------------------------------------------------------------------------------------------------------+
+
+  +----------------------------------------------------------------------------------------------------------------+
+  | overlap_group |     synthesis | study | estno |                         studylab |           rob | units_study |
+  |             E |          SWiM | R0596 |     1 |           Gallagher 2023 [R0596] |          High |           . |
+  |----------------------------------------------------------------------------------------------------------------|
+  |      peer       |      elec_span       |      year       |      overlap_winner       |      drop_overlap       |
+  |         0       |              0       |      2023       |               R2001       |                 1       |
+  +----------------------------------------------------------------------------------------------------------------+
+
+  +----------------------------------------------------------------------------------------------------------------+
+  | overlap_group |     synthesis | study | estno |                         studylab |           rob | units_study |
+  |             E |          SWiM | R2001 |     1 |        Healy et al. 2010 [R2001] | Some concerns |           . |
+  |----------------------------------------------------------------------------------------------------------------|
+  |      peer       |      elec_span       |      year       |      overlap_winner       |      drop_overlap       |
+  |         1       |             52       |      2010       |               R2001       |                 0       |
+  +----------------------------------------------------------------------------------------------------------------+
+
+  +----------------------------------------------------------------------------------------------------------------+
+  | overlap_group |     synthesis | study | estno |                         studylab |           rob | units_study |
+  |             E |          SWiM | R2056 |     1 |        Healy et al. 2009 [R2056] |          High |           . |
+  |----------------------------------------------------------------------------------------------------------------|
+  |      peer       |      elec_span       |      year       |      overlap_winner       |      drop_overlap       |
+  |         1       |             16       |      2009       |               R2001       |                 1       |
+  +----------------------------------------------------------------------------------------------------------------+
+
+  +----------------------------------------------------------------------------------------------------------------+
+  | overlap_group |     synthesis | study | estno |                         studylab |           rob | units_study |
+  |             F |          SWiM | R0556 |     1 |       Graham et al. 2023 [R0556] |          High |           . |
+  |----------------------------------------------------------------------------------------------------------------|
+  |      peer       |      elec_span       |      year       |      overlap_winner       |      drop_overlap       |
+  |         1       |            116       |      2023       |               R2094       |                 1       |
+  +----------------------------------------------------------------------------------------------------------------+
+
+  +----------------------------------------------------------------------------------------------------------------+
+  | overlap_group |     synthesis | study | estno |                         studylab |           rob | units_study |
+  |             F |          SWiM | R2094 |     1 |               Healy 2008 [R2094] | Some concerns |           . |
+  |----------------------------------------------------------------------------------------------------------------|
+  |      peer       |      elec_span       |      year       |      overlap_winner       |      drop_overlap       |
+  |         0       |            108       |      2008       |               R2094       |                 0       |
+  +----------------------------------------------------------------------------------------------------------------+
+
+  +----------------------------------------------------------------------------------------------------------------+
+  | overlap_group |     synthesis | study | estno |                         studylab |           rob | units_study |
+  |             G |          SWiM | R1340 |     1 |               Stout 2018 [R1340] |     Very high |           . |
+  |----------------------------------------------------------------------------------------------------------------|
+  |      peer       |      elec_span       |      year       |      overlap_winner       |      drop_overlap       |
+  |         1       |             36       |      2018       |               R1924       |                 1       |
+  +----------------------------------------------------------------------------------------------------------------+
+
+  +----------------------------------------------------------------------------------------------------------------+
+  | overlap_group |     synthesis | study | estno |                         studylab |           rob | units_study |
+  |             G |          SWiM | R1924 |     2 |       Gasper et al. 2011 [R1924] |          High |           . |
+  |----------------------------------------------------------------------------------------------------------------|
+  |      peer       |      elec_span       |      year       |      overlap_winner       |      drop_overlap       |
+  |         1       |             36       |      2011       |               R1924       |                 0       |
+  +----------------------------------------------------------------------------------------------------------------+
+
+  +----------------------------------------------------------------------------------------------------------------+
+  | overlap_group |     synthesis | study | estno |                         studylab |           rob | units_study |
+  |             H |          SWiM | R0820 |     1 |  Blankenship et al. 2021 [R0820] | Some concerns |        4313 |
+  |----------------------------------------------------------------------------------------------------------------|
+  |      peer       |      elec_span       |      year       |      overlap_winner       |      drop_overlap       |
+  |         1       |             30       |      2021       |               R0820       |                 0       |
+  +----------------------------------------------------------------------------------------------------------------+
+
+  +----------------------------------------------------------------------------------------------------------------+
+  | overlap_group |     synthesis | study | estno |                         studylab |           rob | units_study |
+  |             H |          SWiM | R1818 |     1 |         Cole et al. 2012 [R1818] | Some concerns |           . |
+  |----------------------------------------------------------------------------------------------------------------|
+  |      peer       |      elec_span       |      year       |      overlap_winner       |      drop_overlap       |
+  |         1       |             22       |      2012       |               R0820       |                 1       |
+  +----------------------------------------------------------------------------------------------------------------+
+
+  +----------------------------------------------------------------------------------------------------------------+
+  | overlap_group |     synthesis | study | estno |                         studylab |           rob | units_study |
+  |             I |          SWiM | R0123 |     1 |         Spáč et al. 2026 [R0123] | Some concerns |         973 |
+  |----------------------------------------------------------------------------------------------------------------|
+  |      peer       |      elec_span       |      year       |      overlap_winner       |      drop_overlap       |
+  |         1       |              0       |      2026       |               R0123       |                 0       |
+  +----------------------------------------------------------------------------------------------------------------+
+
+  +----------------------------------------------------------------------------------------------------------------+
+  | overlap_group |     synthesis | study | estno |                         studylab |           rob | units_study |
+  |             I |          SWiM | R0236 |     1 |         Saglamdemir 2025 [R0236] | Some concerns |           . |
+  |----------------------------------------------------------------------------------------------------------------|
+  |      peer       |      elec_span       |      year       |      overlap_winner       |      drop_overlap       |
+  |         0       |              0       |      2025       |               R0123       |                 1       |
+  +----------------------------------------------------------------------------------------------------------------+
+
+  +----------------------------------------------------------------------------------------------------------------+
+  | overlap_group |     synthesis | study | estno |                         studylab |           rob | units_study |
+  |             J |          SWiM | R0215 |     1 |         Lago et al. 2025 [R0215] |          High |          96 |
+  |----------------------------------------------------------------------------------------------------------------|
+  |      peer       |      elec_span       |      year       |      overlap_winner       |      drop_overlap       |
+  |         1       |             36       |      2025       |               R0215       |                 0       |
+  +----------------------------------------------------------------------------------------------------------------+
+
+  +----------------------------------------------------------------------------------------------------------------+
+  | overlap_group |     synthesis | study | estno |                         studylab |           rob | units_study |
+  |             J |          SWiM | R1239 |     1 |            Rissmann 2018 [R1239] |          High |           . |
+  |----------------------------------------------------------------------------------------------------------------|
+  |      peer       |      elec_span       |      year       |      overlap_winner       |      drop_overlap       |
+  |         0       |             53       |      2018       |               R0215       |                 1       |
+  +----------------------------------------------------------------------------------------------------------------+
+
+  +----------------------------------------------------------------------------------------------------------------+
+  | overlap_group |     synthesis | study | estno |                         studylab |           rob | units_study |
+  |             K |          SWiM | R0139 |     1 | Taheri Hosseinkhani 2026 [R0139] |          High |           . |
+  |----------------------------------------------------------------------------------------------------------------|
+  |      peer       |      elec_span       |      year       |      overlap_winner       |      drop_overlap       |
+  |         1       |             32       |      2026       |               R0139       |                 0       |
+  +----------------------------------------------------------------------------------------------------------------+
+
+  +----------------------------------------------------------------------------------------------------------------+
+  | overlap_group |     synthesis | study | estno |                         studylab |           rob | units_study |
+  |             K |          SWiM | R1938 |     1 |       Leeson et al. 2011 [R1938] |          High |         434 |
+  |----------------------------------------------------------------------------------------------------------------|
+  |      peer       |      elec_span       |      year       |      overlap_winner       |      drop_overlap       |
+  |         1       |              0       |      2011       |               R0139       |                 1       |
+  +----------------------------------------------------------------------------------------------------------------+
+
+. restore
+
+. 
+. * -----------------------------------------------------------------------------
+. * 6. Independent samples within a study (shifting unit of analysis,
+. *    Cooper 1998; SAGE Ch32 "Identifying independent samples").
+. *    Several estimates of one study computed on the same units (e.g. one
+. *    per election or per hazard) are not independent: counted separately
+. *    they understate the pooled standard error and let the study weigh in
+. *    proportion to the number of its estimates. For the pooled analyses the
+. *    estimates of one sample are therefore combined into one row:
+. *      es = mean of the estimates
+. *      se = mean of the standard errors
+. *    i.e. the estimates are treated as perfectly correlated (the correlation
+. *    is not reported by any study; this choice never claims more precision
+. *    than the single estimates had). The estimate-level file is kept for the
+. *    three-level model (MAER-Net) and for the hazard-by-hazard display.
+. *    Default: all meta-analysis rows of a study are one sample. Exceptions
+. *    (rows of the same study computed on disjoint units) are listed in
+. *    same_sample_exceptions.csv.
+. * -----------------------------------------------------------------------------
+. egen study_id = group(study)
+
+. label var study_id "Study (numeric id)"
+
+. gen int est_id = _n
+
+. label var est_id "Estimate (numeric id)"
+
+. 
+. preserve
+
+.     import delimited using "$data/raw/same_sample_exceptions.csv", ///
+>         varnames(1) stringcols(_all) clear
+(encoding automatically selected: ISO-8859-1)
+(4 vars, 4 obs)
+
+.     keep study estno sample
+
+.     gen int estno_n = real(estno)
+
+.     drop estno
+
+.     rename estno_n estno
+
+.     isid study estno
+
+.     tempfile exc
+
+.     save `exc'
+file /var/folders/4f/5rbfy6c95dv34rtn52r2tv380000gn/T//S_89871.000007 saved as .dta format
+
+. restore
+
+. merge 1:1 study estno using `exc', keep(master match) assert(master match) nogenerate
+
+    Result                      Number of obs
+    -----------------------------------------
+    Not matched                            92
+        from master                        92  
+        from using                          0  
+
+    Matched                                 4  
+    -----------------------------------------
+
+. assert in_meta if sample != ""
+
+. gen str60 sample_id = study if (in_meta | in_swim) & !drop_overlap
+(35 missing values generated)
+
+. replace sample_id = study + " " + sample if sample != "" & in_meta & !drop_overlap
+(4 real changes made)
+
+. label var sample_id "Independent sample (study, or study + subsample)"
+
+. 
+. compress
+  variable estno was int now byte
+  variable key_span was int now byte
+  variable study_id was float now byte
+  variable est_id was int now byte
+  variable units was double now int
+  variable units_study was double now int
+  variable key_units was double now int
+  variable author1 was str80 now str23
+  variable studylab was str120 now str36
+  variable overlap_winner was str10 now str5
+  variable sample_id was str60 now str25
+  (19,680 bytes saved)
+
+. save "$data/analysis_all.dta", replace
+file <G_synthesis>/01_data/analysis_all.dta saved
+
+. 
+. * 6a. estimate-level meta-analysis file (after the between-study overlap rule)
+. preserve
+
+.     keep if in_meta & !drop_overlap
+(56 observations deleted)
+
+.     sort hazfam study estno
+
+.     save "$data/analysis_meta_estimates.dta", replace
+file <G_synthesis>/01_data/analysis_meta_estimates.dta saved
+
+.     export delimited using "$data/analysis_meta_estimates.csv", replace
+file <G_synthesis>/01_data/analysis_meta_estimates.csv saved
+
+.     display as result "Meta-analysis, estimate level: " _N " estimates"
+Meta-analysis, estimate level: 40 estimates
+
+. restore
+
+. 
+. * 6b. sample-level meta-analysis file: one row per independent sample
+. preserve
+
+.     keep if in_meta & !drop_overlap
+(56 observations deleted)
+
+.     bysort sample_id: gen int n_est = _N
+
+. 
+.     * descriptors that must be constant within a sample; where they are not,
+.     * the row is marked and left out of the corresponding analysis
+.     foreach v in hazfam gov peer rob within12 {
+  2.         bysort sample_id (`v'): gen byte _c_`v' = `v'[1] == `v'[_N]
+  3.     }
+
+.     bysort sample_id: egen double es_c     = mean(es)
+
+.     bysort sample_id: egen double se_c     = mean(se)
+
+.     bysort sample_id: egen double months_c = mean(months)
+(5 missing values generated)
+
+.     bysort sample_id: egen byte   anym     = max(!missing(months))
+
+. 
+.     bysort sample_id (estno): keep if _n == 1
+(10 observations deleted)
+
+.     replace es = es_c
+(2 real changes made)
+
+.     replace se = se_c
+(2 real changes made)
+
+.     replace months = cond(anym, months_c, .)
+(0 real changes made)
+
+.     replace hazfam   = 5 if !_c_hazfam
+(1 real change made)
+
+.     replace gov      = . if !_c_gov
+(0 real changes made)
+
+.     replace within12 = . if !_c_within12
+(0 real changes made)
+
+.     assert _c_peer & _c_rob
+
+.     replace hazard_type = "several" if n_est > 1 & !_c_hazfam
+(1 real change made)
+
+.     replace studylab = studylab + " (" + string(n_est) + " estimates combined)" if n_est > 1
+variable studylab was str36 now str41
+(2 real changes made)
+
+.     replace studylab = studylab + " (" + sample + ")" if sample != ""
+variable studylab was str41 now str43
+(4 real changes made)
+
+.     decode hazfam, gen(hazfamlab)
+
+.     label var hazfamlab "Hazard family"
+
+.     drop es_c se_c months_c anym _c_* estno
+
+.     label var es "Effect on incumbent vote share (pp); mean over the sample's estimates"
+
+.     label var se "Standard error (pp); mean over the sample's estimates"
+
+.     label var n_est "Estimates combined into this row"
+
+. 
+.     sort hazfam study sample_id
+
+.     save "$data/analysis_meta.dta", replace
+file <G_synthesis>/01_data/analysis_meta.dta saved
+
+.     export delimited using "$data/analysis_meta.csv", replace
+file <G_synthesis>/01_data/analysis_meta.csv saved
+
+.     display as result "Meta-analysis, sample level: " _N " independent samples"
+Meta-analysis, sample level: 30 independent samples
+
+.     list study sample_id n_est es se hazfam rob if n_est > 1, noobs abbreviate(12)
+
+  +--------------------------------------------------------------------------------------+
+  | study   sample_id   n_est           es          se            hazfam             rob |
+  |--------------------------------------------------------------------------------------|
+  | R0621       R0621       3    .97266667   .44533333      Hydrological   Some concerns |
+  | R0067       R0067       9   -4.2333333   1.6888889   Several hazards   Some concerns |
+  +--------------------------------------------------------------------------------------+
+
+. restore
+
+. 
+. * SWiM: every other included estimate with Use = Y. Estimates dropped by the
+. * overlap rule stay in the file (drop_overlap = 1) for the SWiM table; the
+. * sign test and the plot use the independent samples (03_swim.do)
+. preserve
+
+.     keep if in_swim
+(66 observations deleted)
+
+.     save "$data/analysis_swim.dta", replace
+file <G_synthesis>/01_data/analysis_swim.dta saved
+
+.     export delimited using "$data/analysis_swim.csv", replace
+file <G_synthesis>/01_data/analysis_swim.csv saved
+
+.     display as result "SWiM: " _N " estimates"
+SWiM: 30 estimates
+
+.     count if !drop_overlap
+  21
+
+.     display as result "SWiM estimates kept after the overlap rule: " r(N)
+SWiM estimates kept after the overlap rule: 21
+
+. restore
+
+. 
+end of do-file
+
+. do "$code/02_meta_analysis.do"
+
+. * =============================================================================
+. * 02_meta_analysis.do
+. * Meta-analysis. Unit of analysis = independent sample (one row per study,
+. * or per disjoint subsample), as built in 01_build_analysis_data.do.
+. * Called by 00_master.do (globals $data, $out).
+. * Every pooled number is written to 03_output/results_table.csv so the
+. * second author's re-run can be compared line by line.
+. * =============================================================================
+. 
+. use "$data/analysis_meta.dta", clear
+
+. sort hazfam study sample_id
+
+. isid sample_id
+
+. 
+. count
+  30
+
+. local k = r(N)
+
+. egen byte _tagst = tag(study)
+
+. count if _tagst
+  28
+
+. local nstud = r(N)
+
+. display as result "Independent samples: `k'   Studies: `nstud'"
+Independent samples: 30   Studies: 28
+
+. 
+. if `k' < 3 {
+.     display as error "Fewer than three poolable samples: SWiM only (protocol)."
+.     exit
+. }
+
+. 
+. * collector for the results table
+. capture program drop postmeta
+
+. program define postmeta
+  1.     args handle name
+  2.     post `handle' ("`name'") (r(N)) (r(theta)) (r(se)) (r(ci_lb)) (r(ci_ub)) ///
+>         (r(pi_lb)) (r(pi_ub)) (r(tau2)) (r(I2)) (r(Q)) (r(p_Q))
+  3. end
+
+. 
+. tempname H
+
+. postfile `H' str80 analysis int k double(theta se ci_lb ci_ub pi_lb pi_ub ///
+>     tau2 I2 Q p_Q) using "$out/results_table.dta", replace
+
+. 
+. * -----------------------------------------------------------------------------
+. * 1. Main analysis: random effects (REML), Hartung-Knapp-Sidik-Jonkman CI,
+. *    95% prediction interval; Q, I2, tau2 (L7; SAGE Ch32; protocol)
+. * -----------------------------------------------------------------------------
+. meta set es se, studylabel(studylab) eslabel("Effect (pp)") random(reml)
+
+Meta-analysis setting information
+
+ Study information
+    No. of studies: 30
+       Study label: studylab
+        Study size: N/A
+
+       Effect size
+              Type: <generic>
+             Label: Effect (pp)
+          Variable: es
+
+         Precision
+         Std. err.: se
+                CI: [_meta_cil, _meta_ciu]
+          CI level: 95%
+
+  Model and method
+             Model: Random effects
+            Method: REML
+
+. 
+. meta summarize, se(khartung) predinterval(95)
+
+  Effect-size label: Effect (pp)
+        Effect size: es
+          Std. err.: se
+        Study label: studylab
+
+Meta-analysis summary                                               Number of studies =     30
+Random-effects model                                                Heterogeneity:
+Method: REML                                                                    tau2 = 14.8592
+SE adjustment: Knapp–Hartung                                                  I2 (%) =   98.23
+                                                                                  H2 =   56.46
+
+----------------------------------------------------------------------------------------------
+                                      Study |    Effect (pp)    [95% conf. interval]  % weight
+--------------------------------------------+-------------------------------------------------
+             Demirdogen et al. 2025 [R0210] |         -0.100      -0.492       0.292      3.77
+                 Cerqua et al. 2023 [R0530] |          9.247       6.760      11.733      3.41
+           Acuña-Duarte et al. 2021 [R0834] |         -1.110      -5.618       3.398      2.79
+                Masiero et al. 2021 [R0888] |          5.024       1.282       8.766      3.03
+                  Jusko et al. 2026 [R0144] |          2.040       0.374       3.706      3.60
+              Cremaschi et al. 2024 [R0465] |          2.500       1.128       3.872      3.66
+Ruthardt 2023 [R0533] (Democratic governor) |          0.915       0.291       1.539      3.75
+Ruthardt 2023 [R0533] (Republican governor) |          0.127      -0.418       0.672      3.76
+                        Remmer 2014 [R1659] |         -4.199     -10.980       2.582      2.09
+                  Velez et al. 2013 [R1766] |          4.000       2.000       6.000      3.53
+                    Pezzarossa 2026 [R0054] |         -1.299      -2.726       0.128      3.65
+                    Bettermann 2024 [R0352] |         -0.114      -0.516       0.288      3.77
+  Birch 2023 [R0621] (3 estimates combined) |          0.973       0.100       1.846      3.73
+                 Masera et al. 2022 [R0766] |          4.290      -1.590      10.170      2.35
+                 Hilbig et al. 2022 [R0886] |          2.973       1.948       3.998      3.71
+         Neugart et al. 2021 [R0943] (East) |          1.310       0.389       2.231      3.72
+         Neugart et al. 2021 [R0943] (West) |         -0.650      -1.179      -0.121      3.76
+                  Bovan et al. 2018 [R1241] |         -1.445      -3.198       0.308      3.59
+              Sant'Anna et al. 2018 [R1247] |        -17.275     -35.411       0.861      0.56
+                       Rudolph 2018 [R1338] |          2.980       1.432       4.528      3.63
+               Heersink et al. 2017 [R1378] |        -10.814     -14.068      -7.560      3.19
+                  Bodet et al. 2016 [R1480] |          1.000      -3.000       5.000      2.95
+                Bechtel et al. 2011 [R1916] |          7.140       6.219       8.061      3.72
+               Kronborg et al. 2024 [R0347] |         -4.530      -5.706      -3.354      3.69
+                  Melville-Rea 2022 [R0735] |         -3.000      -4.568      -1.432      3.62
+             McAllister et al. 2021 [R0875] |         -2.230      -3.955      -0.505      3.59
+                  Ramos et al. 2020 [R0970] |          4.230       1.390       7.070      3.31
+                    Cavalcanti 2018 [R1337] |         -7.000      -9.940      -4.060      3.28
+   Shaw 2026 [R0067] (9 estimates combined) |         -4.233      -7.543      -0.923      3.17
+                      Calacino 2025 [R0233] |          1.170      -0.378       2.718      3.63
+--------------------------------------------+-------------------------------------------------
+                                      theta |          0.284      -1.315       1.882
+----------------------------------------------------------------------------------------------
+95% prediction interval for theta: [-7.773, 8.340]
+
+Test of theta = 0: t(29) = 0.36                                            Prob > |t| = 0.7193
+Test of homogeneity: Q = chi2(29) = 553.95                                   Prob > Q = 0.0000
+
+. postmeta `H' "Main analysis: random effects, one row per independent sample"
+
+. 
+. * common-effect (fixed) estimate for comparison (SAGE Ch32: run both and
+. * discuss the difference; random effects remains the main model)
+. meta summarize, common
+
+  Effect-size label: Effect (pp)
+        Effect size: es
+          Std. err.: se
+        Study label: studylab
+
+Meta-analysis summary                                               Number of studies =     30
+Common-effect model
+Method: Inverse-variance 
+
+----------------------------------------------------------------------------------------------
+                                      Study |    Effect (pp)    [95% conf. interval]  % weight
+--------------------------------------------+-------------------------------------------------
+             Demirdogen et al. 2025 [R0210] |         -0.100      -0.492       0.292     20.40
+                 Cerqua et al. 2023 [R0530] |          9.247       6.760      11.733      0.51
+           Acuña-Duarte et al. 2021 [R0834] |         -1.110      -5.618       3.398      0.15
+                Masiero et al. 2021 [R0888] |          5.024       1.282       8.766      0.22
+                  Jusko et al. 2026 [R0144] |          2.040       0.374       3.706      1.13
+              Cremaschi et al. 2024 [R0465] |          2.500       1.128       3.872      1.67
+Ruthardt 2023 [R0533] (Democratic governor) |          0.915       0.291       1.539      8.04
+Ruthardt 2023 [R0533] (Republican governor) |          0.127      -0.418       0.672     10.53
+                        Remmer 2014 [R1659] |         -4.199     -10.980       2.582      0.07
+                  Velez et al. 2013 [R1766] |          4.000       2.000       6.000      0.78
+                    Pezzarossa 2026 [R0054] |         -1.299      -2.726       0.128      1.54
+                    Bettermann 2024 [R0352] |         -0.114      -0.516       0.288     19.42
+  Birch 2023 [R0621] (3 estimates combined) |          0.973       0.100       1.846      4.11
+                 Masera et al. 2022 [R0766] |          4.290      -1.590      10.170      0.09
+                 Hilbig et al. 2022 [R0886] |          2.973       1.948       3.998      2.98
+         Neugart et al. 2021 [R0943] (East) |          1.310       0.389       2.231      3.69
+         Neugart et al. 2021 [R0943] (West) |         -0.650      -1.179      -0.121     11.19
+                  Bovan et al. 2018 [R1241] |         -1.445      -3.198       0.308      1.02
+              Sant'Anna et al. 2018 [R1247] |        -17.275     -35.411       0.861      0.01
+                       Rudolph 2018 [R1338] |          2.980       1.432       4.528      1.31
+               Heersink et al. 2017 [R1378] |        -10.814     -14.068      -7.560      0.30
+                  Bodet et al. 2016 [R1480] |          1.000      -3.000       5.000      0.20
+                Bechtel et al. 2011 [R1916] |          7.140       6.219       8.061      3.69
+               Kronborg et al. 2024 [R0347] |         -4.530      -5.706      -3.354      2.27
+                  Melville-Rea 2022 [R0735] |         -3.000      -4.568      -1.432      1.28
+             McAllister et al. 2021 [R0875] |         -2.230      -3.955      -0.505      1.05
+                  Ramos et al. 2020 [R0970] |          4.230       1.390       7.070      0.39
+                    Cavalcanti 2018 [R1337] |         -7.000      -9.940      -4.060      0.36
+   Shaw 2026 [R0067] (9 estimates combined) |         -4.233      -7.543      -0.923      0.29
+                      Calacino 2025 [R0233] |          1.170      -0.378       2.718      1.31
+--------------------------------------------+-------------------------------------------------
+                                      theta |          0.368       0.191       0.545
+----------------------------------------------------------------------------------------------
+Test of theta = 0: z = 4.08                                                Prob > |z| = 0.0000
+
+. post `H' ("Comparison: common-effect model") (r(N)) (r(theta)) (r(se)) ///
+>     (r(ci_lb)) (r(ci_ub)) (.) (.) (.) (r(I2)) (r(Q)) (r(p_Q))
+
+. 
+. * forest plot ordered by hazard family (data sorted by hazfam), with the
+. * null line labelled as in the course do-file and a line at the pooled effect
+. meta forestplot _id hazfamlab _plot _esci _weight, se(khartung)             ///
+>     predinterval(95) crop(-20 20)                                            ///
+>     nullrefline(lwidth(medthick) favorsleft("Incumbent loses", size(small))  ///
+>         favorsright("Incumbent gains", size(small)))                         ///
+>     esrefline(lwidth(medthick))                                              ///
+>     xlabel(-20(10)20) bodyopts(size(small)) columnopts(hazfamlab, title("Hazard")) ///
+>     xsize(8.5) ysize(10)
+
+  Effect-size label: Effect (pp)
+        Effect size: es
+          Std. err.: se
+        Study label: studylab
+
+. graph export "$out/fig1_forest.png", replace width(2400)
+file <G_synthesis>/03_output/fig1_forest.png saved as PNG format
+
+. graph export "$out/fig1_forest.pdf", replace
+file <G_synthesis>/03_output/fig1_forest.pdf saved as PDF format
+
+. 
+. * -----------------------------------------------------------------------------
+. * 2. Pre-specified moderator: months from event to election.
+. *    Meta-regression only with at least 10 samples with a timing value;
+. *    otherwise descriptive comparison within vs beyond 12 months.
+. * -----------------------------------------------------------------------------
+. quietly count if !missing(months)
+
+. local n_m = r(N)
+
+. display as result "Samples with months to election: `n_m'"
+Samples with months to election: 27
+
+. 
+. if `n_m' >= 10 {
+.     meta regress months, se(khartung)
+
+  Effect-size label: Effect (pp)
+        Effect size: es
+          Std. err.: se
+
+Random-effects meta-regression                      Number of obs  =        27
+Method: REML                                        Residual heterogeneity:
+SE adjustment: Knapp–Hartung                                    tau2 =   15.43
+                                                              I2 (%) =   98.20
+                                                                  H2 =   55.67
+                                                       R-squared (%) =    4.30
+                                                    Model F(1,25)  =      1.85
+                                                    Prob > F       =    0.1858
+------------------------------------------------------------------------------
+    _meta_es | Coefficient  Std. err.      t    P>|t|     [95% conf. interval]
+-------------+----------------------------------------------------------------
+      months |  -.1212851   .0891405    -1.36   0.186    -.3048733    .0623031
+       _cons |   1.150676   1.115156     1.03   0.312     -1.14603    3.447382
+------------------------------------------------------------------------------
+Test of residual homogeneity: Q_res = chi2(25) = 538.53  Prob > Q_res = 0.0000
+.     matrix T = r(table)
+.     post `H' ("Meta-regression: slope per month (theta = slope)") (e(N)) ///
+>         (_b[months]) (_se[months]) (T[5,1]) (T[6,1]) (.) (.) (e(tau2)) ///
+>         (e(I2_res)) (.) (.)
+.     estat bubbleplot
+.     graph export "$out/fig2_bubble_months.png", replace width(2400)
+file <G_synthesis>/03_output/fig2_bubble_months.png saved as PNG format
+.     graph export "$out/fig2_bubble_months.pdf", replace
+file <G_synthesis>/03_output/fig2_bubble_months.pdf saved as PDF format
+. }
+
+. else {
+.     display as text "Fewer than 10 samples with timing: descriptive comparison only"
+. }
+
+. * descriptive comparison is shown in both cases (it is cheap and readable)
+. forvalues w = 1(-1)0 {
+  2.     quietly count if within12 == `w'
+  3.     if r(N) >= 2 {
+  4.         meta summarize if within12 == `w', se(khartung)
+  5.         postmeta `H' "Timing: `: label within12 `w''"
+  6.     }
+  7. }
+
+  Effect-size label: Effect (pp)
+        Effect size: es
+          Std. err.: se
+        Study label: studylab
+
+Meta-analysis summary                                            Number of studies =     19
+Random-effects model                                             Heterogeneity:
+Method: REML                                                                 tau2 = 11.7015
+SE adjustment: Knapp–Hartung                                               I2 (%) =   97.96
+                                                                               H2 =   49.11
+
+-------------------------------------------------------------------------------------------
+                                   Study |    Effect (pp)    [95% conf. interval]  % weight
+-----------------------------------------+-------------------------------------------------
+          Demirdogen et al. 2025 [R0210] |         -0.100      -0.492       0.292      5.77
+              Cerqua et al. 2023 [R0530] |          9.247       6.760      11.733      5.09
+               Jusko et al. 2026 [R0144] |          2.040       0.374       3.706      5.46
+           Cremaschi et al. 2024 [R0465] |          2.500       1.128       3.872      5.56
+                     Remmer 2014 [R1659] |         -4.199     -10.980       2.582      2.86
+               Velez et al. 2013 [R1766] |          4.000       2.000       6.000      5.32
+                 Bettermann 2024 [R0352] |         -0.114      -0.516       0.288      5.77
+              Hilbig et al. 2022 [R0886] |          2.973       1.948       3.998      5.66
+      Neugart et al. 2021 [R0943] (East) |          1.310       0.389       2.231      5.69
+      Neugart et al. 2021 [R0943] (West) |         -0.650      -1.179      -0.121      5.76
+               Bovan et al. 2018 [R1241] |         -1.445      -3.198       0.308      5.42
+                    Rudolph 2018 [R1338] |          2.980       1.432       4.528      5.50
+               Bodet et al. 2016 [R1480] |          1.000      -3.000       5.000      4.27
+             Bechtel et al. 2011 [R1916] |          7.140       6.219       8.061      5.69
+            Kronborg et al. 2024 [R0347] |         -4.530      -5.706      -3.354      5.62
+               Melville-Rea 2022 [R0735] |         -3.000      -4.568      -1.432      5.49
+               Ramos et al. 2020 [R0970] |          4.230       1.390       7.070      4.91
+Shaw 2026 [R0067] (9 estimates combined) |         -4.233      -7.543      -0.923      4.66
+                   Calacino 2025 [R0233] |          1.170      -0.378       2.718      5.50
+-----------------------------------------+-------------------------------------------------
+                                   theta |          1.196      -0.551       2.944
+-------------------------------------------------------------------------------------------
+Test of theta = 0: t(18) = 1.44                                         Prob > |t| = 0.1675
+Test of homogeneity: Q = chi2(18) = 452.65                                Prob > Q = 0.0000
+
+  Effect-size label: Effect (pp)
+        Effect size: es
+          Std. err.: se
+        Study label: studylab
+
+Meta-analysis summary                                    Number of studies =      3
+Random-effects model                                     Heterogeneity:
+Method: REML                                                         tau2 = 53.7765
+SE adjustment: Knapp–Hartung                                       I2 (%) =   91.33
+                                                                       H2 =   11.54
+
+-----------------------------------------------------------------------------------
+                           Study |    Effect (pp)    [95% conf. interval]  % weight
+---------------------------------+-------------------------------------------------
+Acuña-Duarte et al. 2021 [R0834] |         -1.110      -5.618       3.398     33.49
+      Masera et al. 2022 [R0766] |          4.290      -1.590      10.170     31.51
+    Heersink et al. 2017 [R1378] |        -10.814     -14.068      -7.560     34.99
+---------------------------------+-------------------------------------------------
+                           theta |         -2.804     -21.870      16.262
+-----------------------------------------------------------------------------------
+Test of theta = 0: t(2) = -0.63                                 Prob > |t| = 0.5916
+Test of homogeneity: Q = chi2(2) = 24.54                          Prob > Q = 0.0000
+
+. 
+. * -----------------------------------------------------------------------------
+. * 3. Exploratory: level of the incumbent office, categories with >= 2 studies,
+. *    shown as subgroups; the between-group test printed by Stata is not used
+. * -----------------------------------------------------------------------------
+. egen byte _tagg = tag(gov study) if !missing(gov)
+
+. bysort gov: egen _nstud_gov = total(_tagg)
+
+. sort hazfam study sample_id
+
+. 
+. meta summarize if _nstud_gov >= 2 & !missing(gov), subgroup(gov) se(khartung)
+
+  Effect-size label: Effect (pp)
+        Effect size: es
+          Std. err.: se
+        Study label: studylab
+
+Subgroup meta-analysis summary                                      Number of studies =     30
+Random-effects model
+Method: REML 
+SE adjustment: Knapp–Hartung
+Group: gov
+
+----------------------------------------------------------------------------------------------
+                                      Study |    Effect (pp)    [95% conf. interval]  % weight
+--------------------------------------------+-------------------------------------------------
+Group: Local                                |
+           Acuña-Duarte et al. 2021 [R0834] |         -1.110      -5.618       3.398      2.79
+                Masiero et al. 2021 [R0888] |          5.024       1.282       8.766      3.03
+              Sant'Anna et al. 2018 [R1247] |        -17.275     -35.411       0.861      0.56
+                  Bodet et al. 2016 [R1480] |          1.000      -3.000       5.000      2.95
+                  Ramos et al. 2020 [R0970] |          4.230       1.390       7.070      3.31
+                    Cavalcanti 2018 [R1337] |         -7.000      -9.940      -4.060      3.28
+                      Calacino 2025 [R0233] |          1.170      -0.378       2.718      3.63
+                                            |
+                                      theta |         -0.041      -5.086       5.004
+--------------------------------------------+-------------------------------------------------
+Group: Regional                             |
+              Cremaschi et al. 2024 [R0465] |          2.500       1.128       3.872      3.66
+Ruthardt 2023 [R0533] (Democratic governor) |          0.915       0.291       1.539      3.75
+Ruthardt 2023 [R0533] (Republican governor) |          0.127      -0.418       0.672      3.76
+                    Pezzarossa 2026 [R0054] |         -1.299      -2.726       0.128      3.65
+                    Bettermann 2024 [R0352] |         -0.114      -0.516       0.288      3.77
+                 Hilbig et al. 2022 [R0886] |          2.973       1.948       3.998      3.71
+                       Rudolph 2018 [R1338] |          2.980       1.432       4.528      3.63
+   Shaw 2026 [R0067] (9 estimates combined) |         -4.233      -7.543      -0.923      3.17
+                                            |
+                                      theta |          0.696      -1.158       2.550
+--------------------------------------------+-------------------------------------------------
+Group: National                             |
+             Demirdogen et al. 2025 [R0210] |         -0.100      -0.492       0.292      3.77
+                 Cerqua et al. 2023 [R0530] |          9.247       6.760      11.733      3.41
+                  Jusko et al. 2026 [R0144] |          2.040       0.374       3.706      3.60
+                        Remmer 2014 [R1659] |         -4.199     -10.980       2.582      2.09
+                  Velez et al. 2013 [R1766] |          4.000       2.000       6.000      3.53
+  Birch 2023 [R0621] (3 estimates combined) |          0.973       0.100       1.846      3.73
+                 Masera et al. 2022 [R0766] |          4.290      -1.590      10.170      2.35
+         Neugart et al. 2021 [R0943] (East) |          1.310       0.389       2.231      3.72
+         Neugart et al. 2021 [R0943] (West) |         -0.650      -1.179      -0.121      3.76
+                  Bovan et al. 2018 [R1241] |         -1.445      -3.198       0.308      3.59
+               Heersink et al. 2017 [R1378] |        -10.814     -14.068      -7.560      3.19
+                Bechtel et al. 2011 [R1916] |          7.140       6.219       8.061      3.72
+               Kronborg et al. 2024 [R0347] |         -4.530      -5.706      -3.354      3.69
+                  Melville-Rea 2022 [R0735] |         -3.000      -4.568      -1.432      3.62
+             McAllister et al. 2021 [R0875] |         -2.230      -3.955      -0.505      3.59
+                                            |
+                                      theta |          0.199      -2.530       2.928
+--------------------------------------------+-------------------------------------------------
+Overall                                     |
+                                      theta |          0.284      -1.315       1.882
+----------------------------------------------------------------------------------------------
+
+Heterogeneity summary
+-----------------------------------------------------------------------------
+         Group |      df          Q   P > Q        tau2       % I2         H2
+---------------+-------------------------------------------------------------
+         Local |       6      42.16   0.000      18.410      87.41       7.94
+      Regional |       7      66.61   0.000       3.672      95.54      22.44
+      National |      14     444.31   0.000      22.227      98.73      78.86
+---------------+-------------------------------------------------------------
+       Overall |      29     553.95   0.000      14.859      98.23      56.46
+-----------------------------------------------------------------------------
+Test of group differences: Q_b = chi2(2) = 0.22            Prob > Q_b = 0.898
+
+. meta forestplot if _nstud_gov >= 2 & !missing(gov), subgroup(gov) se(khartung) ///
+>     nullrefline(favorsleft("Incumbent loses") favorsright("Incumbent gains"))
+
+  Effect-size label: Effect (pp)
+        Effect size: es
+          Std. err.: se
+        Study label: studylab
+
+. graph export "$out/fig5_subgroups_office.png", replace width(2400)
+file <G_synthesis>/03_output/fig5_subgroups_office.png saved as PNG format
+
+. graph export "$out/fig5_subgroups_office.pdf", replace
+file <G_synthesis>/03_output/fig5_subgroups_office.pdf saved as PDF format
+
+. 
+. forvalues g = 1/3 {
+  2.     quietly count if gov == `g' & _nstud_gov >= 2
+  3.     if r(N) >= 2 {
+  4.         meta summarize if gov == `g', se(khartung)
+  5.         postmeta `H' "Office level: `: label gov `g''"
+  6.     }
+  7. }
+
+  Effect-size label: Effect (pp)
+        Effect size: es
+          Std. err.: se
+        Study label: studylab
+
+Meta-analysis summary                                    Number of studies =      7
+Random-effects model                                     Heterogeneity:
+Method: REML                                                         tau2 = 18.4102
+SE adjustment: Knapp–Hartung                                       I2 (%) =   87.41
+                                                                       H2 =    7.94
+
+-----------------------------------------------------------------------------------
+                           Study |    Effect (pp)    [95% conf. interval]  % weight
+---------------------------------+-------------------------------------------------
+Acuña-Duarte et al. 2021 [R0834] |         -1.110      -5.618       3.398     14.49
+     Masiero et al. 2021 [R0888] |          5.024       1.282       8.766     15.57
+   Sant'Anna et al. 2018 [R1247] |        -17.275     -35.411       0.861      3.30
+       Bodet et al. 2016 [R1480] |          1.000      -3.000       5.000     15.21
+       Ramos et al. 2020 [R0970] |          4.230       1.390       7.070     16.75
+         Cavalcanti 2018 [R1337] |         -7.000      -9.940      -4.060     16.62
+           Calacino 2025 [R0233] |          1.170      -0.378       2.718     18.05
+---------------------------------+-------------------------------------------------
+                           theta |         -0.041      -5.086       5.004
+-----------------------------------------------------------------------------------
+Test of theta = 0: t(6) = -0.02                                 Prob > |t| = 0.9848
+Test of homogeneity: Q = chi2(6) = 42.16                          Prob > Q = 0.0000
+
+  Effect-size label: Effect (pp)
+        Effect size: es
+          Std. err.: se
+        Study label: studylab
+
+Meta-analysis summary                                               Number of studies =      8
+Random-effects model                                                Heterogeneity:
+Method: REML                                                                    tau2 =  3.6723
+SE adjustment: Knapp–Hartung                                                  I2 (%) =   95.54
+                                                                                  H2 =   22.44
+
+----------------------------------------------------------------------------------------------
+                                      Study |    Effect (pp)    [95% conf. interval]  % weight
+--------------------------------------------+-------------------------------------------------
+              Cremaschi et al. 2024 [R0465] |          2.500       1.128       3.872     12.52
+Ruthardt 2023 [R0533] (Democratic governor) |          0.915       0.291       1.539     13.81
+Ruthardt 2023 [R0533] (Republican governor) |          0.127      -0.418       0.672     13.90
+                    Pezzarossa 2026 [R0054] |         -1.299      -2.726       0.128     12.40
+                    Bettermann 2024 [R0352] |         -0.114      -0.516       0.288     14.03
+                 Hilbig et al. 2022 [R0886] |          2.973       1.948       3.998     13.21
+                       Rudolph 2018 [R1338] |          2.980       1.432       4.528     12.13
+   Shaw 2026 [R0067] (9 estimates combined) |         -4.233      -7.543      -0.923      7.99
+--------------------------------------------+-------------------------------------------------
+                                      theta |          0.696      -1.158       2.550
+----------------------------------------------------------------------------------------------
+Test of theta = 0: t(7) = 0.89                                             Prob > |t| = 0.4042
+Test of homogeneity: Q = chi2(7) = 66.61                                     Prob > Q = 0.0000
+
+  Effect-size label: Effect (pp)
+        Effect size: es
+          Std. err.: se
+        Study label: studylab
+
+Meta-analysis summary                                             Number of studies =     15
+Random-effects model                                              Heterogeneity:
+Method: REML                                                                  tau2 = 22.2268
+SE adjustment: Knapp–Hartung                                                I2 (%) =   98.73
+                                                                                H2 =   78.86
+
+--------------------------------------------------------------------------------------------
+                                    Study |    Effect (pp)    [95% conf. interval]  % weight
+------------------------------------------+-------------------------------------------------
+           Demirdogen et al. 2025 [R0210] |         -0.100      -0.492       0.292      7.15
+               Cerqua et al. 2023 [R0530] |          9.247       6.760      11.733      6.68
+                Jusko et al. 2026 [R0144] |          2.040       0.374       3.706      6.94
+                      Remmer 2014 [R1659] |         -4.199     -10.980       2.582      4.66
+                Velez et al. 2013 [R1766] |          4.000       2.000       6.000      6.84
+Birch 2023 [R0621] (3 estimates combined) |          0.973       0.100       1.846      7.10
+               Masera et al. 2022 [R0766] |          4.290      -1.590      10.170      5.10
+       Neugart et al. 2021 [R0943] (East) |          1.310       0.389       2.231      7.09
+       Neugart et al. 2021 [R0943] (West) |         -0.650      -1.179      -0.121      7.14
+                Bovan et al. 2018 [R1241] |         -1.445      -3.198       0.308      6.91
+             Heersink et al. 2017 [R1378] |        -10.814     -14.068      -7.560      6.37
+              Bechtel et al. 2011 [R1916] |          7.140       6.219       8.061      7.09
+             Kronborg et al. 2024 [R0347] |         -4.530      -5.706      -3.354      7.05
+                Melville-Rea 2022 [R0735] |         -3.000      -4.568      -1.432      6.96
+           McAllister et al. 2021 [R0875] |         -2.230      -3.955      -0.505      6.92
+------------------------------------------+-------------------------------------------------
+                                    theta |          0.199      -2.530       2.928
+--------------------------------------------------------------------------------------------
+Test of theta = 0: t(14) = 0.16                                          Prob > |t| = 0.8778
+Test of homogeneity: Q = chi2(14) = 444.31                                 Prob > Q = 0.0000
+
+. 
+. * -----------------------------------------------------------------------------
+. * 4. Publication bias (SAGE Ch32; protocol): contour-enhanced funnel plot;
+. *    Egger's test and trim-and-fill only with at least 10 studies
+. * -----------------------------------------------------------------------------
+. meta funnelplot, contours(1 5 10)
+
+  Effect-size label: Effect (pp)
+        Effect size: es
+          Std. err.: se
+              Model: Common effect
+             Method: Inverse-variance
+
+. graph export "$out/fig3_funnel.png", replace width(2400)
+file <G_synthesis>/03_output/fig3_funnel.png saved as PNG format
+
+. graph export "$out/fig3_funnel.pdf", replace
+file <G_synthesis>/03_output/fig3_funnel.pdf saved as PDF format
+
+. 
+. if `nstud' >= 10 {
+.     meta bias, egger
+
+  Effect-size label: Effect (pp)
+        Effect size: es
+          Std. err.: se
+
+Regression-based Egger test for small-study effects
+Random-effects model
+Method: REML
+
+H0: beta1 = 0; no small-study effects
+            beta1 =     -1.28
+      SE of beta1 =     0.783
+                z =     -1.63
+       Prob > |z| =    0.1022
+.     local p_egger = cond(missing(r(p_bias)), r(p), r(p_bias))
+.     post `H' ("Egger test (theta = p-value of the test)") (`k') (`p_egger') ///
+>         (.) (.) (.) (.) (.) (.) (.) (.) (.)
+.     meta trimfill, funnel
+
+  Effect-size label: Effect (pp)
+        Effect size: es
+          Std. err.: se
+
+Nonparametric trim-and-fill analysis of publication bias
+Linear estimator, imputing on the left
+
+Iteration                            Number of studies =     30
+  Model: Random-effects                       observed =     30
+ Method: REML                                  imputed =      0
+
+Pooling
+  Model: Random-effects
+ Method: REML
+
+---------------------------------------------------------------
+             Studies |      Effect (pp)    [95% conf. interval]
+---------------------+-----------------------------------------
+            Observed |            0.284      -1.185       1.752
+  Observed + Imputed |            0.284      -1.185       1.752
+---------------------------------------------------------------
+.     graph export "$out/fig4_trimfill.png", replace width(2400)
+file <G_synthesis>/03_output/fig4_trimfill.png saved as PNG format
+.     graph export "$out/fig4_trimfill.pdf", replace
+file <G_synthesis>/03_output/fig4_trimfill.pdf saved as PDF format
+. }
+
+. else {
+.     display as text "Fewer than 10 studies: no Egger test and no trim-and-fill"
+. }
+
+. 
+. * -----------------------------------------------------------------------------
+. * 5. Sensitivity analyses
+. * -----------------------------------------------------------------------------
+. * 5a. leave one study out (all samples of the study removed together)
+. levelsof study, local(studies) clean
+R0054 R0067 R0144 R0210 R0233 R0347 R0352 R0465 R0530 R0533 R0621 R0735 R0766 R0834 R0875 R0886 R0888 R0943 R0970 R1241 
+> R1247 R1337 R1338 R1378 R1480 R1659 R1766 R1916
+
+. foreach s of local studies {
+  2.     quietly count if study != "`s'"
+  3.     if r(N) >= 3 {
+  4.         quietly meta summarize if study != "`s'", se(khartung) predinterval(95)
+  5.         postmeta `H' "Leave out `s'"
+  6.     }
+  7. }
+
+. 
+. * 5b. excluding studies at high or very high overall risk of bias
+. *     (Session 19: re-run restricted to lower-risk studies)
+. quietly count if rob <= 2
+
+. if r(N) >= 3 {
+.     meta summarize if rob <= 2, se(khartung) predinterval(95)
+
+  Effect-size label: Effect (pp)
+        Effect size: es
+          Std. err.: se
+        Study label: studylab
+
+Meta-analysis summary                                               Number of studies =     20
+Random-effects model                                                Heterogeneity:
+Method: REML                                                                    tau2 = 18.9513
+SE adjustment: Knapp–Hartung                                                  I2 (%) =   98.96
+                                                                                  H2 =   95.73
+
+----------------------------------------------------------------------------------------------
+                                      Study |    Effect (pp)    [95% conf. interval]  % weight
+--------------------------------------------+-------------------------------------------------
+             Demirdogen et al. 2025 [R0210] |         -0.100      -0.492       0.292      5.55
+                 Cerqua et al. 2023 [R0530] |          9.247       6.760      11.733      5.13
+                  Jusko et al. 2026 [R0144] |          2.040       0.374       3.706      5.36
+              Cremaschi et al. 2024 [R0465] |          2.500       1.128       3.872      5.42
+Ruthardt 2023 [R0533] (Democratic governor) |          0.915       0.291       1.539      5.53
+Ruthardt 2023 [R0533] (Republican governor) |          0.127      -0.418       0.672      5.54
+                    Bettermann 2024 [R0352] |         -0.114      -0.516       0.288      5.55
+  Birch 2023 [R0621] (3 estimates combined) |          0.973       0.100       1.846      5.50
+                 Masera et al. 2022 [R0766] |          4.290      -1.590      10.170      3.77
+                 Hilbig et al. 2022 [R0886] |          2.973       1.948       3.998      5.48
+         Neugart et al. 2021 [R0943] (East) |          1.310       0.389       2.231      5.50
+         Neugart et al. 2021 [R0943] (West) |         -0.650      -1.179      -0.121      5.54
+              Sant'Anna et al. 2018 [R1247] |        -17.275     -35.411       0.861      1.01
+               Heersink et al. 2017 [R1378] |        -10.814     -14.068      -7.560      4.86
+                  Bodet et al. 2016 [R1480] |          1.000      -3.000       5.000      4.56
+                Bechtel et al. 2011 [R1916] |          7.140       6.219       8.061      5.50
+                  Melville-Rea 2022 [R0735] |         -3.000      -4.568      -1.432      5.38
+                  Ramos et al. 2020 [R0970] |          4.230       1.390       7.070      5.01
+                    Cavalcanti 2018 [R1337] |         -7.000      -9.940      -4.060      4.97
+   Shaw 2026 [R0067] (9 estimates combined) |         -4.233      -7.543      -0.923      4.83
+--------------------------------------------+-------------------------------------------------
+                                      theta |          0.416      -1.856       2.688
+----------------------------------------------------------------------------------------------
+95% prediction interval for theta: [-9.010, 9.842]
+
+Test of theta = 0: t(19) = 0.38                                            Prob > |t| = 0.7060
+Test of homogeneity: Q = chi2(19) = 435.02                                   Prob > Q = 0.0000
+.     postmeta `H' "Excluding high and very high risk of bias"
+. }
+
+. else display as text "Fewer than three samples at low/some concerns: not run"
+
+. 
+. * 5c. peer-reviewed studies only (SAGE: published vs unpublished)
+. quietly count if peer == 1
+
+. if r(N) >= 3 {
+.     meta summarize if peer == 1, se(khartung) predinterval(95)
+
+  Effect-size label: Effect (pp)
+        Effect size: es
+          Std. err.: se
+        Study label: studylab
+
+Meta-analysis summary                                             Number of studies =     20
+Random-effects model                                              Heterogeneity:
+Method: REML                                                                  tau2 = 18.0544
+SE adjustment: Knapp–Hartung                                                I2 (%) =   98.05
+                                                                                H2 =   51.25
+
+--------------------------------------------------------------------------------------------
+                                    Study |    Effect (pp)    [95% conf. interval]  % weight
+------------------------------------------+-------------------------------------------------
+           Demirdogen et al. 2025 [R0210] |         -0.100      -0.492       0.292      5.52
+               Cerqua et al. 2023 [R0530] |          9.247       6.760      11.733      5.08
+         Acuña-Duarte et al. 2021 [R0834] |         -1.110      -5.618       3.398      4.28
+              Masiero et al. 2021 [R0888] |          5.024       1.282       8.766      4.60
+                Jusko et al. 2026 [R0144] |          2.040       0.374       3.706      5.32
+            Cremaschi et al. 2024 [R0465] |          2.500       1.128       3.872      5.39
+                      Remmer 2014 [R1659] |         -4.199     -10.980       2.582      3.33
+                Velez et al. 2013 [R1766] |          4.000       2.000       6.000      5.23
+Birch 2023 [R0621] (3 estimates combined) |          0.973       0.100       1.846      5.47
+               Masera et al. 2022 [R0766] |          4.290      -1.590      10.170      3.69
+       Neugart et al. 2021 [R0943] (East) |          1.310       0.389       2.231      5.47
+       Neugart et al. 2021 [R0943] (West) |         -0.650      -1.179      -0.121      5.51
+                Bovan et al. 2018 [R1241] |         -1.445      -3.198       0.308      5.30
+             Heersink et al. 2017 [R1378] |        -10.814     -14.068      -7.560      4.80
+                Bodet et al. 2016 [R1480] |          1.000      -3.000       5.000      4.50
+              Bechtel et al. 2011 [R1916] |          7.140       6.219       8.061      5.47
+             Kronborg et al. 2024 [R0347] |         -4.530      -5.706      -3.354      5.43
+                Melville-Rea 2022 [R0735] |         -3.000      -4.568      -1.432      5.34
+           McAllister et al. 2021 [R0875] |         -2.230      -3.955      -0.505      5.31
+                Ramos et al. 2020 [R0970] |          4.230       1.390       7.070      4.96
+------------------------------------------+-------------------------------------------------
+                                    theta |          0.733      -1.368       2.835
+--------------------------------------------------------------------------------------------
+95% prediction interval for theta: [-8.440, 9.906]
+
+Test of theta = 0: t(19) = 0.73                                          Prob > |t| = 0.4742
+Test of homogeneity: Q = chi2(19) = 467.43                                 Prob > Q = 0.0000
+.     postmeta `H' "Peer-reviewed studies only"
+. }
+
+. else display as text "Fewer than three peer-reviewed samples: not run"
+
+. 
+. drop _tagst _tagg _nstud_gov
+
+. 
+. * -----------------------------------------------------------------------------
+. * 6. Dependence checks on the estimate-level file (MAER-Net 2026)
+. *    6a. three-level model: estimates nested in studies (Wald CI)
+. *    6b. for contrast only: all estimates treated as independent, which
+. *        SAGE Ch32 warns understates the standard error
+. * -----------------------------------------------------------------------------
+. use "$data/analysis_meta_estimates.dta", clear
+
+. sort hazfam study estno
+
+. bysort study (estno): gen byte _nest = _N
+
+. replace studylab = studylab + " (" + hazard_type + ", " + elec_date + ")" if _nest > 1
+variable studylab was str36 now str45
+(16 real changes made)
+
+. 
+. meta multilevel es, relevels(study_id est_id) essevariable(se)
+
+Performing EM optimization ...
+
+Performing gradient-based optimization: 
+Iteration 0:  Log restricted-likelihood = -152.96241  (not concave)
+Iteration 1:  Log restricted-likelihood = -121.76957  
+Iteration 2:  Log restricted-likelihood =  -121.2253  
+Iteration 3:  Log restricted-likelihood = -121.22222  
+Iteration 4:  Log restricted-likelihood = -121.22222  
+
+Computing standard errors ...
+
+Multilevel REML meta-analysis                               Number of obs = 40
+
+        Grouping information
+        -------------------------------------------------------------
+                        |     No. of       Observations per group
+         Group variable |     groups    Minimum    Average    Maximum
+        ----------------+--------------------------------------------
+               study_id |         28          1        1.4          9
+                 est_id |         40          1        1.0          1
+        -------------------------------------------------------------
+
+                                                            Wald chi2(0)  =  .
+Log restricted-likelihood = -121.22222                      Prob > chi2   =  .
+
+------------------------------------------------------------------------------
+          es | Coefficient  Std. err.      z    P>|z|     [95% conf. interval]
+-------------+----------------------------------------------------------------
+       _cons |  -.2565763   .8838816    -0.29   0.772    -1.988952      1.4758
+------------------------------------------------------------------------------
+Test of homogeneity: Q_M = chi2(39) = 816.10               Prob > Q_M = 0.0000
+
+-----------------------------------------
+  Random-effects parameters  |   Estimate
+-----------------------------+-----------
+study_id: Identity           |
+                   sd(_cons) |   1.737277
+-----------------------------+-----------
+est_id: Identity             |
+                   sd(_cons) |   4.674402
+-----------------------------------------
+
+. matrix T = r(table)
+
+. post `H' ("Check: three-level model, estimates within studies") (e(N)) ///
+>     (_b[_cons]) (_se[_cons]) (T[5,1]) (T[6,1]) (.) (.) (.) (.) (.) (.)
+
+. 
+. meta set es se, studylabel(studylab) eslabel("Effect (pp)") random(reml)
+
+Meta-analysis setting information
+
+ Study information
+    No. of studies: 40
+       Study label: studylab
+        Study size: N/A
+
+       Effect size
+              Type: <generic>
+             Label: Effect (pp)
+          Variable: es
+
+         Precision
+         Std. err.: se
+                CI: [_meta_cil, _meta_ciu]
+          CI level: 95%
+
+  Model and method
+             Model: Random effects
+            Method: REML
+
+. meta summarize, se(khartung) predinterval(95)
+
+  Effect-size label: Effect (pp)
+        Effect size: es
+          Std. err.: se
+        Study label: studylab
+
+Meta-analysis summary                                                 Number of studies =     40
+Random-effects model                                                  Heterogeneity:
+Method: REML                                                                      tau2 = 25.5170
+SE adjustment: Knapp–Hartung                                                    I2 (%) =   98.80
+                                                                                    H2 =   83.37
+
+------------------------------------------------------------------------------------------------
+                                        Study |    Effect (pp)    [95% conf. interval]  % weight
+----------------------------------------------+-------------------------------------------------
+                      Pezzarossa 2026 [R0054] |         -1.299      -2.726       0.128      2.68
+Shaw 2026 [R0067] (tropical cyclone, 2016-11) |          7.000       1.316      12.684      2.05
+Shaw 2026 [R0067] (tropical cyclone, 2018-11) |        -12.000     -15.724      -8.276      2.39
+Shaw 2026 [R0067] (tropical cyclone, 2020-11) |         -1.800      -7.092       3.492      2.12
+Shaw 2026 [R0067] (tropical cyclone, 2022-11) |         -1.200      -4.924       2.524      2.39
+        Shaw 2026 [R0067] (wildfire, 2016-11) |          2.800       0.644       4.956      2.61
+        Shaw 2026 [R0067] (wildfire, 2018-11) |         -6.000      -7.960      -4.040      2.63
+        Shaw 2026 [R0067] (wildfire, 2020-11) |        -18.300     -21.632     -14.968      2.45
+        Shaw 2026 [R0067] (wildfire, 2022-11) |         -1.400      -3.164       0.364      2.65
+         Shaw 2026 [R0067] (tornado, 2022-11) |         -7.200      -9.356      -5.044      2.61
+                    Jusko et al. 2026 [R0144] |          2.040       0.374       3.706      2.66
+               Demirdogen et al. 2025 [R0210] |         -0.100      -0.492       0.292      2.73
+                        Calacino 2025 [R0233] |          1.170      -0.378       2.718      2.67
+                 Kronborg et al. 2024 [R0347] |         -4.530      -5.706      -3.354      2.69
+                      Bettermann 2024 [R0352] |         -0.114      -0.516       0.288      2.73
+                Cremaschi et al. 2024 [R0465] |          2.500       1.128       3.872      2.68
+                   Cerqua et al. 2023 [R0530] |          9.247       6.760      11.733      2.57
+   Ruthardt 2023 [R0533] (tornado, 1960-2020) |          0.915       0.291       1.539      2.72
+   Ruthardt 2023 [R0533] (tornado, 1960-2020) |          0.127      -0.418       0.672      2.72
+          Birch 2023 [R0621] (flood, 2015-05) |          0.980       0.321       1.639      2.72
+          Birch 2023 [R0621] (flood, 2017-06) |          0.816      -0.221       1.853      2.70
+          Birch 2023 [R0621] (flood, 2019-12) |          1.122       0.199       2.045      2.71
+                    Melville-Rea 2022 [R0735] |         -3.000      -4.568      -1.432      2.67
+                   Masera et al. 2022 [R0766] |          4.290      -1.590      10.170      2.02
+             Acuña-Duarte et al. 2021 [R0834] |         -1.110      -5.618       3.398      2.26
+               McAllister et al. 2021 [R0875] |         -2.230      -3.955      -0.505      2.65
+                   Hilbig et al. 2022 [R0886] |          2.973       1.948       3.998      2.70
+                  Masiero et al. 2021 [R0888] |          5.024       1.282       8.766      2.39
+ Neugart et al. 2021 [R0943] (flood, 2013-09) |         -0.650      -1.179      -0.121      2.72
+ Neugart et al. 2021 [R0943] (flood, 2013-09) |          1.310       0.389       2.231      2.71
+                    Ramos et al. 2020 [R0970] |          4.230       1.390       7.070      2.52
+                    Bovan et al. 2018 [R1241] |         -1.445      -3.198       0.308      2.65
+                Sant'Anna et al. 2018 [R1247] |        -17.275     -35.411       0.861      0.63
+                      Cavalcanti 2018 [R1337] |         -7.000      -9.940      -4.060      2.51
+                         Rudolph 2018 [R1338] |          2.980       1.432       4.528      2.67
+                 Heersink et al. 2017 [R1378] |        -10.814     -14.068      -7.560      2.47
+                    Bodet et al. 2016 [R1480] |          1.000      -3.000       5.000      2.35
+                          Remmer 2014 [R1659] |         -4.199     -10.980       2.582      1.86
+                    Velez et al. 2013 [R1766] |          4.000       2.000       6.000      2.62
+                  Bechtel et al. 2011 [R1916] |          7.140       6.219       8.061      2.71
+----------------------------------------------+-------------------------------------------------
+                                        theta |         -0.652      -2.387       1.082
+------------------------------------------------------------------------------------------------
+95% prediction interval for theta: [-11.025, 9.720]
+
+Test of theta = 0: t(39) = -0.76                                             Prob > |t| = 0.4512
+Test of homogeneity: Q = chi2(39) = 816.10                                     Prob > Q = 0.0000
+
+. postmeta `H' "Contrast: all estimates as independent (not used for inference)"
+
+. 
+. * estimate-level forest plot by hazard family, for display only
+. meta forestplot, se(khartung) subgroup(hazfam)                               ///
+>     nullrefline(favorsleft("Incumbent loses") favorsright("Incumbent gains")) ///
+>     nooverall
+
+  Effect-size label: Effect (pp)
+        Effect size: es
+          Std. err.: se
+        Study label: studylab
+
+. graph export "$out/fig1b_forest_estimates_by_hazard.png", replace width(2400)
+file <G_synthesis>/03_output/fig1b_forest_estimates_by_hazard.png saved as PNG
+    format
+
+. graph export "$out/fig1b_forest_estimates_by_hazard.pdf", replace
+file <G_synthesis>/03_output/fig1b_forest_estimates_by_hazard.pdf saved as PDF
+    format
+
+. 
+. * -----------------------------------------------------------------------------
+. * 7. Results table
+. * -----------------------------------------------------------------------------
+. postclose `H'
+
+. use "$out/results_table.dta", clear
+
+. format theta se ci_lb ci_ub pi_lb pi_ub tau2 Q %9.3f
+
+. format I2 %6.1f
+
+. format p_Q %6.4f
+
+. list, noobs abbreviate(12) sep(0)
+
+  +--------------------------------------------------------------------------------------------------------------------+
+  |                                                        analysis |  k |  theta |    se |   ci_lb |  ci_ub |   pi_lb |
+  |   Main analysis: random effects, one row per independent sample | 30 |  0.284 | 0.782 |  -1.315 |  1.882 |  -7.773 |
+  |--------------------------------------------------------------------------------------------------------------------|
+  |        pi_ub        |          tau2         |          I2         |              Q         |           p_Q         |
+  |        8.340        |        14.859         |        98.2         |        553.949         |        0.0000         |
+  +--------------------------------------------------------------------------------------------------------------------+
+
+  +--------------------------------------------------------------------------------------------------------------------+
+  |                                                        analysis |  k |  theta |    se |   ci_lb |  ci_ub |   pi_lb |
+  |                                 Comparison: common-effect model | 30 |  0.368 | 0.090 |   0.191 |  0.545 |       . |
+  |--------------------------------------------------------------------------------------------------------------------|
+  |        pi_ub        |          tau2         |          I2         |              Q         |           p_Q         |
+  |            .        |             .         |        94.8         |        553.949         |        0.0000         |
+  +--------------------------------------------------------------------------------------------------------------------+
+
+  +--------------------------------------------------------------------------------------------------------------------+
+  |                                                        analysis |  k |  theta |    se |   ci_lb |  ci_ub |   pi_lb |
+  |                Meta-regression: slope per month (theta = slope) | 27 | -0.121 | 0.089 |  -0.305 |  0.062 |       . |
+  |--------------------------------------------------------------------------------------------------------------------|
+  |        pi_ub        |          tau2         |          I2         |              Q         |           p_Q         |
+  |            .        |        15.433         |        98.2         |              .         |             .         |
+  +--------------------------------------------------------------------------------------------------------------------+
+
+  +--------------------------------------------------------------------------------------------------------------------+
+  |                                                        analysis |  k |  theta |    se |   ci_lb |  ci_ub |   pi_lb |
+  |                                        Timing: Within 12 months | 19 |  1.196 | 0.832 |  -0.551 |  2.944 |       . |
+  |--------------------------------------------------------------------------------------------------------------------|
+  |        pi_ub        |          tau2         |          I2         |              Q         |           p_Q         |
+  |            .        |        11.701         |        98.0         |        452.647         |        0.0000         |
+  +--------------------------------------------------------------------------------------------------------------------+
+
+  +--------------------------------------------------------------------------------------------------------------------+
+  |                                                        analysis |  k |  theta |    se |   ci_lb |  ci_ub |   pi_lb |
+  |                                     Timing: More than 12 months |  3 | -2.804 | 4.431 | -21.870 | 16.262 |       . |
+  |--------------------------------------------------------------------------------------------------------------------|
+  |        pi_ub        |          tau2         |          I2         |              Q         |           p_Q         |
+  |            .        |        53.776         |        91.3         |         24.540         |        0.0000         |
+  +--------------------------------------------------------------------------------------------------------------------+
+
+  +--------------------------------------------------------------------------------------------------------------------+
+  |                                                        analysis |  k |  theta |    se |   ci_lb |  ci_ub |   pi_lb |
+  |                                             Office level: Local |  7 | -0.041 | 2.062 |  -5.086 |  5.004 |       . |
+  |--------------------------------------------------------------------------------------------------------------------|
+  |        pi_ub        |          tau2         |          I2         |              Q         |           p_Q         |
+  |            .        |        18.410         |        87.4         |         42.161         |        0.0000         |
+  +--------------------------------------------------------------------------------------------------------------------+
+
+  +--------------------------------------------------------------------------------------------------------------------+
+  |                                                        analysis |  k |  theta |    se |   ci_lb |  ci_ub |   pi_lb |
+  |                                          Office level: Regional |  8 |  0.696 | 0.784 |  -1.158 |  2.550 |       . |
+  |--------------------------------------------------------------------------------------------------------------------|
+  |        pi_ub        |          tau2         |          I2         |              Q         |           p_Q         |
+  |            .        |         3.672         |        95.5         |         66.608         |        0.0000         |
+  +--------------------------------------------------------------------------------------------------------------------+
+
+  +--------------------------------------------------------------------------------------------------------------------+
+  |                                                        analysis |  k |  theta |    se |   ci_lb |  ci_ub |   pi_lb |
+  |                                          Office level: National | 15 |  0.199 | 1.272 |  -2.530 |  2.928 |       . |
+  |--------------------------------------------------------------------------------------------------------------------|
+  |        pi_ub        |          tau2         |          I2         |              Q         |           p_Q         |
+  |            .        |        22.227         |        98.7         |        444.310         |        0.0000         |
+  +--------------------------------------------------------------------------------------------------------------------+
+
+  +--------------------------------------------------------------------------------------------------------------------+
+  |                                                        analysis |  k |  theta |    se |   ci_lb |  ci_ub |   pi_lb |
+  |                        Egger test (theta = p-value of the test) | 30 |  0.102 |     . |       . |      . |       . |
+  |--------------------------------------------------------------------------------------------------------------------|
+  |        pi_ub        |          tau2         |          I2         |              Q         |           p_Q         |
+  |            .        |             .         |           .         |              .         |             .         |
+  +--------------------------------------------------------------------------------------------------------------------+
+
+  +--------------------------------------------------------------------------------------------------------------------+
+  |                                                        analysis |  k |  theta |    se |   ci_lb |  ci_ub |   pi_lb |
+  |                                                 Leave out R0054 | 29 |  0.339 | 0.810 |  -1.320 |  1.997 |  -7.888 |
+  |--------------------------------------------------------------------------------------------------------------------|
+  |        pi_ub        |          tau2         |          I2         |              Q         |           p_Q         |
+  |        8.565        |        15.420         |        98.3         |        548.622         |        0.0000         |
+  +--------------------------------------------------------------------------------------------------------------------+
+
+  +--------------------------------------------------------------------------------------------------------------------+
+  |                                                        analysis |  k |  theta |    se |   ci_lb |  ci_ub |   pi_lb |
+  |                                                 Leave out R0067 | 29 |  0.433 | 0.792 |  -1.191 |  2.056 |  -7.601 |
+  |--------------------------------------------------------------------------------------------------------------------|
+  |        pi_ub        |          tau2         |          I2         |              Q         |           p_Q         |
+  |        8.466        |        14.702         |        98.3         |        546.504         |        0.0000         |
+  +--------------------------------------------------------------------------------------------------------------------+
+
+  +--------------------------------------------------------------------------------------------------------------------+
+  |                                                        analysis |  k |  theta |    se |   ci_lb |  ci_ub |   pi_lb |
+  |                                                 Leave out R0144 | 29 |  0.213 | 0.809 |  -1.444 |  1.871 |  -8.015 |
+  |--------------------------------------------------------------------------------------------------------------------|
+  |        pi_ub        |          tau2         |          I2         |              Q         |           p_Q         |
+  |        8.441        |        15.427         |        98.3         |        550.037         |        0.0000         |
+  +--------------------------------------------------------------------------------------------------------------------+
+
+  +--------------------------------------------------------------------------------------------------------------------+
+  |                                                        analysis |  k |  theta |    se |   ci_lb |  ci_ub |   pi_lb |
+  |                                                 Leave out R0210 | 29 |  0.293 | 0.813 |  -1.372 |  1.957 |  -7.973 |
+  |--------------------------------------------------------------------------------------------------------------------|
+  |        pi_ub        |          tau2         |          I2         |              Q         |           p_Q         |
+  |        8.558        |        15.566         |        98.0         |        547.063         |        0.0000         |
+  +--------------------------------------------------------------------------------------------------------------------+
+
+  +--------------------------------------------------------------------------------------------------------------------+
+  |                                                        analysis |  k |  theta |    se |   ci_lb |  ci_ub |   pi_lb |
+  |                                                 Leave out R0233 | 29 |  0.245 | 0.811 |  -1.417 |  1.907 |  -8.010 |
+  |--------------------------------------------------------------------------------------------------------------------|
+  |        pi_ub        |          tau2         |          I2         |              Q         |           p_Q         |
+  |        8.499        |        15.526         |        98.3         |        552.906         |        0.0000         |
+  +--------------------------------------------------------------------------------------------------------------------+
+
+  +--------------------------------------------------------------------------------------------------------------------+
+  |                                                        analysis |  k |  theta |    se |   ci_lb |  ci_ub |   pi_lb |
+  |                                                 Leave out R0347 | 29 |  0.473 | 0.788 |  -1.142 |  2.088 |  -7.474 |
+  |--------------------------------------------------------------------------------------------------------------------|
+  |        pi_ub        |          tau2         |          I2         |              Q         |           p_Q         |
+  |        8.419        |        14.378         |        98.2         |        485.756         |        0.0000         |
+  +--------------------------------------------------------------------------------------------------------------------+
+
+  +--------------------------------------------------------------------------------------------------------------------+
+  |                                                        analysis |  k |  theta |    se |   ci_lb |  ci_ub |   pi_lb |
+  |                                                 Leave out R0352 | 29 |  0.293 | 0.813 |  -1.372 |  1.958 |  -7.972 |
+  |--------------------------------------------------------------------------------------------------------------------|
+  |        pi_ub        |          tau2         |          I2         |              Q         |           p_Q         |
+  |        8.558        |        15.565         |        98.0         |        547.081         |        0.0000         |
+  +--------------------------------------------------------------------------------------------------------------------+
+
+  +--------------------------------------------------------------------------------------------------------------------+
+  |                                                        analysis |  k |  theta |    se |   ci_lb |  ci_ub |   pi_lb |
+  |                                                 Leave out R0465 | 29 |  0.195 | 0.807 |  -1.459 |  1.849 |  -8.013 |
+  |--------------------------------------------------------------------------------------------------------------------|
+  |        pi_ub        |          tau2         |          I2         |              Q         |           p_Q         |
+  |        8.404        |        15.352         |        98.3         |        544.518         |        0.0000         |
+  +--------------------------------------------------------------------------------------------------------------------+
+
+  +--------------------------------------------------------------------------------------------------------------------+
+  |                                                        analysis |  k |  theta |    se |   ci_lb |  ci_ub |   pi_lb |
+  |                                                 Leave out R0530 | 29 | -0.008 | 0.734 |  -1.511 |  1.495 |  -7.368 |
+  |--------------------------------------------------------------------------------------------------------------------|
+  |        pi_ub        |          tau2         |          I2         |              Q         |           p_Q         |
+  |        7.352        |        12.329         |        97.9         |        504.730         |        0.0000         |
+  +--------------------------------------------------------------------------------------------------------------------+
+
+  +--------------------------------------------------------------------------------------------------------------------+
+  |                                                        analysis |  k |  theta |    se |   ci_lb |  ci_ub |   pi_lb |
+  |                                                 Leave out R0533 | 28 |  0.252 | 0.846 |  -1.484 |  1.987 |  -8.236 |
+  |--------------------------------------------------------------------------------------------------------------------|
+  |        pi_ub        |          tau2         |          I2         |              Q         |           p_Q         |
+  |        8.739        |        16.335         |        98.1         |        550.202         |        0.0000         |
+  +--------------------------------------------------------------------------------------------------------------------+
+
+  +--------------------------------------------------------------------------------------------------------------------+
+  |                                                        analysis |  k |  theta |    se |   ci_lb |  ci_ub |   pi_lb |
+  |                                                 Leave out R0621 | 29 |  0.251 | 0.812 |  -1.413 |  1.915 |  -8.011 |
+  |--------------------------------------------------------------------------------------------------------------------|
+  |        pi_ub        |          tau2         |          I2         |              Q         |           p_Q         |
+  |        8.514        |        15.556         |        98.3         |        552.028         |        0.0000         |
+  +--------------------------------------------------------------------------------------------------------------------+
+
+  +--------------------------------------------------------------------------------------------------------------------+
+  |                                                        analysis |  k |  theta |    se |   ci_lb |  ci_ub |   pi_lb |
+  |                                                 Leave out R0735 | 29 |  0.406 | 0.801 |  -1.236 |  2.047 |  -7.712 |
+  |--------------------------------------------------------------------------------------------------------------------|
+  |        pi_ub        |          tau2         |          I2         |              Q         |           p_Q         |
+  |        8.524        |        15.012         |        98.3         |        535.994         |        0.0000         |
+  +--------------------------------------------------------------------------------------------------------------------+
+
+  +--------------------------------------------------------------------------------------------------------------------+
+  |                                                        analysis |  k |  theta |    se |   ci_lb |  ci_ub |   pi_lb |
+  |                                                 Leave out R0766 | 29 |  0.185 | 0.797 |  -1.447 |  1.817 |  -7.937 |
+  |--------------------------------------------------------------------------------------------------------------------|
+  |        pi_ub        |          tau2         |          I2         |              Q         |           p_Q         |
+  |        8.308        |        15.036         |        98.3         |        552.239         |        0.0000         |
+  +--------------------------------------------------------------------------------------------------------------------+
+
+  +--------------------------------------------------------------------------------------------------------------------+
+  |                                                        analysis |  k |  theta |    se |   ci_lb |  ci_ub |   pi_lb |
+  |                                                 Leave out R0834 | 29 |  0.320 | 0.807 |  -1.333 |  1.973 |  -7.883 |
+  |--------------------------------------------------------------------------------------------------------------------|
+  |        pi_ub        |          tau2         |          I2         |              Q         |           p_Q         |
+  |        8.522        |        15.330         |        98.3         |        553.536         |        0.0000         |
+  +--------------------------------------------------------------------------------------------------------------------+
+
+  +--------------------------------------------------------------------------------------------------------------------+
+  |                                                        analysis |  k |  theta |    se |   ci_lb |  ci_ub |   pi_lb |
+  |                                                 Leave out R0875 | 29 |  0.374 | 0.806 |  -1.277 |  2.025 |  -7.802 |
+  |--------------------------------------------------------------------------------------------------------------------|
+  |        pi_ub        |          tau2         |          I2         |              Q         |           p_Q         |
+  |        8.550        |        15.229         |        98.3         |        545.139         |        0.0000         |
+  +--------------------------------------------------------------------------------------------------------------------+
+
+  +--------------------------------------------------------------------------------------------------------------------+
+  |                                                        analysis |  k |  theta |    se |   ci_lb |  ci_ub |   pi_lb |
+  |                                                 Leave out R0886 | 29 |  0.177 | 0.805 |  -1.473 |  1.826 |  -8.004 |
+  |--------------------------------------------------------------------------------------------------------------------|
+  |        pi_ub        |          tau2         |          I2         |              Q         |           p_Q         |
+  |        8.358        |        15.248         |        98.3         |        528.383         |        0.0000         |
+  +--------------------------------------------------------------------------------------------------------------------+
+
+  +--------------------------------------------------------------------------------------------------------------------+
+  |                                                        analysis |  k |  theta |    se |   ci_lb |  ci_ub |   pi_lb |
+  |                                                 Leave out R0888 | 29 |  0.136 | 0.791 |  -1.485 |  1.757 |  -7.914 |
+  |--------------------------------------------------------------------------------------------------------------------|
+  |        pi_ub        |          tau2         |          I2         |              Q         |           p_Q         |
+  |        8.186        |        14.767         |        98.3         |        547.988         |        0.0000         |
+  +--------------------------------------------------------------------------------------------------------------------+
+
+  +--------------------------------------------------------------------------------------------------------------------+
+  |                                                        analysis |  k |  theta |    se |   ci_lb |  ci_ub |   pi_lb |
+  |                                                 Leave out R0943 | 28 |  0.268 | 0.844 |  -1.464 |  2.000 |  -8.198 |
+  |--------------------------------------------------------------------------------------------------------------------|
+  |        pi_ub        |          tau2         |          I2         |              Q         |           p_Q         |
+  |        8.734        |        16.252         |        98.2         |        534.808         |        0.0000         |
+  +--------------------------------------------------------------------------------------------------------------------+
+
+  +--------------------------------------------------------------------------------------------------------------------+
+  |                                                        analysis |  k |  theta |    se |   ci_lb |  ci_ub |   pi_lb |
+  |                                                 Leave out R0970 | 29 |  0.148 | 0.797 |  -1.485 |  1.780 |  -7.949 |
+  |--------------------------------------------------------------------------------------------------------------------|
+  |        pi_ub        |          tau2         |          I2         |              Q         |           p_Q         |
+  |        8.244        |        14.936         |        98.3         |        546.819         |        0.0000         |
+  +--------------------------------------------------------------------------------------------------------------------+
+
+  +--------------------------------------------------------------------------------------------------------------------+
+  |                                                        analysis |  k |  theta |    se |   ci_lb |  ci_ub |   pi_lb |
+  |                                                 Leave out R1241 | 29 |  0.343 | 0.809 |  -1.314 |  2.001 |  -7.875 |
+  |--------------------------------------------------------------------------------------------------------------------|
+  |        pi_ub        |          tau2         |          I2         |              Q         |           p_Q         |
+  |        8.562        |        15.389         |        98.3         |        549.796         |        0.0000         |
+  +--------------------------------------------------------------------------------------------------------------------+
+
+  +--------------------------------------------------------------------------------------------------------------------+
+  |                                                        analysis |  k |  theta |    se |   ci_lb |  ci_ub |   pi_lb |
+  |                                                 Leave out R1247 | 29 |  0.383 | 0.757 |  -1.168 |  1.934 |  -7.618 |
+  |--------------------------------------------------------------------------------------------------------------------|
+  |        pi_ub        |          tau2         |          I2         |              Q         |           p_Q         |
+  |        8.384        |        14.631         |        98.3         |        550.313         |        0.0000         |
+  +--------------------------------------------------------------------------------------------------------------------+
+
+  +--------------------------------------------------------------------------------------------------------------------+
+  |                                                        analysis |  k |  theta |    se |   ci_lb |  ci_ub |   pi_lb |
+  |                                                 Leave out R1337 | 29 |  0.542 | 0.762 |  -1.018 |  2.103 |  -7.131 |
+  |--------------------------------------------------------------------------------------------------------------------|
+  |        pi_ub        |          tau2         |          I2         |              Q         |           p_Q         |
+  |        8.216        |        13.406         |        98.1         |        529.732         |        0.0000         |
+  +--------------------------------------------------------------------------------------------------------------------+
+
+  +--------------------------------------------------------------------------------------------------------------------+
+  |                                                        analysis |  k |  theta |    se |   ci_lb |  ci_ub |   pi_lb |
+  |                                                 Leave out R1338 | 29 |  0.179 | 0.805 |  -1.470 |  1.828 |  -8.001 |
+  |--------------------------------------------------------------------------------------------------------------------|
+  |        pi_ub        |          tau2         |          I2         |              Q         |           p_Q         |
+  |        8.359        |        15.246         |        98.3         |        542.875         |        0.0000         |
+  +--------------------------------------------------------------------------------------------------------------------+
+
+  +--------------------------------------------------------------------------------------------------------------------+
+  |                                                        analysis |  k |  theta |    se |   ci_lb |  ci_ub |   pi_lb |
+  |                                                 Leave out R1378 | 29 |  0.676 | 0.697 |  -0.752 |  2.104 |  -6.307 |
+  |--------------------------------------------------------------------------------------------------------------------|
+  |        pi_ub        |          tau2         |          I2         |              Q         |           p_Q         |
+  |        7.659        |        11.097         |        97.7         |        508.437         |        0.0000         |
+  +--------------------------------------------------------------------------------------------------------------------+
+
+  +--------------------------------------------------------------------------------------------------------------------+
+  |                                                        analysis |  k |  theta |    se |   ci_lb |  ci_ub |   pi_lb |
+  |                                                 Leave out R1480 | 29 |  0.257 | 0.809 |  -1.400 |  1.914 |  -7.969 |
+  |--------------------------------------------------------------------------------------------------------------------|
+  |        pi_ub        |          tau2         |          I2         |              Q         |           p_Q         |
+  |        8.483        |        15.418         |        98.3         |        553.853         |        0.0000         |
+  +--------------------------------------------------------------------------------------------------------------------+
+
+  +--------------------------------------------------------------------------------------------------------------------+
+  |                                                        analysis |  k |  theta |    se |   ci_lb |  ci_ub |   pi_lb |
+  |                                                 Leave out R1659 | 29 |  0.379 | 0.794 |  -1.248 |  2.006 |  -7.715 |
+  |--------------------------------------------------------------------------------------------------------------------|
+  |        pi_ub        |          tau2         |          I2         |              Q         |           p_Q         |
+  |        8.473        |        14.931         |        98.3         |        552.206         |        0.0000         |
+  +--------------------------------------------------------------------------------------------------------------------+
+
+  +--------------------------------------------------------------------------------------------------------------------+
+  |                                                        analysis |  k |  theta |    se |   ci_lb |  ci_ub |   pi_lb |
+  |                                                 Leave out R1766 | 29 |  0.147 | 0.799 |  -1.489 |  1.782 |  -7.959 |
+  |--------------------------------------------------------------------------------------------------------------------|
+  |        pi_ub        |          tau2         |          I2         |              Q         |           p_Q         |
+  |        8.253        |        14.969         |        98.3         |        541.182         |        0.0000         |
+  +--------------------------------------------------------------------------------------------------------------------+
+
+  +--------------------------------------------------------------------------------------------------------------------+
+  |                                                        analysis |  k |  theta |    se |   ci_lb |  ci_ub |   pi_lb |
+  |                                                 Leave out R1916 | 29 |  0.030 | 0.763 |  -1.532 |  1.593 |  -7.615 |
+  |--------------------------------------------------------------------------------------------------------------------|
+  |        pi_ub        |          tau2         |          I2         |              Q         |           p_Q         |
+  |        7.676        |        13.301         |        98.0         |        338.398         |        0.0000         |
+  +--------------------------------------------------------------------------------------------------------------------+
+
+  +--------------------------------------------------------------------------------------------------------------------+
+  |                                                        analysis |  k |  theta |    se |   ci_lb |  ci_ub |   pi_lb |
+  |                       Excluding high and very high risk of bias | 20 |  0.416 | 1.086 |  -1.856 |  2.688 |  -9.010 |
+  |--------------------------------------------------------------------------------------------------------------------|
+  |        pi_ub        |          tau2         |          I2         |              Q         |           p_Q         |
+  |        9.842        |        18.951         |        99.0         |        435.017         |        0.0000         |
+  +--------------------------------------------------------------------------------------------------------------------+
+
+  +--------------------------------------------------------------------------------------------------------------------+
+  |                                                        analysis |  k |  theta |    se |   ci_lb |  ci_ub |   pi_lb |
+  |                                      Peer-reviewed studies only | 20 |  0.733 | 1.004 |  -1.368 |  2.835 |  -8.440 |
+  |--------------------------------------------------------------------------------------------------------------------|
+  |        pi_ub        |          tau2         |          I2         |              Q         |           p_Q         |
+  |        9.906        |        18.054         |        98.0         |        467.431         |        0.0000         |
+  +--------------------------------------------------------------------------------------------------------------------+
+
+  +--------------------------------------------------------------------------------------------------------------------+
+  |                                                        analysis |  k |  theta |    se |   ci_lb |  ci_ub |   pi_lb |
+  |              Check: three-level model, estimates within studies | 40 | -0.257 | 0.884 |  -1.989 |  1.476 |       . |
+  |--------------------------------------------------------------------------------------------------------------------|
+  |        pi_ub        |          tau2         |          I2         |              Q         |           p_Q         |
+  |            .        |             .         |           .         |              .         |             .         |
+  +--------------------------------------------------------------------------------------------------------------------+
+
+  +--------------------------------------------------------------------------------------------------------------------+
+  |                                                        analysis |  k |  theta |    se |   ci_lb |  ci_ub |   pi_lb |
+  | Contrast: all estimates as independent (not used for inference) | 40 | -0.652 | 0.857 |  -2.387 |  1.082 | -11.025 |
+  |--------------------------------------------------------------------------------------------------------------------|
+  |        pi_ub        |          tau2         |          I2         |              Q         |           p_Q         |
+  |        9.720        |        25.517         |        98.8         |        816.098         |        0.0000         |
+  +--------------------------------------------------------------------------------------------------------------------+
+
+. export delimited using "$out/results_table.csv", replace
+file <G_synthesis>/03_output/results_table.csv saved
+
+. 
+end of do-file
+
+. do "$code/03_swim.do"
+
+. * =============================================================================
+. * 03_swim.do
+. * Synthesis without meta-analysis (SWiM; Campbell et al., 2020) for every
+. * included estimate that cannot be pooled: table, effect-direction plot
+. * ordered by risk of bias, two-sided sign test on the direction of effects.
+. * Vote counting by statistical significance is not used.
+. * Called by 00_master.do (globals $data, $out).
+. * =============================================================================
+. 
+. use "$data/analysis_swim.dta", clear
+
+. 
+. * direction of each estimate (as extracted, regardless of significance)
+. gen byte dir = .
+(30 missing values generated)
+
+. replace dir =  1 if direction == "incumbent gains"
+(10 real changes made)
+
+. replace dir = -1 if direction == "incumbent loses"
+(19 real changes made)
+
+. replace dir =  0 if direction == "no effect reported"
+(1 real change made)
+
+. assert !missing(dir)
+
+. 
+. * -----------------------------------------------------------------------------
+. * 1. SWiM table (one row per estimate, ordered by risk of bias), including
+. *    the estimates removed by the overlap rule (drop_overlap = 1)
+. * -----------------------------------------------------------------------------
+. sort rob study estno
+
+. export delimited study estno studylab country gov_level hazard_family    ///
+>     hazard_type exposure method months_raw direction significance        ///
+>     tab_no tab_col page rob_overall overlap_group drop_overlap            ///
+>     using "$out/swim_table.csv", replace
+file <G_synthesis>/03_output/swim_table.csv saved
+
+. 
+. * -----------------------------------------------------------------------------
+. * Independent samples (protocol: unit of analysis = the independent sample in
+. * both syntheses). Estimates removed by the overlap rule are dropped; the
+. * estimates of one sample (same study, same units) give one direction, and a
+. * sample whose estimates disagree, or whose study reports no direction, is
+. * shown in the plot but left out of the sign test (Session 19: estimates of
+. * the same study are not independent).
+. * -----------------------------------------------------------------------------
+. keep if !drop_overlap
+(9 observations deleted)
+
+. assert sample_id != ""
+
+. bysort sample_id: egen byte _dmin = min(dir)
+
+. bysort sample_id: egen byte _dmax = max(dir)
+
+. gen byte dir_sample = cond(_dmin == _dmax, _dmin, 9)
+
+. label define dir -1 "Incumbent loses" 0 "No direction reported" ///
+>                   1 "Incumbent gains" 9 "Estimates disagree"
+
+. label values dir dir_sample dir
+
+. drop _dmin _dmax
+
+. 
+. * -----------------------------------------------------------------------------
+. * 2. Sign test on the direction of effects (two-sided), one vote per sample
+. * -----------------------------------------------------------------------------
+. egen byte _tag = tag(sample_id)
+
+. keep if _tag
+(1 observation deleted)
+
+. drop _tag
+
+. 
+. count
+  20
+
+. local nst = r(N)
+
+. count if dir_sample == 1
+  8
+
+. local gains = r(N)
+
+. count if dir_sample == -1
+  11
+
+. local losses = r(N)
+
+. count if inlist(dir_sample, 0, 9)
+  1
+
+. local other = r(N)
+
+. local n = `gains' + `losses'
+
+. 
+. display as result "SWiM samples: `nst'  gains: `gains'  losses: `losses'" ///
+>     "  no direction or disagreeing: `other'"
+SWiM samples: 20  gains: 8  losses: 11  no direction or disagreeing: 1
+
+. 
+. bitesti `n' `gains' 0.5
+
+Binomial probability test
+
+            N   Observed k   Expected k   Assumed p   Observed p
+----------------------------------------------------------------
+           19            8          9.5     0.50000      0.42105
+
+  Pr(k >= 8)            = 0.820358  (one-sided test)
+  Pr(k <= 8)            = 0.323803  (one-sided test)
+  Pr(k <= 8 or k >= 11) = 0.647606  (two-sided test)
+
+. local p_sign = r(p)
+
+. cii proportions `n' `gains', exact
+
+                                                            Binomial exact   
+    Variable |        Obs  Proportion    Std. err.       [95% conf. interval]
+-------------+---------------------------------------------------------------
+             |         19    .4210526     .113269        .2025214    .6650022
+
+. local share = r(proportion)
+
+. local lb    = r(lb)
+
+. local ub    = r(ub)
+
+. 
+. preserve
+
+.     clear
+
+.     set obs 1
+Number of observations (_N) was 0, now 1.
+
+.     gen int samples          = `nst'
+
+.     gen int gains            = `gains'
+
+.     gen int losses           = `losses'
+
+.     gen int not_classifiable = `other'
+
+.     gen double share_gains   = `share'
+
+.     gen double share_lb      = `lb'
+
+.     gen double share_ub      = `ub'
+
+.     gen double p_sign_test   = `p_sign'
+
+.     list, noobs
+
+  +------------------------------------------------------------------------------------+
+  | samples   gains   losses   not_cl~e   share_g~s    share_lb    share_ub   p_sign~t |
+  |------------------------------------------------------------------------------------|
+  |      20       8       11          1   .42105263   .20252144   .66500216   .6476059 |
+  +------------------------------------------------------------------------------------+
+
+.     export delimited using "$out/swim_sign_test.csv", replace
+file <G_synthesis>/03_output/swim_sign_test.csv saved
+
+. restore
+
+. 
+. * -----------------------------------------------------------------------------
+. * 3. Effect-direction plot: one marker per independent sample, ordered by
+. *    risk of bias (low at the top), position = direction, colour = risk of
+. *    bias; the middle position holds samples with no reported direction
+. *    (dir 0) or with estimates pointing in different directions (dir 9)
+. * -----------------------------------------------------------------------------
+. sort rob study
+
+. gen int order = _N - _n + 1
+
+. forvalues i = 1/`=_N' {
+  2.     local lab = studylab[`i']
+  3.     local o   = order[`i']
+  4.     label define ordl `o' `"`lab'"', add
+  5. }
+
+. label values order ordl
+
+. 
+. gen double xpos = dir_sample
+
+. replace xpos = 0 if dir_sample == 9
+(0 real changes made)
+
+. 
+. local col1 "forest_green"
+
+. local col2 "gold"
+
+. local col3 "orange_red"
+
+. local col4 "maroon"
+
+. local lab1 "Low"
+
+. local lab2 "Some concerns"
+
+. local lab3 "High"
+
+. local lab4 "Very high"
+
+. 
+. local plots ""
+
+. local leg ""
+
+. local j = 0
+
+. forvalues r = 1/4 {
+  2.     quietly count if rob == `r'
+  3.     if r(N) > 0 {
+  4.         local ++j
+  5.         local plots `"`plots' (scatter order xpos if rob == `r', msymbol(O) msize(medlarge) mcolor(`col`r''))"'
+  6.         local leg `"`leg' `j' "`lab`r''""'
+  7.     }
+  8. }
+
+. 
+. twoway `plots',                                                           ///
+>     ylabel(1(1)`=_N', valuelabel angle(0) labsize(vsmall) nogrid)          ///
+>     xlabel(-1 `""Incumbent" "loses""' 0 `""No clear" "direction""' ///
+>         1 `""Incumbent" "gains""', labsize(small))                         ///
+>     xscale(range(-1.6 1.6)) ytitle("") xtitle("")                          ///
+>     legend(order(`leg') title("Risk of bias", size(small)) rows(1)         ///
+>         position(6) size(small))                                           ///
+>     title("Effect direction, SWiM samples (n = `=_N')", size(small)        ///
+>         position(11))                                                      ///
+>     note("One marker per independent sample (overlapping samples removed by the protocol rule)," ///
+>          "ordered by overall risk of bias (ROBINS-E), lowest at the top.", ///
+>         size(vsmall))                                                      ///
+>     graphregion(margin(l+8 r+3)) plotregion(margin(l+2 r+2)) xsize(8) ysize(10)
+
+. graph export "$out/fig6_effect_direction.png", replace width(2400)
+file <G_synthesis>/03_output/fig6_effect_direction.png saved as PNG format
+
+. graph export "$out/fig6_effect_direction.pdf", replace
+file <G_synthesis>/03_output/fig6_effect_direction.pdf saved as PDF format
+
+. 
+end of do-file
+
+. 
+. display as text "Synthesis run finished: `c(current_date)' `c(current_time)'"
+Synthesis run finished: 27 Nov 2026 21:35:24
+
+. log close
+      name:  <unnamed>
+       log:  <G_synthesis>/03_output/synthesis_log.log
+  log type:  text
+ closed on:  27 Nov 2026, 21:35:24
+------------------------------------------------------------------------------------------------------------------------

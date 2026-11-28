@@ -1,0 +1,59 @@
+study,rob_d1,rob_d2,rob_d3,rob_d4,rob_d5,rob_d6,rob_d7,rob_overall,rated_by,rerated,source
+R0054,high,low,low,low,some concerns,some concerns,low,high,GP,0,first rater
+R0067,some concerns,some concerns,some concerns,low,some concerns,low,some concerns,some concerns,JM,0,first rater
+R0117,high,some concerns,high,low,some concerns,some concerns,some concerns,high,JM,0,first rater
+R0121,some concerns,some concerns,some concerns,low,some concerns,low,some concerns,some concerns,JM,0,first rater
+R0123,some concerns,low,low,low,some concerns,low,some concerns,some concerns,MM,0,first rater
+R0124,some concerns,low,high,some concerns,some concerns,low,some concerns,high,GP,1,agreed after re-rating (D3)
+R0130,some concerns,low,low,low,low,some concerns,low,some concerns,MM,0,first rater
+R0139,some concerns,high,some concerns,low,some concerns,low,some concerns,high,JM,0,first rater
+R0144,some concerns,some concerns,low,low,low,low,some concerns,some concerns,MM,0,first rater
+R0148,high,some concerns,low,low,low,low,some concerns,high,FC,1,first rater
+R0210,some concerns,some concerns,low,low,low,some concerns,some concerns,some concerns,GP,1,first rater
+R0215,some concerns,some concerns,some concerns,some concerns,some concerns,low,high,high,GP,0,first rater
+R0233,high,high,high,low,some concerns,some concerns,some concerns,high,JM,0,first rater
+R0236,low,low,some concerns,some concerns,some concerns,some concerns,some concerns,some concerns,ES,0,first rater
+R0238,some concerns,low,low,low,some concerns,low,some concerns,some concerns,FC,0,first rater
+R0306,high,some concerns,some concerns,low,low,some concerns,low,high,FC,0,first rater
+R0347,high,some concerns,low,low,low,low,some concerns,high,GP,0,first rater
+R0352,some concerns,some concerns,low,low,some concerns,low,low,some concerns,MM,0,first rater
+R0357,some concerns,low,high,low,low,low,some concerns,high,FC,0,first rater
+R0465,low,low,low,low,low,some concerns,low,some concerns,FC,1,first rater
+R0530,some concerns,low,low,low,some concerns,some concerns,some concerns,some concerns,ES,0,first rater
+R0533,low,some concerns,some concerns,some concerns,some concerns,low,some concerns,some concerns,ES,0,first rater
+R0556,high,some concerns,low,low,some concerns,low,low,high,GP,0,first rater
+R0570,some concerns,some concerns,low,some concerns,some concerns,some concerns,high,high,GP,1,agreed after re-rating (D7)
+R0571,some concerns,some concerns,some concerns,some concerns,low,low,some concerns,some concerns,FC,0,first rater
+R0596,some concerns,some concerns,low,high,some concerns,low,some concerns,high,MM,1,first rater
+R0621,some concerns,some concerns,low,low,low,low,some concerns,some concerns,GP,0,first rater
+R0730,some concerns,some concerns,low,low,low,low,some concerns,some concerns,FC,1,agreed after re-rating (D7)
+R0735,some concerns,low,some concerns,low,some concerns,some concerns,some concerns,some concerns,JM,0,first rater
+R0766,some concerns,some concerns,some concerns,low,some concerns,low,some concerns,some concerns,JM,0,first rater
+R0820,some concerns,low,low,low,some concerns,some concerns,some concerns,some concerns,GP,0,first rater
+R0834,some concerns,low,high,low,some concerns,low,some concerns,high,ES,0,first rater
+R0875,high,some concerns,low,low,low,some concerns,some concerns,high,FC,0,first rater
+R0886,some concerns,some concerns,low,low,low,low,some concerns,some concerns,ES,1,first rater
+R0888,some concerns,low,high,high,some concerns,low,some concerns,high,JM,0,first rater
+R0943,low,low,low,low,low,low,low,low,MM,0,first rater
+R0970,low,low,some concerns,low,low,low,some concerns,some concerns,JM,0,first rater
+R1239,some concerns,some concerns,some concerns,high,some concerns,some concerns,some concerns,high,ES,1,first rater
+R1241,some concerns,high,some concerns,low,some concerns,low,some concerns,high,ES,0,first rater
+R1247,some concerns,some concerns,some concerns,low,some concerns,low,some concerns,some concerns,MM,1,first rater
+R1337,some concerns,some concerns,low,low,low,some concerns,some concerns,some concerns,MM,0,first rater
+R1338,some concerns,high,low,low,low,some concerns,some concerns,high,ES,0,first rater
+R1340,some concerns,some concerns,high,very high,some concerns,low,low,very high,FC,0,first rater
+R1378,some concerns,some concerns,some concerns,some concerns,some concerns,low,some concerns,some concerns,ES,0,first rater
+R1480,some concerns,some concerns,some concerns,low,some concerns,low,some concerns,some concerns,JM,0,first rater
+R1549,high,low,low,low,low,low,some concerns,high,GP,0,first rater
+R1659,some concerns,low,low,some concerns,high,some concerns,some concerns,high,MM,0,first rater
+R1766,some concerns,high,some concerns,low,low,low,some concerns,high,JM,0,first rater
+R1818,low,some concerns,low,low,low,some concerns,low,some concerns,MM,0,first rater
+R1916,low,some concerns,low,low,low,low,low,some concerns,FC,0,first rater
+R1924,some concerns,some concerns,high,low,some concerns,low,some concerns,high,GP,1,agreed after re-rating (D3)
+R1938,high,low,low,low,high,some concerns,high,high,GP,1,first rater
+R1959,high,low,low,some concerns,some concerns,some concerns,some concerns,high,ES,0,first rater
+R2001,some concerns,some concerns,low,some concerns,low,low,low,some concerns,FC,0,first rater
+R2056,some concerns,some concerns,low,high,some concerns,low,some concerns,high,JM,0,first rater
+R2094,some concerns,some concerns,low,low,low,low,some concerns,some concerns,GP,0,first rater
+R2428,high,some concerns,low,low,some concerns,low,low,high,MM,0,first rater
+R2438,some concerns,some concerns,some concerns,high,some concerns,some concerns,some concerns,high,ES,0,first rater

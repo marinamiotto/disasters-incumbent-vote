@@ -1,0 +1,101 @@
+ID;Q1;Q2;Q3;DECISION;CODE;TAG;REASON
+R0601;N;N;N;E;T1;none;AI survey: 'We provide an extensive survey of Artificial Intelligence research' on microblog data, with no election analysis.
+R0602;Y;N;N;E;T2;none;Studies ionospheric anomalies 'before New Zealand earthquake' as precursors, not the effect of an earthquake on an election.
+R0603;N;N;N;E;T1;none;Descriptive book section about Joubert Park, where 'flooded with migrants' is metaphorical.
+R0604;N;N;N;E;T1;none;Qualitative case where 'This research centers on' an innovation campus, incumbents are water utilities and drought is only context.
+R0605;N;N;N;E;T1;none;Essay on senior international officers, where 'opened the floodgates' is metaphorical.
+R0606;N;N;N;E;T1;none;Historical narrative on satellite programs 'In the wake of Hurricane Sandy', with no electoral outcome.
+R0607;Y;?;Y;U;;none;Combines 'remotely sensed measure of drought' with transfers and finds no evidence of 'increasing the vote of ruling party candidates'.
+R0608;Y;N;N;E;T2;none;Time series of 'daily reports of COVID-19 cases' and tweets, and a pandemic is not an eligible hazard.
+R0609;Y;N;N;E;T2;none;Survey on 'resistance to governmental apology', where 'the 1923 Kanto Earthquake' is historical context, not an electoral effect.
+R0610;N;N;?;E;T1;none;Chapter on CDU/CSU campaign problems, where 'The election was a disaster' is metaphorical.
+R0611;Y;Y;N;E;T3;none;Outcome is approval: 'Do natural disasters affect presidential approval ratings?' using typhoons and windstorms.
+R0612;Y;Y;N;E;T3;none;Outcome is 'relative house prices' after 'Hurricane Katrina-induced displacement', with no election.
+R0613;?;N;N;E;T2;none;'disaster narratives' are metaphorical, and the crisis studied is 'the Russian invasion of Ukraine'.
+R0614;N;N;N;E;T1;none;Single-case discourse study of metaphors, where 'a cyclone that would spell doom' is metaphorical.
+R0615;N;N;N;E;T1;none;Constitutional law analysis of 'postponing regional elections during the COVID-19 pandemic'.
+R0616;N;N;N;E;T1;none;Paper 'critically examines the role of the bar and the bench', where 'stormy billows' is metaphorical.
+R0617;Y;N;N;E;T2;none;The ferry 'Sewŏl, sank', which is a man-made disaster, and the outcome is Facebook emotions, not votes.
+R0618;Y;N;N;E;T2;none;Studies 'the accuracy of the IMF's crisis assessments', where disasters are only a source of nowcast error.
+R0619;N;N;N;E;T1;none;Discourse analysis from 'the survey of reports published on websites', with no hazard event or vote data.
+R0620;N;N;N;E;T1;none;'A system dynamics model was constructed' for peatland fire policy scenarios, a simulation without elections.
+R0621;Y;Y;Y;I;;none;Uses 'difference-in-differences' on 'flooding' and 'electoral outcomes' across three general elections, testing 'blind retrospection and rally-round-the-leader'.
+R0622;Y;N;N;E;T2;none;The '1986 Chernobyl disaster' is technological, and the outcome is 'election results for the environmentalist Green Party'.
+R0623;N;Y;?;E;T1;none;Historical study of the 'Great Bhola Cyclone' and the 1970 election, using 'archives, and personal memoirs'.
+R0624;Y;Y;N;E;T3;none;Outcome is the 'fiscal impacts of earthquakes in Japan' on local budgets, with no election.
+R0625;Y;N;N;E;T2;none;'streets, flooded by feminists' is metaphorical, and the study covers political identities and voting.
+R0626;N;N;N;E;T1;none;Narrative chapter on how 'the COVID-19 pandemic' worsened US-China relations.
+R0627;N;N;N;E;T1;none;Conceptual paper on 'operational risk profiles of banks', where disaster recovery means IT management.
+R0628;N;N;N;E;T1;none;'The qualitative analysis was mainly based on primary data' about NGOs and local governance.
+R0629;Y;N;?;E;T2;none;'Bolsheviks stormed to power' is metaphorical, and the paper studies changes in Bolshevik vote with no natural hazard.
+R0630;Y;N;N;E;T2;none;Projects that 'facilities are at risk of flooding in 2100', with no real event before an election.
+R0631;N;N;N;E;T1;none;Chapter on 'the transition of Nepal from monarchy to democracy', where the 2015 earthquake is only context.
+R0632;Y;Y;N;E;T3;none;Outcome is turnout: 'a traumatic event decreases turnout in the next presidential election'.
+R0633;N;N;N;E;T1;none;'Simulation results show' a routing protocol performs well, and 'cluster head election' is a technical term.
+R0634;N;N;N;E;T1;none;'This commentary focuses' on disinformation, including 'Earthquake Disinformation Bulletins'.
+R0635;?;Y;Y;U;;none;'People's Alliance encountered difficulties because of socioeconomic problems and earthquakes' yet managed to 're-elect President Erdoğan', method unclear.
+R0636;N;N;N;E;T1;none;Chapter on 'gendered disinformation campaigns', where 'flooding social media' is metaphorical.
+R0637;N;N;N;E;T1;none;'longitudinal ethnographic fieldwork' on women climate leaders, with no elections.
+R0638;N;N;N;E;T1;none;Descriptive account of the Ushahidi platform after the 'December 2007 general election in Kenya'.
+R0639;N;N;N;E;T1;none;'survey of Reconstruction and post-Reconstruction novels', where floods are literary metaphors.
+R0640;N;N;N;E;T1;none;Chapter on voting in Zimbabwe, where 'braves the storm' is metaphorical.
+R0641;Y;Y;N;E;T3;none;Outcome is turnout: 'impact on voter turnout' of 'Hurricane Michael', finding 'turnout was lower'.
+R0642;Y;N;N;E;T2;none;Studies 'White identity' and support for Trump, with no natural hazard.
+R0643;Y;N;N;E;T2;none;'experimental economic game that simulates disaster', so neither the hazard nor the election is real.
+R0644;N;N;N;E;T1;none;'visual typology and rhetorical topological coding' of memes, where 'flooded social media' is metaphorical.
+R0645;N;N;N;E;T1;none;'This critical textual analysis' examines CNN 10 coverage.
+R0646;N;N;N;E;T1;none;Legal 'Comment argues' about intimidation statutes, where 'flood of litigation' is metaphorical.
+R0647;Y;?;Y;U;;none;'Incumbents are more likely to win re-election if they declare a drought', using 'rainfall shocks' but focusing on declarations.
+R0648;N;N;?;E;T1;none;Historical chapter on the Communist Party, where 'the 1958 earthquake' is a metaphor for an electoral shock.
+R0649;N;N;N;E;T1;none;'The author summarizes the implications' of 2020 events, where 'perfect storm' is metaphorical.
+R0650;N;N;N;E;T1;none;'Simulator results show' a routing algorithm performs well, and 'cluster-head election' is a technical term.
+R0651;N;N;N;E;T1;none;'brief overview of the emerging cybercrimes', where 'digital wildfires' is metaphorical.
+R0652;N;Y;?;E;T1;review;'systematic review' of whether 'a government gains or loses popularity after a natural disaster'.
+R0653;?;N;N;E;T2;none;Text mining method on 'tweets related to COVID-19', with no natural hazard or electoral outcome.
+R0654;N;N;N;E;T1;none;Editorial asking 'is AI coming of age?', where 'perfect storm' is metaphorical.
+R0655;N;N;N;E;T1;version;Same editorial text as R0654, asking 'is AI coming of age?', where 'perfect storm' is metaphorical.
+R0656;N;N;N;E;T1;none;'A search of current literature on the COVID-19 crisis' about telemental health.
+R0657;N;N;N;E;T1;none;'A framework draft is presented', where fake news that can 'spread on social media like a wildfire' is metaphorical.
+R0658;Y;Y;N;E;T3;none;Outcome is hypothetical: it aims to 'capture voters’ electoral choices using a conjoint survey experiment' after the 2015 floods.
+R0659;?;N;N;E;T2;none;Headline keyword trends, where 'natural disasters keywords increase when natural disasters occur', with no electoral effect.
+R0660;Y;N;Y;E;T2;none;Studies relief aid 'in response to a pandemic', and neither a pandemic nor aid alone is an eligible hazard.
+R0661;Y;N;N;E;T2;none;Twitter astroturfing in a 'non-electoral political scenario', where 'flooding social networks' is metaphorical.
+R0662;Y;N;N;E;T2;none;Survey of turnout intentions, and the mob that 'stormed the U.S. Capitol' is not a natural hazard.
+R0663;N;N;N;E;T1;none;Descriptive chapter on Austria's 'handling of the Covid-19 pandemic'.
+R0664;N;N;N;E;T1;none;Book proposing 'legal and social measures', where 'flood of virally spread disinformation' is metaphorical.
+R0665;N;N;N;E;T1;none;Edited book of chapters blending 'personal narrative' by communication scholars.
+R0666;Y;N;N;E;T2;none;Devonian palaeoecology recording 'destructive storm activity' in ancient sediments, with no election.
+R0667;N;N;?;E;T1;none;Book narrative on the Newsom recall, where 'political earthquake of sorts' is metaphorical.
+R0668;?;?;?;U;;none;No abstract, and the title mentions elections: 'Views and recommendations from the Philippines post-elections'.
+R0669;?;Y;N;E;T3;none;Reconstructs the impacts of 'drought-to-flood events', which elections only 'accompanied', with no vote outcome.
+R0670;?;N;N;E;T2;none;BERT model classifying 'Citizens’ Energy-Tweets', with no natural hazard event or electoral outcome.
+R0671;Y;N;N;E;T2;none;The '2011 post-electoral crisis' is a civil conflict, and the outcome is firm productivity.
+R0672;Y;?;?;U;;none;Links 'Hurricane María power restoration' crews to 'support for the party in power', but the direction of the electoral outcome is unclear.
+R0673;Y;?;N;E;T3;none;Outcome is 'voting for Green parties' after 'temperature anomalies, heat episodes and dry spells'.
+R0674;N;?;Y;E;T1;none;Descriptive piece on the 'defeat of Australia’s conservative government', including 'volunteering assistance in the community after flooding'.
+R0675;N;N;N;E;T1;none;Essay on Trumpism, and the 'storming of the United States (US) Capitol' is not a natural hazard.
+R0676;Y;N;N;E;T2;none;Community survey showing a 'perception of potential flooding hazards', with no real event before an election.
+R0677;?;?;N;E;T3;none;Corrigendum in which 'electoral victory' predicts 'disaster crew deployments', so votes are not an outcome.
+R0678;N;Y;N;E;T1;none;'ideological discourse analysis (IDA)' of news coverage of the 'Mati (Greece) wildfire'.
+R0679;N;N;N;E;T1;none;Final reflections on the January 6th riot, and the mob that 'stormed the Capitol' is not a natural hazard.
+R0680;N;N;N;E;T1;none;'This chapter examines the growing literature' on livelihood policies, including 'drought relief'.
+R0681;Y;N;N;E;T2;none;The Iowa caucus 'results catastrophe' is metaphorical, and the paper studies party crisis messaging.
+R0682;Y;N;N;E;T2;none;Political-leaning dataset from tweets, where 'flooded by millions of messages' is metaphorical.
+R0683;Y;N;N;E;T2;none;Survey of 'attitudes towards tornado and earthquake hazards', where the earthquakes are human-induced and there is no election.
+R0684;Y;N;N;E;T2;none;Effect of 'sports success' on 'monthly polling', with no natural hazard.
+R0685;Y;?;N;E;T3;none;Outcome is aid allocation: the 'chances of receiving aid-relief' depending on partisan alignment.
+R0686;?;?;?;U;;version;No abstract, and the title mentions a disaster: 'Drought-reliefs and Partisanship', the same title as R0685.
+R0687;N;N;N;E;T1;none;Descriptive chapter on Ecuadorian politics, where 'a devastating earthquake in 2016' is only context.
+R0688;Y;N;Y;E;T2;none;The '2009 H1N1 outbreak' is a pandemic, not an eligible hazard.
+R0689;?;N;N;E;T2;none;Wetland folklore and 'imaginaries of fear', where 'incumbents of moors' are inhabitants, with no hazard or election.
+R0690;N;N;N;E;T1;none;'In this essay I analyze corruption' in Puerto Rico, where hurricane Maria is only context.
+R0691;Y;Y;N;E;T3;none;Outcome is the greenness of party choice, moderated by 'incidence of natural disasters', not incumbent support.
+R0692;Y;Y;N;E;T3;none;'Kosi floods' and '2018 droughts' affect marriage and consumption, and the chapter on 'term limits' involves no disaster.
+R0693;?;?;?;U;;none;No abstract, and the title mentions disasters: 'Essays in Disasters, Public Opinion, and Political Economy'.
+R0694;Y;?;N;E;T3;none;Outcomes are how parties 'target public spending' after storms and the effects of 'election day weather'.
+R0695;?;N;N;E;T2;none;Stock prediction using 'news headlines', where disasters are only listed as market scenarios.
+R0696;Y;N;N;E;T2;none;Laboratory evaluation for the 'Mangala polymer flood', which is an oil recovery process.
+R0697;?;N;N;E;T2;none;Classifies Twitter 'User Participation Levels' during events, with no electoral outcome.
+R0698;Y;Y;N;E;T3;none;Outcome is media 'acceptance of alternative technologies' after wildfires and floods, not votes.
+R0699;Y;Y;Y;I;;none;Finds 'when a natural disaster strikes', 'the incumbent is less likely to be re-elected' if anti-environment.
+R0700;?;N;N;E;T2;none;'Storming Heaven' is metaphorical, and the study covers the electoral success of new radical left parties.

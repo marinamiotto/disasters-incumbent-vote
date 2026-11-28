@@ -1,0 +1,101 @@
+ID;Q1;Q2;Q3;DECISION;CODE;TAG;REASON
+R1701;N;N;N;E;T1;none;Says 'we review evidence for such electorally induced particularism' in disaster aid allocation, so it is a review, not an empirical study.
+R1702;N;N;N;E;T1;none;Historical narrative of 'the excise crisis of 1733', the storm is metaphorical and there is no quantitative analysis.
+R1703;N;N;?;E;T1;none;Descriptive annual review, the typhoon hit 'in early November', after the May mid-term election.
+R1704;Y;N;N;E;T2;none;Survey on nuclear power opinion, a 'Fukushima-scale disaster' is a hypothetical nuclear concern, not an eligible hazard.
+R1705;?;?;?;U;;none;No abstract, and the title 'political economy of clientelism' gives no basis to judge any criterion.
+R1706;Y;N;N;E;T2;none;Studies the electoral geography of the True Finns, and 'was not an earthquake' is metaphorical.
+R1707;N;N;N;E;T1;none;Commentary on 'social media use in times of crisis and disaster', not a quantitative empirical study.
+R1708;Y;N;Y;E;T2;none;Estimates the effect of 'a government climatic contingency transfer' on incumbent vote, so it studies drought relief aid alone.
+R1709;N;N;N;E;T1;none;Exegetical analysis of 'the flood narrative' in Genesis, a theological study, not a quantitative one.
+R1710;N;N;N;E;T1;none;Routing protocol 'evaluated with NS2 simulator', flooding and election are technical networking terms here.
+R1711;?;N;N;E;T2;none;Studies '2009 H1N1 swine influenza pandemic vaccination policies', and pandemics are not eligible hazards.
+R1712;?;?;?;U;;none;No abstract, and the title mentions 'The Election Amid the Storm', so it cannot be judged from the title.
+R1713;?;?;?;U;;version;No abstract, the title 'the Election Amid the Storm' duplicates R1712.
+R1714;N;N;N;E;T1;none;Technical e-voting scheme to 'prevent board flooding attacks', not an empirical study.
+R1715;N;N;N;E;T1;none;Legal-historical article, 'A perfect storm' is metaphorical and there is no quantitative analysis.
+R1716;N;N;N;E;T1;none;Conference proceedings summary, 'The proceedings contain 190 papers', not a study.
+R1717;N;?;N;E;T1;none;'This critical approach examines' Japan's ODA policy toward Myanmar, a qualitative study, not a quantitative one.
+R1718;N;N;N;E;T1;none;'A review of the literature and our experiences' on burn disaster planning, not an empirical study.
+R1719;Y;N;?;E;T2;none;Analyses individual votes, and 'a remarkable electoral drought' is metaphorical, not a natural hazard.
+R1720;N;?;?;E;T1;none;Descriptive political review of Chile in 2012, mentions 'the challenges of the 2010 earthquake' only as context.
+R1721;N;N;N;E;T1;none;Historical narrative of 1989, and the 'September flood of East Germans' is metaphorical.
+R1722;Y;?;N;E;T3;none;Studies 'attitudes toward the evacuees' through racism frames, with no incumbent electoral outcome.
+R1723;N;N;N;E;T1;none;Qualitative assessment of Kenyan electoral institutions, 'the 2007-2008 disaster' means post-election violence.
+R1724;N;?;?;E;T1;none;Comparative historical essay on 'state violence in East Asia', not a quantitative study.
+R1725;N;?;N;E;T1;none;Narrative of 'the 2011 congressional redistricting cycle in Louisiana', a qualitative account.
+R1726;N;N;N;E;T1;none;Ethnographic chapter on post-socialist Poland, 'in full flood' is metaphorical.
+R1727;N;N;N;E;T1;none;Approaches to studying Twitter are 'surveyed below', so it is a review, not an empirical analysis.
+R1728;?;?;Y;U;;none;No abstract, and the title 'Disasters and incumbent electoral fortunes' matches the topic.
+R1729;?;?;?;U;;none;No abstract, and the title mentions 'WINNING VOTES AND WEATHERING STORMS' and elections in Greece.
+R1730;N;?;?;E;T1;none;Edited conference volume with descriptive essays such as 'Japan's politics--under the shadow of the triple disasters'.
+R1731;N;?;?;E;T1;none;Descriptive chapter on the context of India's election, mentions 'droughts and floods increasing' only as background.
+R1732;N;N;N;E;T1;none;Sensor network protocol, 'Our simulation results show', not an analysis of real data.
+R1733;N;N;N;E;T1;none;Brief review of 'water-related environmental law' in 2012, not an empirical study.
+R1734;N;?;?;E;T1;none;Theoretical thesis, 'This rational-expectations model also explains the empirical puzzle', no data analysis.
+R1735;Y;N;Y;E;T2;none;Uses 'professional sports records as a proxy for electorate happiness', not a natural hazard.
+R1736;N;?;?;E;T1;none;Descriptive policy report on Haiti, mentions 'a massive earthquake in January 2010' as context.
+R1737;?;?;?;U;;none;No abstract, and the title mentions 'Ireland's earthquake election', so it is uncertain from the title alone.
+R1738;Y;?;N;E;T3;none;Estimates neighborhood effects on 'five different measures of individual welfare', with no incumbent electoral outcome.
+R1739;N;N;N;E;T1;none;Conference proceedings summary, 'The proceedings contain 489 papers', not a study.
+R1740;N;?;?;E;T1;none;Column on 'lessons learned from the 2012 U.S. November elections' and Hurricane Sandy, not an empirical study.
+R1741;N;?;?;E;T1;none;Introductory essay on Japan mentioning 'the shocking disasters of March 11, 2011', not a quantitative study.
+R1742;N;?;N;E;T1;none;A textbook, 'Introduction to Emergency Management, Fifth Edition', not an empirical study.
+R1743;N;N;N;E;T1;none;Book introduction on post-socialism, 'Wenceslas Square was stormed' is metaphorical.
+R1744;N;N;N;E;T1;none;Introduction on Stasi memory, 'the storming of the Stasi headquarters' refers to a protest, not quantitative.
+R1745;N;N;N;E;T1;none;Commentary on cooperatives, applications 'have flooded into local governments' is metaphorical.
+R1746;N;N;?;E;T1;none;Textbook covering 'the electoral earthquakes of the 1990s', metaphorical and not an empirical study.
+R1747;N;Y;?;E;T1;none;Descriptive account of how 'tardy crisis management' after the 2011 earthquake led to a change of leader, no quantitative analysis.
+R1748;N;N;N;E;T1;none;Multicast protocol evaluated by 'Simulation results shows', flooding and elections are technical terms here.
+R1749;Y;N;N;E;T2;none;Analyses 'division votes' in the Northern Ireland Assembly, with no natural hazard.
+R1750;?;N;N;E;T2;none;Study of land markets where 'flood-prone areas' are a housing risk, with no disaster before an election.
+R1751;Y;Y;N;E;T3;none;Tweets were 'deeply impacted by Hurricane Sandy', but the outcome is web attention, not votes.
+R1752;N;N;N;E;T1;none;Analysis of 'an agent based model of opinion formation', which is a simulation.
+R1753;?;N;N;E;T2;none;Tourism economics, sites 'flooded with local strategies' is metaphorical, not a natural hazard.
+R1754;?;?;?;U;;none;No abstract, and the title 'Natural Disasters Alternative Perspective' mentions disasters.
+R1755;?;?;?;U;;none;No abstract, the title 'Natural disasters and government turnover' mentions disasters and possibly electoral turnover.
+R1756;N;N;?;E;T1;none;Qualitative analysis, the 2002 elections 'did act as an earthquake' only metaphorically.
+R1757;Y;N;N;E;T2;none;Chemistry study of a 'novel asphaltene inhibitor', incumbent and flooded are technical terms.
+R1758;Y;N;N;E;T2;version;Duplicate of R1757 on a 'novel asphaltene inhibitor', no natural hazard.
+R1759;N;N;?;E;T1;none;Policy narrative on 'Germany's response to the Fukushima nuclear crisis', not a quantitative study.
+R1760;Y;Y;N;E;T3;none;Survey on 'governments' accountability in emergency management' after Typhoon Morakot, which measures evaluations, not votes.
+R1761;N;N;N;E;T1;none;Essay on Russian protests, Muscovites 'flooded the streets' is metaphorical, not quantitative.
+R1762;N;N;N;E;T1;none;Historical chapter, 'Politics since 1960' in Northern Ireland, not a quantitative study.
+R1763;?;?;?;U;;none;No abstract, and the title 'droughts, parties and electoral outcomes' matches the topic.
+R1764;N;?;N;E;T1;none;'We systematically searched three databases' on antiretroviral provision, a systematic review.
+R1765;N;?;?;E;T1;review;'We review advances in the study of retrospective voting', a review article.
+R1766;Y;Y;Y;I;;none;'The president's vote share was ultimately increased in storm-affected areas' after Hurricane Sandy.
+R1767;N;N;?;E;T1;none;Narrative of the 1996 nominations, 'disaster struck his party' is metaphorical.
+R1768;N;N;N;E;T1;none;Spectrum sensing method backed by 'extensive simulation results', not an analysis of real data.
+R1769;?;N;N;E;T2;none;No abstract, 'Storm over this Court' on Brown v. Board is metaphorical and involves no election.
+R1770;N;N;N;E;T1;none;Uses 'Tuckman's theory of group development' to explain partnerships, a qualitative analysis.
+R1771;Y;N;N;E;T2;none;'Assessment of 153 CBOs' managing floodplains, with no disaster event or incumbent vote.
+R1772;Y;N;N;E;T2;none;Survey of 'biases in voter attributions of responsibility', with no natural hazard.
+R1773;N;?;N;E;T1;none;Chapter describing 'three examples of how communities can be harnessed', not a quantitative study.
+R1774;N;?;?;E;T1;none;Descriptive economic outlook, 'The earthquake on 11 March 2011 in Japan' slowed Taiwan's growth.
+R1775;Y;?;N;E;T3;none;Explains output divergence including 'natural disasters in Thailand', the outcome is output, not votes.
+R1776;Y;N;N;E;T2;none;Studies 'additional disaster aid through presidentially ordered increases' in reimbursement, which is aid allocation only.
+R1777;Y;N;N;E;T2;none;Finds 'disaster preparedness serves an electoral function', so it studies preparedness spending, not a hazard event.
+R1778;N;N;N;E;T1;none;Chapter on 'The Estonia disaster', a ferry sinking, which is man-made and not studied quantitatively.
+R1779;Y;Y;N;E;T3;none;Green vote after 'the destructive 2007 forest fires', but it covers votes for a non-incumbent party only.
+R1780;?;?;?;U;;none;No abstract, and the title 'Tracking the Impact of Hurricane Andrew' mentions a disaster.
+R1781;Y;Y;?;U;;none;Links Hurricane Sandy PTSD to 'self-reported change in vote for the presidential election of 2012', the link to the incumbent is unclear.
+R1782;Y;N;N;E;T2;none;Studies 'post-election violence' in Kenya and health services, with no natural hazard.
+R1783;N;N;?;E;T1;none;Descriptive chapter on Croatia, 'Operation Storm' was a military offensive.
+R1784;N;?;?;E;T1;none;Historical book on Haiti from 'when an earthquake destroyed the capital', not a quantitative study.
+R1785;N;?;?;E;T1;version;Same book as R1784 on Haiti, 'an earthquake destroyed the capital', historical and not quantitative.
+R1786;Y;N;N;E;T2;none;Analyses 'request, declaration, and approval data', so the outcome is disaster declarations only.
+R1787;Y;N;?;E;T2;none;Examines the 'distribution of ad hoc agricultural farm disaster payments', aid allocation rather than a hazard effect.
+R1788;N;?;N;E;T1;none;A platform demo, 'we will show Twitris' comprehensive capabilities', not an empirical study.
+R1789;Y;N;N;E;T2;none;Predicts 'the daily approval ratings' of candidates from tweets, with no natural hazard.
+R1790;Y;N;N;E;T2;none;Studies 'FEMA hurricane disaster aid awards' and their effect on turnout, aid alone and turnout only.
+R1791;Y;N;N;E;T2;none;Survey on 'voting for floodplain conservation' initiatives, with no hazard event.
+R1792;N;N;N;E;T1;none;Essays on 'waterborne festivities in Renaissance' Europe, not a quantitative study.
+R1793;N;N;N;E;T1;none;Historical article on what happened on '5 October 1968 in Derry', not a quantitative study.
+R1794;N;N;N;E;T1;none;Sensor relocation technique for 'a chemical spill disaster', evaluated by performance testing, not real data.
+R1795;N;N;N;E;T1;none;Protocol evaluated by 'simulation experiments', where flooding and broadcast storm are technical terms.
+R1796;N;N;N;E;T1;none;Routing protocol 'modeled with the OMNeT++' simulator for railway disaster prevention.
+R1797;Y;N;N;E;T2;none;Analyses Twitter spam 'following the announcement of Russia's parliamentary election results', with no natural hazard.
+R1798;N;N;N;E;T1;none;Commentary, calling Obama's tenure an 'unmitigated disaster' for labour is metaphorical.
+R1799;N;?;N;E;T1;none;Essays on how 'American films responded' to the 2000s, not a quantitative study.
+R1800;?;N;N;E;T2;none;Analyses patients 'injured during the local elections', which is violence, not a natural hazard.

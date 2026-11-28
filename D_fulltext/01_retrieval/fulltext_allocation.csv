@@ -1,0 +1,309 @@
+ID,person,from,stratum
+R0046,1,AI screening (stage 6),article without abstract
+R0067,1,AI screening (stage 6),other types
+R0117,1,AI screening (stage 6),other types
+R0129,1,Pilot consensus (stage 5),article with abstract
+R0144,1,AI screening (stage 6),article with abstract
+R0147,1,AI screening (stage 6),article without abstract
+R0191,1,AI screening (stage 6),article without abstract
+R0194,1,AI screening (stage 6),other types
+R0217,1,AI screening (stage 6),article without abstract
+R0236,1,AI screening (stage 6),article without abstract
+R0255,1,Audit record (screener and AI forward),article without abstract
+R0289,1,AI screening (stage 6),article without abstract
+R0297,1,AI screening (stage 6),other types
+R0306,1,AI screening (stage 6),other types
+R0307,1,AI screening (stage 6),article without abstract
+R0347,1,AI screening (stage 6),article with abstract
+R0398,1,AI screening (stage 6),article with abstract
+R0503,1,AI screening (stage 6),other types
+R0530,1,AI screening (stage 6),article with abstract
+R0571,1,AI screening (stage 6),article with abstract
+R0592,1,AI screening (stage 6),other types
+R0596,1,AI screening (stage 6),other types
+R0621,1,AI screening (stage 6),article with abstract
+R0699,1,AI screening (stage 6),article with abstract
+R0718,1,AI screening (stage 6),article without abstract
+R0738,1,Audit record (screener and AI forward),article without abstract
+R0887,1,AI screening (stage 6),article without abstract
+R0888,1,AI screening (stage 6),article with abstract
+R0949,1,AI screening (stage 6),article with abstract
+R0963,1,AI screening (stage 6),article with abstract
+R0972,1,AI screening (stage 6),article without abstract
+R1029,1,AI screening (stage 6),other types
+R1060,1,AI screening (stage 6),article without abstract
+R1186,1,AI screening (stage 6),article without abstract
+R1207,1,AI screening (stage 6),article without abstract
+R1224,1,Audit record (screener and AI forward),article without abstract
+R1272,1,AI screening (stage 6),article with abstract
+R1337,1,Audit record (screener and AI forward),other types
+R1390,1,AI screening (stage 6),article without abstract
+R1484,1,AI screening (stage 6),article without abstract
+R1488,1,AI screening (stage 6),article without abstract
+R1512,1,Audit record (screener and AI forward),article without abstract
+R1528,1,AI screening (stage 6),article with abstract
+R1549,1,AI screening (stage 6),article with abstract
+R1668,1,AI screening (stage 6),other types
+R1705,1,AI screening (stage 6),article without abstract
+R1836,1,AI screening (stage 6),other types
+R1883,1,AI screening (stage 6),article without abstract
+R1938,1,AI screening (stage 6),article with abstract
+R1958,1,AI screening (stage 6),other types
+R2011,1,AI screening (stage 6),article with abstract
+R2060,1,AI screening (stage 6),article with abstract
+R2072,1,AI screening (stage 6),article without abstract
+R2145,1,Audit record (screener and AI forward),article with abstract
+R2224,1,AI screening (stage 6),article without abstract
+R2250,1,AI screening (stage 6),article without abstract
+R2273,1,AI screening (stage 6),article without abstract
+R2359,1,AI screening (stage 6),article without abstract
+R2395,1,AI screening (stage 6),article without abstract
+R2431,1,AI screening (stage 6),article without abstract
+R2432,1,AI screening (stage 6),article without abstract
+R2439,1,AI screening (stage 6),article without abstract
+R0015,2,AI screening (stage 6),article with abstract
+R0043,2,Pilot consensus (stage 5),article without abstract
+R0054,2,AI screening (stage 6),other types
+R0071,2,AI screening (stage 6),other types
+R0076,2,AI screening (stage 6),other types
+R0124,2,AI screening (stage 6),article without abstract
+R0193,2,Audit record (screener and AI forward),article without abstract
+R0214,2,AI screening (stage 6),article with abstract
+R0233,2,AI screening (stage 6),article without abstract
+R0238,2,AI screening (stage 6),article with abstract
+R0262,2,AI screening (stage 6),article with abstract
+R0278,2,AI screening (stage 6),other types
+R0281,2,AI screening (stage 6),article without abstract
+R0287,2,AI screening (stage 6),article with abstract
+R0295,2,AI screening (stage 6),article with abstract
+R0346,2,AI screening (stage 6),article without abstract
+R0352,2,AI screening (stage 6),article without abstract
+R0402,2,AI screening (stage 6),article with abstract
+R0415,2,AI screening (stage 6),article without abstract
+R0441,2,AI screening (stage 6),other types
+R0442,2,AI screening (stage 6),other types
+R0529,2,AI screening (stage 6),article with abstract
+R0533,2,AI screening (stage 6),other types
+R0546,2,AI screening (stage 6),article without abstract
+R0556,2,AI screening (stage 6),article with abstract
+R0558,2,Audit record (forwarded after adjudication),article without abstract
+R0570,2,Audit record (screener and AI forward),article with abstract
+R0572,2,AI screening (stage 6),other types
+R0635,2,AI screening (stage 6),article with abstract
+R0686,2,Pilot consensus (stage 5),article without abstract
+R0751,2,AI screening (stage 6),article with abstract
+R0783,2,Audit record (screener and AI forward),other types
+R0791,2,AI screening (stage 6),article with abstract
+R0875,2,AI screening (stage 6),article with abstract
+R0920,2,AI screening (stage 6),other types
+R0936,2,AI screening (stage 6),other types
+R1162,2,AI screening (stage 6),article without abstract
+R1206,2,AI screening (stage 6),other types
+R1210,2,AI screening (stage 6),article without abstract
+R1241,2,AI screening (stage 6),article without abstract
+R1439,2,AI screening (stage 6),article without abstract
+R1482,2,Pilot consensus (stage 5),other types
+R1656,2,AI screening (stage 6),article with abstract
+R1712,2,AI screening (stage 6),article without abstract
+R1713,2,AI screening (stage 6),article without abstract
+R1766,2,AI screening (stage 6),article with abstract
+R1970,2,AI screening (stage 6),article without abstract
+R1998,2,AI screening (stage 6),article without abstract
+R2037,2,Pilot consensus (stage 5),article without abstract
+R2062,2,AI screening (stage 6),article with abstract
+R2085,2,AI screening (stage 6),article without abstract
+R2201,2,Audit record (forwarded after adjudication),article without abstract
+R2242,2,AI screening (stage 6),article without abstract
+R2302,2,AI screening (stage 6),article without abstract
+R2307,2,AI screening (stage 6),article with abstract
+R2364,2,AI screening (stage 6),article without abstract
+R2397,2,AI screening (stage 6),article without abstract
+R2400,2,AI screening (stage 6),article without abstract
+R2428,2,AI screening (stage 6),article without abstract
+R2433,2,Audit record (screener and AI forward),article without abstract
+R2436,2,AI screening (stage 6),article without abstract
+R2437,2,Pilot consensus (stage 5),article without abstract
+R0108,3,AI screening (stage 6),other types
+R0121,3,Pilot consensus (stage 5),article with abstract
+R0123,3,AI screening (stage 6),article with abstract
+R0156,3,AI screening (stage 6),other types
+R0206,3,Audit record (screener and AI forward),article without abstract
+R0210,3,AI screening (stage 6),article with abstract
+R0215,3,AI screening (stage 6),article with abstract
+R0237,3,Pilot consensus (stage 5),article without abstract
+R0298,3,AI screening (stage 6),article without abstract
+R0303,3,AI screening (stage 6),article without abstract
+R0304,3,AI screening (stage 6),article with abstract
+R0314,3,AI screening (stage 6),article without abstract
+R0348,3,AI screening (stage 6),article with abstract
+R0358,3,AI screening (stage 6),article without abstract
+R0464,3,AI screening (stage 6),article without abstract
+R0578,3,AI screening (stage 6),article with abstract
+R0647,3,Pilot consensus (stage 5),article with abstract
+R0693,3,AI screening (stage 6),article without abstract
+R0731,3,AI screening (stage 6),other types
+R0766,3,AI screening (stage 6),article with abstract
+R0773,3,AI screening (stage 6),article with abstract
+R0775,3,AI screening (stage 6),article without abstract
+R0867,3,AI screening (stage 6),article without abstract
+R0889,3,Audit record (screener and AI forward),other types
+R0917,3,AI screening (stage 6),article without abstract
+R0944,3,AI screening (stage 6),other types
+R0974,3,AI screening (stage 6),article without abstract
+R0991,3,AI screening (stage 6),article with abstract
+R1028,3,AI screening (stage 6),article without abstract
+R1037,3,AI screening (stage 6),article with abstract
+R1074,3,AI screening (stage 6),article without abstract
+R1093,3,AI screening (stage 6),other types
+R1208,3,Pilot consensus (stage 5),other types
+R1223,3,AI screening (stage 6),other types
+R1231,3,AI screening (stage 6),article without abstract
+R1281,3,AI screening (stage 6),other types
+R1380,3,AI screening (stage 6),article with abstract
+R1398,3,AI screening (stage 6),other types
+R1457,3,AI screening (stage 6),article without abstract
+R1501,3,AI screening (stage 6),article without abstract
+R1539,3,AI screening (stage 6),article without abstract
+R1637,3,AI screening (stage 6),article without abstract
+R1673,3,AI screening (stage 6),article without abstract
+R1831,3,AI screening (stage 6),article without abstract
+R1850,3,AI screening (stage 6),other types
+R1867,3,AI screening (stage 6),article without abstract
+R1916,3,Audit record (screener and AI forward),article with abstract
+R1989,3,AI screening (stage 6),article without abstract
+R2001,3,AI screening (stage 6),article with abstract
+R2022,3,AI screening (stage 6),article without abstract
+R2056,3,AI screening (stage 6),article with abstract
+R2086,3,AI screening (stage 6),article with abstract
+R2087,3,Audit record (screener and AI forward),article without abstract
+R2091,3,AI screening (stage 6),other types
+R2094,3,AI screening (stage 6),other types
+R2328,3,AI screening (stage 6),article with abstract
+R2363,3,AI screening (stage 6),article without abstract
+R2384,3,AI screening (stage 6),article without abstract
+R2430,3,Audit record (screener and AI forward),article without abstract
+R2435,3,AI screening (stage 6),article without abstract
+R2438,3,AI screening (stage 6),article without abstract
+R2440,3,Audit record (screener and AI forward),article without abstract
+R0065,4,Audit record (screener and AI forward),other types
+R0088,4,AI screening (stage 6),article with abstract
+R0098,4,AI screening (stage 6),article without abstract
+R0130,4,AI screening (stage 6),other types
+R0235,4,AI screening (stage 6),other types
+R0285,4,AI screening (stage 6),article without abstract
+R0293,4,AI screening (stage 6),article without abstract
+R0321,4,AI screening (stage 6),article with abstract
+R0345,4,AI screening (stage 6),article without abstract
+R0423,4,AI screening (stage 6),article without abstract
+R0475,4,AI screening (stage 6),article with abstract
+R0509,4,Audit record (screener and AI forward),article with abstract
+R0521,4,AI screening (stage 6),article without abstract
+R0543,4,AI screening (stage 6),other types
+R0581,4,AI screening (stage 6),article without abstract
+R0668,4,AI screening (stage 6),article without abstract
+R0672,4,AI screening (stage 6),article with abstract
+R0730,4,AI screening (stage 6),article with abstract
+R0735,4,AI screening (stage 6),article with abstract
+R0742,4,AI screening (stage 6),article without abstract
+R0778,4,AI screening (stage 6),article with abstract
+R0820,4,AI screening (stage 6),article with abstract
+R0854,4,AI screening (stage 6),other types
+R0886,4,AI screening (stage 6),article without abstract
+R0921,4,Audit record (screener and AI forward),article without abstract
+R0922,4,AI screening (stage 6),other types
+R0943,4,Pilot consensus (stage 5),article with abstract
+R0986,4,AI screening (stage 6),article with abstract
+R0997,4,AI screening (stage 6),article without abstract
+R1099,4,AI screening (stage 6),article without abstract
+R1144,4,AI screening (stage 6),other types
+R1165,4,Pilot consensus (stage 5),article without abstract
+R1170,4,AI screening (stage 6),article without abstract
+R1190,4,Pilot consensus (stage 5),article without abstract
+R1239,4,AI screening (stage 6),other types
+R1324,4,AI screening (stage 6),article with abstract
+R1338,4,AI screening (stage 6),article without abstract
+R1340,4,AI screening (stage 6),article with abstract
+R1378,4,AI screening (stage 6),article with abstract
+R1433,4,AI screening (stage 6),article without abstract
+R1450,4,AI screening (stage 6),other types
+R1467,4,AI screening (stage 6),article without abstract
+R1476,4,Audit record (screener and AI forward),article without abstract
+R1728,4,AI screening (stage 6),article without abstract
+R1729,4,AI screening (stage 6),other types
+R1737,4,AI screening (stage 6),article without abstract
+R1755,4,AI screening (stage 6),article without abstract
+R1780,4,AI screening (stage 6),article without abstract
+R1781,4,AI screening (stage 6),article with abstract
+R1841,4,AI screening (stage 6),article without abstract
+R1859,4,Audit record (screener and AI forward),article without abstract
+R1880,4,AI screening (stage 6),other types
+R1893,4,AI screening (stage 6),other types
+R1996,4,AI screening (stage 6),article without abstract
+R2073,4,AI screening (stage 6),article with abstract
+R2092,4,AI screening (stage 6),article without abstract
+R2110,4,AI screening (stage 6),article with abstract
+R2139,4,AI screening (stage 6),other types
+R2183,4,AI screening (stage 6),article without abstract
+R2190,4,Pilot consensus (stage 5),article with abstract
+R2295,4,AI screening (stage 6),article without abstract
+R0036,5,AI screening (stage 6),article with abstract
+R0139,5,Audit record (screener and AI forward),article with abstract
+R0148,5,AI screening (stage 6),article with abstract
+R0150,5,AI screening (stage 6),article with abstract
+R0181,5,AI screening (stage 6),article without abstract
+R0197,5,AI screening (stage 6),article without abstract
+R0279,5,AI screening (stage 6),article without abstract
+R0280,5,AI screening (stage 6),other types
+R0283,5,Audit record (screener and AI forward),article without abstract
+R0301,5,AI screening (stage 6),article without abstract
+R0357,5,AI screening (stage 6),other types
+R0373,5,AI screening (stage 6),article with abstract
+R0397,5,Audit record (screener and AI forward),article without abstract
+R0410,5,AI screening (stage 6),other types
+R0429,5,AI screening (stage 6),article without abstract
+R0465,5,AI screening (stage 6),article without abstract
+R0557,5,AI screening (stage 6),article without abstract
+R0598,5,AI screening (stage 6),article with abstract
+R0707,5,AI screening (stage 6),article without abstract
+R0737,5,AI screening (stage 6),article without abstract
+R0796,5,AI screening (stage 6),article with abstract
+R0834,5,AI screening (stage 6),article with abstract
+R0855,5,AI screening (stage 6),article without abstract
+R0970,5,AI screening (stage 6),article with abstract
+R1023,5,AI screening (stage 6),article with abstract
+R1136,5,AI screening (stage 6),other types
+R1163,5,AI screening (stage 6),article without abstract
+R1205,5,AI screening (stage 6),other types
+R1242,5,AI screening (stage 6),article without abstract
+R1245,5,AI screening (stage 6),article without abstract
+R1247,5,AI screening (stage 6),article without abstract
+R1295,5,AI screening (stage 6),article without abstract
+R1308,5,Audit record (screener and AI forward),other types
+R1384,5,AI screening (stage 6),article without abstract
+R1403,5,AI screening (stage 6),article without abstract
+R1465,5,AI screening (stage 6),other types
+R1480,5,Pilot consensus (stage 5),article with abstract
+R1500,5,AI screening (stage 6),other types
+R1534,5,AI screening (stage 6),article without abstract
+R1545,5,AI screening (stage 6),article with abstract
+R1594,5,AI screening (stage 6),other types
+R1623,5,Audit record (screener and AI forward),article without abstract
+R1659,5,AI screening (stage 6),article with abstract
+R1677,5,AI screening (stage 6),article without abstract
+R1754,5,AI screening (stage 6),other types
+R1763,5,AI screening (stage 6),article without abstract
+R1805,5,Audit record (forwarded after adjudication),article without abstract
+R1818,5,AI screening (stage 6),article with abstract
+R1914,5,AI screening (stage 6),other types
+R1919,5,AI screening (stage 6),other types
+R1924,5,AI screening (stage 6),article with abstract
+R1959,5,AI screening (stage 6),article without abstract
+R1978,5,AI screening (stage 6),article without abstract
+R1984,5,AI screening (stage 6),article without abstract
+R2079,5,AI screening (stage 6),article with abstract
+R2290,5,AI screening (stage 6),article without abstract
+R2294,5,AI screening (stage 6),article without abstract
+R2362,5,Pilot consensus (stage 5),article without abstract
+R2413,5,AI screening (stage 6),article with abstract
+R2422,5,AI screening (stage 6),article without abstract
+R2434,5,AI screening (stage 6),article without abstract

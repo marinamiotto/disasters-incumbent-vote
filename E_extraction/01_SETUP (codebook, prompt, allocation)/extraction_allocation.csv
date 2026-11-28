@@ -1,0 +1,59 @@
+Study ID,Person,Order,Linked report IDs,Year,Authors,Title
+R0621,1,1,,2023.0,"Birch, S.",The electoral benefits of environmental position-taking: Floods and electoral outcomes in England 2010–2019
+R0124,1,2,,2026.0,"Baraldi, Anna Laura; Cantabene, Claudia; De Iudicibus, Alessandro; Fosco, Giovanni; Papagni, Erasmo",Shocks and Selection: How Earthquakes Shape sLocal Political Representation
+R1938,1,3,,2011.0,"Leeson, P.T.; Sobel, R.S.","Race, politics, and punishment"
+R0210,1,4,,2025.0,"Demirdogen, A.; Olhan, E.","Fifty-four thousand deaths, zero electoral impact"
+R0820,1,5,,2021.0,"Blankenship, B.; Kennedy, R.; Urpelainen, J.; Yang, J.",Barking Up the Wrong Tree: How Political Alignment Shapes Electoral Backlash from Natural Disasters
+R0347,1,6,,2024.0,"Kronborg, A.; Hedegaard, F.; Klindt, I.; Vandeweerdt, C.",Do green parties in government benefit from natural catastrophes? How wildfires are linked to voting
+R0215,1,7,R0543,2025.0,"Lago, I.; Blais, A.","Floods, terrorist attacks and the COVID-19 pandemic: the relationship between the (de)centralisation of power and the rally around the flag"
+R1549,1,8,,2016.0,"Eriksson, L.M.",Winds of Change: Voter Blame and Storm Gudrun in the 2006 Swedish Parliamentary Election
+R0556,1,9,R1170,2023.0,"Graham, M.H.; Huber, G.A.; Malhotra, N.; Mo, C.H.",Irrelevant Events and Voting Behavior: Replications Using Principles from Open Science
+R0054,1,10,R2433,2026.0,"Pezzarossa, Giulio",Electoral Consequences of Extreme Weather Events: Evidence from the 2023 Floods in Emilia-Romagna
+R2094,1,11,,2008.0,"Healy, Andrew",How Voters Reward Transfers Compared to Competence: Explaining Pocketbook Voting
+R0570,1,12,,2023.0,"Martinez-Alvarez, C.B.; Rodriguez-Valadez, J.M.","Natural Hazards, Social Policy, and Electoral Performance: Evidence from the 2017 Earthquake in Mexico City"
+R1924,1,13,,2011.0,"Gasper, J.T.; Reeves, A.",Make It Rain? Retrospection and the Attentive Electorate in the Context of Natural Disasters
+R0766,2,1,,2022.0,"Masera, F.; Yousaf, H.",The Charitable Terrorist: State Capacity and the Support for the Pakistani Taliban
+R2056,2,2,,2009.0,"Healy, A.; Malhotra, N.",Myopic voters and natural disaster policy
+R0067,2,3,,2026.0,"Shaw, Jake L.",From Disaster to Decision: Spatial and Temporal Patterns in Disaster-Affected Voting
+R1480,2,4,,2016.0,"Bodet, M.A.; Thomas, M.; Tessier, C.",Come hell or high water: An investigation of the effects of a natural disaster on a local election
+R0139,2,5,"R0278, R0279, R0280",2026.0,"Taheri Hosseinkhani, N.",The resilience of local democracy: Natural disasters and the incumbent survival effect
+R1766,2,6,,2013.0,"Velez, Y.; Martin, D.",Sandy the rainmaker: The electoral impact of a super storm
+R0735,2,7,,2022.0,"Melville-Rea, H.",Parched and impatient: Political engagement after drought
+R0117,2,8,,2026.0,"Avila, Gabriel",Reward or Routine? Endogenous Wildfire Exposure and the Conditional Attenuation of Retrospective Voting in Chile
+R0121,2,9,,2026.0,"Gualtieri, G.; Nicolini, M.; Sabatini, F.; Ventura, M.",Shaken Politics: The Electoral Outcomes of Disasters and Social Capital
+R0888,2,10,"R1074, R1163",2021.0,"Masiero, G.; Santarossa, M.",Natural disasters and electoral outcomes
+R0970,2,11,"R1223, R1224",2020.0,"Ramos, R.; Sanz, C.",Backing the Incumbent in Difficult Times: The Electoral Impact of Wildfires
+R0233,2,12,,2025.0,"Calacino, Anthony",Money Isn’t Everything: When Disaster Relief Fails to Sway Voters
+R0236,3,1,R2436,2025.0,"Saglamdemir, Irem","Natural Disasters, Media Narratives, and Electoral Behavior: Evidence from the 2023 Turkish Earthquake"
+R2438,3,2,,,"Fernandes, Jack",Storms and Ballots: The Electoral Consequences of Tropical Cyclones in Malawi
+R1241,3,3,R2440,2018.0,"Bovan, Kosta; Banai, Benjamin; Banai, Irena Pavela",Do natural disasters affect voting behavior? Evidence from Croatian floods
+R1959,3,4,R1958,2011.0,"Szakonyi, David",You’re fired!: Identifying electoral accountability in a competitive authoritarian regime
+R0530,3,5,,2023.0,"Cerqua, A.; Ferrante, C.; Letta, M.",Electoral earthquake: Local shocks and authoritarian voting
+R1338,3,6,,2018.0,"Rudolph, Lukas",Voting behavior and electoral choice using causal inference methods for observational data
+R0834,3,7,,2021.0,"Acuña-Duarte, A.A.; Salazar, C.A.",Conditioning Factors for Re-election and Incumbency Advantage after a Natural Disaster: Evidence from a Large-scale Earthquake
+R1239,3,8,,2018.0,"Rissmann, Moritz Peter",Disastrous Voting
+R0886,3,9,,2021.0,"Hilbig, Hanno; Riaz, Sascha",Natural Disasters and Electoral Support for Green Parties-Evidence from the 2021 Flood in Germany
+R1378,3,10,R1484,2017.0,"Heersink, B.; Peterson, B.D.; Jenkins, J.A.",Disasters and elections: Estimating the net effect of damage and relief in historical perspective
+R0533,3,11,,2023.0,"Ruthardt, Fabian",Essays in Political Economy
+R0357,4,1,,2024.0,"Bonomo, Tiago",Essays in Development Economics
+R1340,4,2,,2018.0,"Stout, K.R.",Weathering the Storm: Conditional Effects of Natural Disasters on Retrospective Voting in Gubernatorial Elections—A Replication and Extension
+R0875,4,3,,2021.0,"McAllister, J.H.; bin Oslan, A.",Issue ownership and salience shocks: The electoral impact of Australian bushfires
+R0571,4,4,,2023.0,"Birch, S.; Martínez i Coma, F.",Natural disasters and the limits of electoral clientelism: Evidence from Honduras
+R0148,4,5,,2026.0,"Eriksson, L.M.",When legitimacy drowned: waves of blame in the 2006 Swedish Parliamentary Election
+R0306,4,6,,2025.0,"Gelvez, Juan David",Weathering the Ballot Box: Retrospective Voting and Climate Disasters in Colombia
+R1916,4,7,,2011.0,"Bechtel, M.M.; Hainmueller, J.",How Lasting Is Voter Gratitude? An Analysis of the Short- and Long-Term Electoral Returns to Beneficial Policy
+R0730,4,8,,2022.0,"Heersink, B.; Jenkins, J.A.; Olson, M.P.; Peterson, B.D.","Natural Disasters, ‘Partisan Retrospection,’ and U.S. Presidential Elections"
+R2001,4,9,R1996,2010.0,"Healy, A.; Malhotra, N.","Research note: Random events, economic losses, and retrospective voting: Implications for democratic competence"
+R0238,4,10,R0731,2025.0,"Baerlocher, D.; Caldas, R.; Cavalcanti, F.; Schneider, R.",Natural disasters and voting behavior under authoritarian regimes: Evidence from the Brazilian shrimp vote
+R0465,4,11,R0304,2024.0,"Cremaschi, Simone; Stanig, Piero",Voting and Climate Change
+R0596,5,1,"R0889, R1162, R1165",2023.0,"Gallagher, Justin",Retrospective voting and natural disasters that cause no damage: Accounting for the selective reporting of weather damage
+R0130,5,2,,2026.0,"Garcia-Gibson, Francisco","The Electoral Cost of Drought for Incumbents in Agricultural Municipalities. Evidence From the Province of Buenos Aires, Argentina (2003–2023)"
+R1818,5,3,R2087,2012.0,"Cole, S.; Healy, A.; Werker, E.",Do voters demand responsive governments? Evidence from Indian disaster relief
+R0123,5,4,,2026.0,"Spáč, P.; Matejova, M.; Jusko, J.; Voda, P.","Shaky ground, shaky politics? Effects of Türkiye’s 2023 earthquakes on Erdoğan’s political survival"
+R1337,5,5,,2018.0,"Cavalcanti, Francisco",Voters sometimes provide the wrong incentives. The lesson of the Brazilian drought industry
+R0144,5,6,,2026.0,"Jusko, J.; Spáč, P.",Voting in Ruins: Examining the Effect of a Tornado on Voting Behavior Toward Coalition Government Parties
+R1247,5,7,,2018.0,"Sant'Anna, André Albuquerque; Weller, Leonardo",Essays on environmental economics and the political economy of inequality
+R0352,5,8,,2024.0,"Bettermann, Julia",EXTREME WEATHER EVENTS AND ELECTORAL OUTCOMES A difference-in-differences analysis
+R0943,5,9,"R0944, R1205, R1206, R1207, R1208",2021.0,"Neugart, M.; Rode, J.",Voting after a major flood: Is there a link between democratic experience and retrospective voting?
+R2428,5,10,,1966.0,"Abney, F.G.; Hill, L.B.",Natural disasters as a political variable: The effect of a hurricane on an urban election
+R1659,5,11,,2014.0,"Remmer, K.L.",Exogenous shocks and democratic accountability: Evidence from the Caribbean
