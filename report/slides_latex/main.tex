@@ -47,6 +47,7 @@
 
 \newcommand{\coursename}{Foundations of Social Sciences 20886 (ESS 20)}
 \newcommand{\keynum}[2]{{\color{madrid}\Large\bfseries #1\par}\vspace{1pt}{\scriptsize\raggedright #2\par}}
+\newcommand{\kn}[2]{{\color{madrid}\large\bfseries #1\par}{\scriptsize\raggedright #2\par}}
 \newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
 \newlength{\unitbar}\setlength{\unitbar}{0.3mm}
 \newcommand{\cbar}[1]{\textcolor{madrid!60}{\rule{#1\unitbar}{1.15ex}}}
@@ -289,26 +290,24 @@ Most studied: United States 15, Italy 6, Germany 5, Brazil 5. Exposure binary in
 \subsection{Pooled effect}
 \begin{frame}{Pooled effect}
 \begin{columns}[T]
-\begin{column}{0.58\textwidth}
+\begin{column}{0.55\textwidth}
 \centering
 \includegraphics[height=0.82\textheight]{fig/fig1_forest.pdf}
 \end{column}
-\begin{column}{0.40\textwidth}
-\vspace{2mm}
-\keynum{+0.28 pp}{pooled change in the incumbent's vote share; 95\% CI $-$1.31 to +1.88 (30 samples, 28 studies)}
-\vspace{4mm}
-
-\keynum{$-$7.8 to +8.3}{95\% prediction interval: a new study could find a large loss or a large gain}
-\vspace{4mm}
-
-\keynum{$I^2$ = 98\%}{between-study heterogeneity; $\tau^2$ = 14.9}
-\vspace{4mm}
-
-\begin{itemize}\footnotesize
-\item 16 samples positive, 14 negative
-\item largest precise effects: $-$10.8 (US floods) and +9.2 (Italian earthquake)
-\item common-effect model +0.37 (0.19 to 0.55), driven by five precise samples with 70\% of the weight: comparison only
-\end{itemize}
+\begin{column}{0.44\textwidth}
+{\scriptsize\raggedright\textbf{\color{madrid}Unit of analysis:} 40 estimates $\rightarrow$ 30 independent samples from 28 studies\par
+\begin{itemize}\setlength{\itemsep}{0pt}
+\item \emph{within a study}: estimates on the same units averaged (shifting unit of analysis)
+\item \emph{between studies}: same disaster, election and units $\rightarrow$ one study kept (overlap rule)
+\end{itemize}\par}
+\vspace{1.2mm}
+{\scriptsize\raggedright\textbf{\color{madrid}Model:} random effects, estimating the mean and the variance ($\tau^2$) of the true effects; REML, Hartung--Knapp CI. A common-effect model would give the five most precise samples 70\% of the weight (+0.37, comparison only).\par}
+\vspace{1.8mm}
+\kn{+0.28 pp}{average change in the incumbent's vote share; 95\% CI $-$1.31 to +1.88: not distinguishable from zero}
+\vspace{1.8mm}
+\kn{$\tau^2$ = 14.9,\ \ $I^2$ = 98\%}{the true effects differ: SD about 3.9 pp; 98\% of the variation is real differences between settings, 2\% sampling error}
+\vspace{1.8mm}
+\kn{$-$7.8 to +8.3 pp}{95\% prediction interval for the true effect in a new setting; 16 samples positive, 14 negative}
 \end{column}
 \end{columns}
 \end{frame}
